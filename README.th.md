@@ -177,7 +177,7 @@
 
 - **สนับสนุน:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
 - **อีเมล:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **แอปอื่น ๆ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **แอปอื่น ๆ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 

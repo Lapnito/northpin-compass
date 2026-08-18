@@ -177,7 +177,7 @@ Sviluppata da **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development S
 
 - **Supporto:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Altre app:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **Altre app:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 

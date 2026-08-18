@@ -177,7 +177,7 @@ Cho dù bạn đang đi bộ đường dài, định vị ở vùng sâu, căn c
 
 - **Hỗ trợ:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Ứng dụng khác:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **Ứng dụng khác:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 

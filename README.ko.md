@@ -177,7 +177,7 @@ A: NorthPin에서 교정 화면을 열고 가이드 8자 동작을 따르세요.
 
 - **지원:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
 - **이메일:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **더 많은 앱:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **더 많은 앱:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 

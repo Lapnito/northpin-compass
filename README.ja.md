@@ -177,7 +177,7 @@ A: NorthPin のキャリブレーション画面を開き、ガイド付きの 8
 
 - **サポート:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
 - **メール:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **他のアプリ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **他のアプリ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 
