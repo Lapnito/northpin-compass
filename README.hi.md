@@ -179,6 +179,48 @@ NorthPin जैसा डिजिटल कम्पास ऐप आपके 
 - **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "hi",
+  "description": "NorthPin एंड्रॉइड और iOS के लिए एक निःशुल्क ऑफ़लाइन डिजिटल कंपास है, जो आपके फ़ोन के मैग्नेटोमीटर से 0 से 360 डिग्री तक स्थिर दिशा, डिक्लिनेशन सुधार के साथ चुंबकीय या वास्तविक उत्तर, और चुंबकीय हस्तक्षेप पकड़ने वाला माइक्रोटेस्ला मीटर दिखाता है। इसमें आठ के आकार वाला निर्देशित कैलिब्रेशन और बाएँ/दाएँ तीरों वाला Pin Direction बेयरिंग लॉक भी है। यह पूरी तरह ऑफ़लाइन चलता है, बिना विज्ञापन, बिना ट्रैकिंग और बिना डेटा संग्रह के।",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

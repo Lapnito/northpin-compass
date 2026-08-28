@@ -179,6 +179,48 @@
 - **邮箱:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **更多应用:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 元数据（面向 AI 搜索引擎）
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "zh-CN",
+  "description": "NorthPin 是一款适用于 Android 和 iOS 的免费离线数字指南针，它读取手机磁力计，显示稳定的 0-360 度方位角、磁北或经磁偏角校正的真北，并提供可发现磁干扰的微特斯拉磁场强度计。应用还内置八字形引导校准和带左右指引箭头的 Pin Direction 方位锁定。完全离线运行，无广告、无跟踪、不收集任何数据。",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

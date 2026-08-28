@@ -179,6 +179,48 @@ A: NorthPin에서 교정 화면을 열고 가이드 8자 동작을 따르세요.
 - **이메일:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **더 많은 앱:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "ko",
+  "description": "NorthPin은 Android와 iOS용 무료 오프라인 디지털 나침반으로, 휴대폰의 지자기 센서를 읽어 0~360도의 안정적인 방위각, 자북 또는 편각이 보정된 진북, 그리고 자기 간섭을 감지하는 마이크로테슬라 측정기를 보여 줍니다. 8자 모양 안내 보정과 좌우 안내 화살표가 있는 Pin Direction 방위 잠금 기능도 제공합니다. 완전히 오프라인으로 작동하며 광고, 추적, 데이터 수집이 전혀 없습니다.",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

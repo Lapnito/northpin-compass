@@ -179,6 +179,48 @@
 - **อีเมล:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **แอปอื่น ๆ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "th",
+  "description": "NorthPin คือเข็มทิศดิจิทัลออฟไลน์ฟรีสำหรับ Android และ iOS ที่อ่านค่าจากเซ็นเซอร์แม่เหล็กของโทรศัพท์เพื่อแสดงทิศทางที่นิ่งในช่วง 0-360 องศา ทิศเหนือแม่เหล็กหรือทิศเหนือจริงพร้อมการแก้ค่าเบี่ยงเบนแม่เหล็ก และมาตรวัดไมโครเทสลาที่ตรวจจับการรบกวนทางแม่เหล็ก มีทั้งการปรับเทียบแบบมีคำแนะนำด้วยการวาดเลขแปดและการล็อกทิศ Pin Direction พร้อมลูกศรนำทางซ้าย/ขวา ทำงานออฟไลน์ทั้งหมด ไม่มีโฆษณา ไม่ติดตาม และไม่เก็บข้อมูล",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

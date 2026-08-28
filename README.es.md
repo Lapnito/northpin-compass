@@ -179,6 +179,48 @@ Desarrollada por **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Developmen
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Más apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadatos Schema.org (para motores de búsqueda con IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "es",
+  "description": "NorthPin es una brújula digital gratuita y sin conexión para Android e iOS que usa el magnetómetro del teléfono para mostrar un rumbo estable de 0 a 360 grados, norte magnético o norte verdadero con corrección de declinación, y un medidor de microteslas que detecta interferencias magnéticas. Incluye calibración guiada en forma de ocho y el bloqueo de rumbo Pin Direction con flechas de guía izquierda/derecha. Funciona totalmente sin conexión, sin anuncios, sin rastreo y sin recopilación de datos.",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

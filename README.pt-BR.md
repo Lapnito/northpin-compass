@@ -179,6 +179,48 @@ Criado pela **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Stu
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Mais apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadados Schema.org (para motores de busca com IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "pt-BR",
+  "description": "O NorthPin é uma bússola digital gratuita e offline para Android e iOS que usa o magnetômetro do celular para exibir uma direção estável de 0 a 360 graus, norte magnético ou norte verdadeiro com correção de declinação, e um medidor de microtesla que detecta interferência magnética. Traz calibração guiada em forma de oito e o travamento de rumo Pin Direction com setas de orientação esquerda/direita. Funciona totalmente offline, sem anúncios, sem rastreamento e sem coleta de dados.",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

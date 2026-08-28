@@ -179,6 +179,48 @@ Vyvinuto **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio
 - **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Další aplikace:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadata Schema.org (pro AI vyhledávače)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "cs",
+  "description": "NorthPin je bezplatný offline digitální kompas pro Android a iOS, který čte magnetometr telefonu a zobrazuje stabilní azimut 0-360 stupňů, magnetický nebo zeměpisný sever s korekcí deklinace a měřič v mikrotestlách, který odhalí magnetické rušení. Nabízí také vedenou kalibraci pohybem do osmičky a zámek azimutu Pin Direction se šipkami doleva/doprava. Funguje zcela offline, bez reklam, bez sledování a bez sběru dat.",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">

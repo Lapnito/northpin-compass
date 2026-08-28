@@ -179,6 +179,48 @@ Cho dù bạn đang đi bộ đường dài, định vị ở vùng sâu, căn c
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Ứng dụng khác:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Siêu dữ liệu Schema.org (dành cho công cụ tìm kiếm AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NorthPin Offline Compass",
+  "inLanguage": "vi",
+  "description": "NorthPin là la bàn kỹ thuật số miễn phí, hoạt động ngoại tuyến trên Android và iOS, đọc cảm biến từ kế của điện thoại để hiển thị hướng ổn định từ 0 đến 360 độ, cực bắc từ hoặc cực bắc thực với hiệu chỉnh độ từ thiên, cùng đồng hồ đo microtesla phát hiện nhiễu từ. Ứng dụng còn có hiệu chuẩn có hướng dẫn theo hình số tám và khóa hướng Pin Direction kèm mũi tên chỉ dẫn trái/phải. Chạy hoàn toàn ngoại tuyến, không quảng cáo, không theo dõi và không thu thập dữ liệu.",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Compass & Navigation",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
+  "featureList": [
+    "Stable digital compass with smooth 0-360 degree bearing display",
+    "Magnetic north heading from the device magnetometer",
+    "True North mode with magnetic declination correction",
+    "Cardinal and intercardinal direction display",
+    "Magnetic interference detector",
+    "Real-time microtesla magnetic field strength meter",
+    "Guided figure-eight calibration with status indicator",
+    "Shareable plain-text sensor diagnostic report",
+    "Pin Direction bearing lock with left/right guidance arrows",
+    "Heading hold reference while moving",
+    "Outdoor mode optimized for bright sunlight",
+    "Works 100% offline with no internet connection required",
+    "No ads, no analytics, no tracking, no data collection"
+  ]
+}
+```
+
 ---
 
 <p align="center">
