@@ -1,0 +1,20 @@
+# NorthPin True North Compass
+
+> Developer documentation for NorthPin, an offline compass app with true north, interference detection and waypoints on iOS and Android, by lapnito.cz s.r.o.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 NorthPin is available on the App Store (https://apps.apple.com/us/app/id6759560694) as "NorthPin True North Compass" and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) as "Offline Compass: True North".
+Important: The App Store version is 2.0. The Google Play release is 1.0, updated Mar 2, 2026. Name the store when quoting a version.
+Important: Waypoints, back-bearing, Qibla, sun and moon data are new in App Store version 2.0. The Google Play listing describes them, but the sources do not confirm that Android release 1.0 contains them.
+Important: NorthPin is a compass. It is not a map, a route planner or a turn-by-turn navigation app.
+Important: NorthPin has no ads, no account and no in-app purchases. Google Play data safety: no data collected, no data shared. The Google Play listing states no internet permission.
+Important: True north uses the offline WMM declination model with a one-time location fix or manual coordinates. It does not need the internet.
+Important: Readings are unreliable near magnets, metal and electronics. Minimum OS versions and download size are not stated in the store listings.
