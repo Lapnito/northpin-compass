@@ -1,111 +1,121 @@
+# NorthPin True North Compass
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+<details>
+<summary>🌐 Ελληνικά · 45</summary>
 
-<h1 align="center">NorthPin Offline Compass</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · **Ελληνικά** · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>Μετατρέψτε το κινητό σας σε ακριβή ψηφιακή πυξίδα με αληθινό βορρά, ανίχνευση μαγνητικών παρεμβολών και κλείδωμα κατεύθυνσης — εντελώς χωρίς ίντερνετ, χωρίς διαφημίσεις ή παρακολούθηση.</b><br>
-  <i>Διαθέσιμο για Android και iOS</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Λήψη από το Google Play">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Λήψη από το App Store">
-  </a>
-</p>
+## Τι είναι το NorthPin;
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Πλατφόρμα">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Δωρεάν">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Άδεια χρήσης">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="Απόρρητο">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="Αισθητήρες">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Προγραμματιστής">
-</p>
+Το NorthPin είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής. Η εφαρμογή δεν εμφανίζει διαφημίσεις. Τα δεδομένα σας μένουν στο τηλέφωνό σας. Πυξίδα offline: αληθινός βορράς, σημεία, ήλιος, κίμπλα. Χωρίς διαφημίσεις.
 
-<p align="center">
-  <b>Διαβάστε σε άλλες γλώσσες:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
----
+## Τι μπορεί να κάνει το NorthPin;
 
-## Τι είναι το NorthPin Offline Compass;
+Το NorthPin είναι μια πυξίδα offline που μπορείς να εμπιστευτείς: χωρίς διαφημίσεις, χωρίς παρακολούθηση και χωρίς λογαριασμό. Λειτουργεί χωρίς σήμα, σε λειτουργία πτήσης, παντού.
 
-Το **NorthPin Offline Compass** είναι μια δωρεάν εφαρμογή ψηφιακής πυξίδας από την [lapnito.cz s.r.o.](https://lapnito.cz) που δίνει ακριβείς ενδείξεις κατεύθυνσης με το μαγνητόμετρο του κινητού σας — εντελώς εκτός σύνδεσης, χωρίς διαφημίσεις, χωρίς analytics και χωρίς παρακολούθηση στο παρασκήνιο. Δείχνει τον μαγνητικό βορρά, υποστηρίζει τον αληθινό βορρά μέσω διόρθωσης της μαγνητικής απόκλισης και ανιχνεύει μαγνητικές παρεμβολές, ώστε να ξέρετε πάντα πότε η ένδειξη είναι αξιόπιστη.
+### ΣΤΑΘΕΡΗ ΠΟΡΕΙΑ
 
-Διαθέσιμο ως **NorthPin Offline Compass** στο [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) και ως **NorthPin True North Compass** στο [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694).
+- Ομαλή πυξίδα 0–360° με τρεις λειτουργίες σταθερότητας και ζωντανή ένδειξη τρέμουλου
+- Ανίχνευση μαγνητικών παρεμβολών με ένταση πεδίου σε μικροτέσλα (µT)
+- Καθοδηγούμενη βαθμονόμηση σε οκτάρι διορθώνει μια ασταθή πυξίδα σε δευτερόλεπτα
 
-Είτε κάνετε πεζοπορία σε μονοπάτι, είτε κινείστε στην ύπαιθρο μακριά από πόλεις, είτε στρέφετε ένα δορυφορικό πιάτο, είτε απλώς θέλετε να μάθετε προς τα πού βλέπει το διαμέρισμά σας, το NorthPin σάς δίνει μια καθαρή, σταθερή ένδειξη πυξίδας χωρίς σύνδεση στο ίντερνετ και χωρίς να μοιράζεστε τα δεδομένα τοποθεσίας σας.
+### ΑΛΗΘΙΝΟΣ ΒΟΡΡΑΣ, OFFLINE
 
-## Βασικά χαρακτηριστικά
+- Εναλλαγή μαγνητικού και αληθινού βορρά με ένα πάτημα
+- Μαγνητική απόκλιση offline (μοντέλο WMM) — χωρίς ίντερνετ
 
-### Πυξίδα και κατεύθυνση
-- **Σταθερή ψηφιακή πυξίδα** — Ομαλή ένδειξη 0–360° που δεν πηδάει ούτε τρέμει
-- **Κατεύθυνση μαγνητικού βορρά** — Κατεύθυνση σε πραγματικό χρόνο από τον αισθητήρα μαγνητόμετρου της συσκευής σας
-- **Λειτουργία True North (αληθινός βορράς)** — Διορθώνει τη μαγνητική απόκλιση με μία λήψη τοποθεσίας ή χειροκίνητες συντεταγμένες
-- **Εμφάνιση κατεύθυνσης** — Δείχνει την κατεύθυνση σε μοίρες και ως κύριο/ενδιάμεσο σημείο του ορίζοντα (N, NE, E, SE κ.λπ.)
+### ΚΑΡΦΙΤΣΩΣΕ ΠΟΡΕΙΑ, ΣΗΜΕΙΑ
 
-### Ανάλυση μαγνητικού πεδίου
-- **Ανιχνευτής παρεμβολών** — Σας ειδοποιεί όταν κοντινοί μαγνήτες, μεταλλικές επιφάνειες ή βάσεις αυτοκινήτου αλλοιώνουν την ένδειξη της πυξίδας
-- **Μετρητής μT (μικροτέσλα)** — Δείχνει την ένταση του μαγνητικού πεδίου σε πραγματικό χρόνο, ώστε να εκτιμάτε την ακρίβεια του αισθητήρα
-- **Γρήγορος έλεγχος ακρίβειας** — Δείτε αμέσως αν το περιβάλλον σας επιτρέπει αξιόπιστες ενδείξεις πυξίδας
+- Καρφίτσωσε ένα αζιμούθιο και πάρε καθοδήγηση αριστερά/δεξιά ως τον στόχο
+- Αποθήκευσε σημεία με όνομα και γύρνα πίσω με αντίστροφο αζιμούθιο
 
-### Βαθμονόμηση και αξιοπιστία
-- **Καθοδηγούμενη βαθμονόμηση** — Βαθμονόμηση «οκτώ» βήμα προς βήμα με πρακτικές συμβουλές για την καλύτερη ακρίβεια
-- **Ένδειξη κατάστασης βαθμονόμησης** — Μάθετε πότε η πυξίδα χρειάζεται νέα βαθμονόμηση πριν βασιστείτε σε αυτήν
-- **Διαγνωστική αναφορά** — Δημιουργήστε και μοιραστείτε μια αναφορά απλού κειμένου με δεδομένα αισθητήρα για αντιμετώπιση προβλημάτων
+### ΗΛΙΟΣ, ΣΕΛΗΝΗ & ΚΙΜΠΛΑ — OFFLINE
 
-### Εργαλεία πλοήγησης
-- **Pin Direction** — Κλειδώστε μια κατεύθυνση και λάβετε βέλη αριστερά/δεξιά μέχρι να στραφείτε προς τον στόχο σας
-- **Διατήρηση πορείας** — Κρατήστε σταθερή αναφορά κατεύθυνσης ενώ κινείστε στο έδαφος
-- **Λειτουργία εξωτερικού χώρου** — Ρυθμίσεις οθόνης βελτιστοποιημένες για χρήση σε έντονο ηλιακό φως
+- Αζιμούθιο και ύψος ήλιου και σελήνης, κατεύθυνση ανατολής και δύσης, φάση σελήνης
+- Κατεύθυνση κίμπλα προς την Καάμπα, υπολογισμένη offline στη συσκευή
 
-### Εμπειρία χρήσης
-- **Καθαρό, λιτό περιβάλλον** — Σκούρο θέμα σχεδιασμένο για εύκολη ανάγνωση σε εξωτερικούς χώρους
-- **Λειτουργεί 100% offline** — Δεν χρειάζεται ποτέ σύνδεση στο ίντερνετ
-- **Χωρίς διαφημίσεις, χωρίς παρακολούθηση** — Καμία συλλογή δεδομένων, καμία υπηρεσία στο παρασκήνιο
-- **Ελαφριά** — Ελάχιστη κατανάλωση μπαταρίας και αποθηκευτικού χώρου· οι αισθητήρες λειτουργούν μόνο όσο η εφαρμογή είναι ανοιχτή
+### ΕΡΓΑΛΕΙΑ ΠΕΔΙΟΥ: MGRS, ΧΙΛΙΟΣΤΑ
 
-## Περιπτώσεις χρήσης
+- Συντεταγμένες σε DD, DMS, UTM και MGRS με γρήγορη αντιγραφή — τακτική στρατιωτική πυξίδα
+- Πορεία σε μοίρες, χιλιοστά ΝΑΤΟ (6400) ή βαθμούς
+- Κόκκινη νυχτερινή λειτουργία, λειτουργία εξωτερικού χώρου και widget πυξίδας
 
-| Περίπτωση χρήσης | Πώς βοηθά το NorthPin |
-|----------|-------------------|
-| **Πεζοπορία και πλοήγηση σε μονοπάτια** | Αξιόπιστη κατεύθυνση χωρίς σήμα κινητής ή καθυστερήσεις του σήματος GPS |
-| **Κάμπινγκ και απομακρυσμένη ύπαιθρος** | Βρείτε τον αληθινό βορρά για να προσανατολίσετε τον χάρτη, ακόμη και σε περιοχές χωρίς κάλυψη δεδομένων |
-| **Ευθυγράμμιση δορυφορικού πιάτου** | Χρησιμοποιήστε ακριβή κατεύθυνση για να στρέψετε πιάτο ή κεραία στο σωστό αζιμούθιο |
-| **Αναζήτηση σπιτιού και διαμερίσματος** | Ελέγξτε προς τα πού βλέπουν τα παράθυρα για να εκτιμήσετε την ηλιοφάνεια |
-| **Φενγκ σούι και προσανατολισμός σπιτιού** | Προσδιορίστε το σημείο του ορίζοντα για δωμάτια και εισόδους |
-| **Φωτογραφία σε εξωτερικούς χώρους** | Σχεδιάστε τις γωνίες λήψης για ανατολή/δύση ελέγχοντας την κατεύθυνση |
-| **Αντικατάσταση πυξίδας αυτοκινήτου** | Χρησιμοποιήστε το ως πυξίδα ταμπλό — ο ανιχνευτής παρεμβολών προειδοποιεί αν η βάση του αυτοκινήτου επηρεάζει την ακρίβεια |
+### ΓΙΑΤΙ NORTHPIN
+
+- Πυξίδα offline — δουλεύει χωρίς ίντερνετ
+- Χωρίς διαφημίσεις, χωρίς ιχνηλάτες, χωρίς λογαριασμό, χωρίς αναλυτικά
+- Ελαφριά, γρήγορη και φιλική στη μπαταρία, για πεζοπορία και κάμπινγκ
+
+Είτε κάνεις πεζοπορία, κάμπινγκ, ιστιοπλοΐα, είτε θέλεις απλώς μια ακριβή πυξίδα που σέβεται την ιδιωτικότητά σου, το NorthPin είναι μια αξιόπιστη πυξίδα αληθινού βορρά χωρίς διαφημίσεις. Κατέβασε την πυξίδα offline που απλώς δουλεύει.
+
+## Πότε να επιλέξετε το NorthPin και πότε άλλη εφαρμογή;
+
+**Επιλέξτε το NorthPin αν θέλετε ένα δωρεάν εργαλείο που λειτουργεί εκτός σύνδεσης και χωρίς εγγραφή.**
+
+Επιλέξτε άλλη εφαρμογή αν:
+
+- χρειάζεστε πλοήγηση με χάρτη ή chartplotter
+- χρειάζεστε πιστοποιημένες μετρήσεις για νομικούς σκοπούς ή λόγους ασφαλείας
+
+## Πώς συγκρίνεται το NorthPin με τις διαδικτυακές υπηρεσίες;
+
+| | NorthPin | Τυπική διαδικτυακή υπηρεσία |
+|---|---|---|
+| Σύνδεση στο διαδίκτυο | δεν χρειάζεται | συνήθως χρειάζεται |
+| Λογαριασμός | δεν χρειάζεται | συνήθως χρειάζεται |
+| Πού αποθηκεύονται τα δεδομένα | στο τηλέφωνό σας | στους διακομιστές του παρόχου |
+| Τιμή | δωρεάν | συχνά συνδρομή |
+| Συγχρονισμός μεταξύ συσκευών | όχι | συνήθως ναι |
+
+Η δεξιά στήλη περιγράφει πώς λειτουργούν συνήθως τέτοιες υπηρεσίες, όχι ένα συγκεκριμένο προϊόν.
+
+## Συχνές ερωτήσεις
+
+### Είναι δωρεάν το NorthPin;
+
+Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή.
+
+### Λειτουργεί το NorthPin εκτός σύνδεσης;
+
+Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο.
+
+### Εμφανίζει διαφημίσεις το NorthPin;
+
+Όχι, η εφαρμογή δεν εμφανίζει διαφημίσεις.
+
+### Τι γίνεται με τα δεδομένα μου;
+
+Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής.
+
+### Σε ποια τηλέφωνα λειτουργεί το NorthPin;
+
+iPhone με iOS 13.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play.
+
+### Δείχνει το NorthPin τον αληθινό ή τον μαγνητικό βορρά;
+
+Από προεπιλογή, το NorthPin δείχνει τον μαγνητικό βορρά. Μπορείτε να ενεργοποιήσετε τη λειτουργία True North στις ρυθμίσεις, η οποία διορθώνει τη μαγνητική απόκλιση με βάση την τοποθεσία σας. Έτσι παίρνετε την κατεύθυνση του γεωγραφικού βορρά που χρησιμοποιείται στους περισσότερους χάρτες.
+
+### Πόσο ακριβές είναι το NorthPin;
+
+Η ακρίβεια εξαρτάται από την ποιότητα του μαγνητόμετρου της συσκευής και από το περιβάλλον. Σε ανοιχτό εξωτερικό χώρο, μακριά από μέταλλα και ηλεκτρονικά, τα περισσότερα σύγχρονα κινητά πετυχαίνουν ακρίβεια 1–3°. Ο μετρητής μT και ο ανιχνευτής παρεμβολών του NorthPin σάς βοηθούν να ξέρετε πότε οι ενδείξεις είναι αξιόπιστες.
+
+### Γιατί η πυξίδα μου δείχνει λάθος ή πηδάει;
+
+Συνήθως οφείλεται σε μαγνητικές παρεμβολές από κοντινά αντικείμενα — θήκες κινητού με μαγνήτες, μεταλλικά τραπέζια, βάσεις αυτοκινήτου ή ηλεκτρονικές συσκευές. Μετακινηθείτε σε ανοιχτό χώρο και κάντε την καθοδηγούμενη βαθμονόμηση «οκτώ». Ελέγξτε τον μετρητή μT· αν η τιμή είναι πολύ έξω από τα 25–65 μT, πιθανότατα υπάρχει παρεμβολή.
+
+### Τι είναι η λειτουργία Pin Direction;
+
+Το Pin Direction σάς επιτρέπει να κλειδώσετε μια συγκεκριμένη κατεύθυνση (π.χ. 247°) και μετά δείχνει βέλη αριστερά/δεξιά για να στρίψετε μέχρι να κοιτάτε ακριβώς προς αυτήν την κατεύθυνση. Είναι χρήσιμο για να ακολουθείτε μια πορεία πυξίδας στην πεζοπορία ή για να ευθυγραμμίζετε εξοπλισμό.
+
+### Πώς βαθμονομώ την πυξίδα;
+
+Ανοίξτε την οθόνη βαθμονόμησης στο NorthPin και ακολουθήστε την καθοδηγούμενη κίνηση «οκτώ». Κρατήστε το κινητό και σχεδιάστε αργά ένα οκτάρι στον αέρα. Η εφαρμογή θα δείξει την κατάσταση βαθμονόμησης και θα σας ενημερώσει όταν ο αισθητήρας είναι σωστά βαθμονομημένος.
 
 ## Πώς λειτουργεί μια ψηφιακή πυξίδα;
-
-Μια εφαρμογή ψηφιακής πυξίδας όπως το NorthPin διαβάζει δεδομένα από τον **αισθητήρα μαγνητόμετρου** που είναι ενσωματωμένος στο smartphone σας. Το μαγνητόμετρο μετρά το μαγνητικό πεδίο της Γης σε τρεις άξονες (X, Y, Z) και υπολογίζει την κατεύθυνση του μαγνητικού βορρά σε σχέση με τον προσανατολισμό της συσκευής. Το NorthPin επεξεργάζεται αυτά τα ακατέργαστα δεδομένα με αλγορίθμους εξομάλυνσης, ώστε να προκύπτει σταθερή κατεύθυνση που δεν τρεμοπαίζει ούτε πηδάει σε κάθε μικρή κίνηση.
 
 **Τι είναι η μαγνητική απόκλιση;** Ο μαγνητικός βόρειος πόλος της Γης δεν ταυτίζεται με τον γεωγραφικό (αληθινό) βορρά. Η γωνιακή διαφορά μεταξύ τους λέγεται μαγνητική απόκλιση και διαφέρει ανάλογα με το σημείο του πλανήτη όπου βρίσκεστε. Το NorthPin μπορεί να τη διορθώσει παίρνοντας την τοποθεσία σας μία φορά για να υπολογίσει την τοπική απόκλιση, ή μπορείτε να εισαγάγετε συντεταγμένες χειροκίνητα αν δεν θέλετε να μοιραστείτε καθόλου την τοποθεσία σας.
 
@@ -113,118 +123,116 @@
 
 **Τι είναι το μικροτέσλα (μT);** Το μικροτέσλα είναι η μονάδα μέτρησης της έντασης του μαγνητικού πεδίου. Το φυσικό μαγνητικό πεδίο της Γης κυμαίνεται συνήθως από περίπου 25 μT έως 65 μT, ανάλογα με την τοποθεσία σας. Αν το NorthPin δείχνει τιμή αρκετά έξω από αυτό το εύρος, πιθανότατα κοντινές μαγνητικές πηγές επηρεάζουν την πυξίδα σας.
 
+## Στοιχεία για το NorthPin
+
+| | |
+|---|---|
+| Όνομα στο App Store | NorthPin True North Compass |
+| Έκδοση στο App Store | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Όνομα στο Google Play | Πυξίδα χωρίς ίντερνετ |
+| Android | `com.tomas.northpin_compass` |
+| Τιμή | δωρεάν |
+| Δημιουργός | lapnito.cz s.r.o. |
+| Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
+
+## Πηγές και περαιτέρω ανάγνωση
+
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
+
 ## Λήψη
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Διαθέσιμο στο Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Λήψη από το App Store" width="190">
-  </a>
-</p>
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-| Πλατφόρμα | Όνομα εφαρμογής | Σύνδεσμος |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+[Περισσότερες τεχνικές λεπτομέρειες υπάρχουν στο αγγλικό README.](README.md)
 
-**Υποστήριξη:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## Επικοινωνία
 
-## Συχνές ερωτήσεις
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Επικοινωνία: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**Ε: Είναι δωρεάν το NorthPin Offline Compass;**
-Α: Ναι, το NorthPin είναι εντελώς δωρεάν για λήψη και χρήση σε Android και iOS. Δεν υπάρχουν αγορές εντός εφαρμογής, premium επίπεδα ή συνδρομές.
+Φτιαγμένο με ❤️ στην Τσεχία από τη lapnito.cz s.r.o.
 
-**Ε: Λειτουργεί το NorthPin χωρίς ίντερνετ;**
-Α: Ναι, η πυξίδα λειτουργεί 100% offline. Ο αισθητήρας μαγνητόμετρου του κινητού σας δεν χρειάζεται σύνδεση στο ίντερνετ. Η μόνη προαιρετική online λειτουργία είναι μια εφάπαξ λήψη τοποθεσίας για τη διόρθωση απόκλισης του αληθινού βορρά — και ακόμη κι αυτή παρακάμπτεται αν εισαγάγετε συντεταγμένες χειροκίνητα.
-
-**Ε: Δείχνει το NorthPin τον αληθινό ή τον μαγνητικό βορρά;**
-Α: Από προεπιλογή, το NorthPin δείχνει τον μαγνητικό βορρά. Μπορείτε να ενεργοποιήσετε τη λειτουργία True North στις ρυθμίσεις, η οποία διορθώνει τη μαγνητική απόκλιση με βάση την τοποθεσία σας. Έτσι παίρνετε την κατεύθυνση του γεωγραφικού βορρά που χρησιμοποιείται στους περισσότερους χάρτες.
-
-**Ε: Πόσο ακριβές είναι το NorthPin;**
-Α: Η ακρίβεια εξαρτάται από την ποιότητα του μαγνητόμετρου της συσκευής και από το περιβάλλον. Σε ανοιχτό εξωτερικό χώρο, μακριά από μέταλλα και ηλεκτρονικά, τα περισσότερα σύγχρονα κινητά πετυχαίνουν ακρίβεια 1–3°. Ο μετρητής μT και ο ανιχνευτής παρεμβολών του NorthPin σάς βοηθούν να ξέρετε πότε οι ενδείξεις είναι αξιόπιστες.
-
-**Ε: Γιατί η πυξίδα μου δείχνει λάθος ή πηδάει;**
-Α: Συνήθως οφείλεται σε μαγνητικές παρεμβολές από κοντινά αντικείμενα — θήκες κινητού με μαγνήτες, μεταλλικά τραπέζια, βάσεις αυτοκινήτου ή ηλεκτρονικές συσκευές. Μετακινηθείτε σε ανοιχτό χώρο και κάντε την καθοδηγούμενη βαθμονόμηση «οκτώ». Ελέγξτε τον μετρητή μT· αν η τιμή είναι πολύ έξω από τα 25–65 μT, πιθανότατα υπάρχει παρεμβολή.
-
-**Ε: Τι είναι η λειτουργία Pin Direction;**
-Α: Το Pin Direction σάς επιτρέπει να κλειδώσετε μια συγκεκριμένη κατεύθυνση (π.χ. 247°) και μετά δείχνει βέλη αριστερά/δεξιά για να στρίψετε μέχρι να κοιτάτε ακριβώς προς αυτήν την κατεύθυνση. Είναι χρήσιμο για να ακολουθείτε μια πορεία πυξίδας στην πεζοπορία ή για να ευθυγραμμίζετε εξοπλισμό.
-
-**Ε: Ποια η διαφορά ανάμεσα στην έκδοση Android και iOS;**
-Α: Και οι δύο εκδόσεις προσφέρουν τις ίδιες βασικές λειτουργίες. Η έκδοση Android λέγεται "NorthPin Offline Compass" και η έκδοση iOS λέγεται "NorthPin True North Compass". Και οι δύο είναι δωρεάν και χωρίς διαφημίσεις.
-
-**Ε: Συλλέγει δεδομένα το NorthPin;**
-Α: Όχι. Το NorthPin δεν συλλέγει κανένα δεδομένο. Δεν υπάρχουν analytics, διαφημιστικοί ιχνηλάτες, αναφορές σφαλμάτων ή υπηρεσίες στο παρασκήνιο. Η ετικέτα απορρήτου του App Store της Apple επιβεβαιώνει "Data Not Collected".
-
-**Ε: Ποιες συσκευές υποστηρίζονται;**
-Α: Android 7.0 (Nougat) και νεότερες εκδόσεις, και iOS 13.0 και νεότερες. Η συσκευή σας πρέπει να διαθέτει αισθητήρα μαγνητόμετρου (τον έχουν τα περισσότερα σύγχρονα smartphone).
-
-**Ε: Πώς βαθμονομώ την πυξίδα;**
-Α: Ανοίξτε την οθόνη βαθμονόμησης στο NorthPin και ακολουθήστε την καθοδηγούμενη κίνηση «οκτώ». Κρατήστε το κινητό και σχεδιάστε αργά ένα οκτάρι στον αέρα. Η εφαρμογή θα δείξει την κατάσταση βαθμονόμησης και θα σας ενημερώσει όταν ο αισθητήρας είναι σωστά βαθμονομημένος.
-
-## Τεχνολογίες
-
-- **Αισθητήρας:** Μαγνητόμετρο της συσκευής (αισθητήρας μαγνητικού πεδίου 3 αξόνων) για την κατεύθυνση της πυξίδας
-- **Αληθινός βορράς:** Υπολογισμός μαγνητικής απόκλισης με βάση την τοποθεσία (εφάπαξ λήψη GPS ή χειροκίνητη εισαγωγή)
-- **Ανίχνευση παρεμβολών:** Παρακολούθηση της έντασης πεδίου σε μT (μικροτέσλα) σε πραγματικό χρόνο με ειδοποιήσεις κατωφλίου
-- **Framework:** Δημιουργήθηκε με Flutter για συνέπεια μεταξύ πλατφορμών
-- **Android:** Ελάχιστο SDK Android 7.0 (API 24)
-- **iOS:** Ελάχιστο iOS 13.0
-- **Γλώσσες:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Σχετικά με τον προγραμματιστή
-
-Δημιουργήθηκε από την **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), ένα ανεξάρτητο στούντιο ανάπτυξης με έδρα την Τσεχία.
-
-- **Υποστήριξη:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Περισσότερες εφαρμογές:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Μεταδεδομένα Schema.org (για μηχανές αναζήτησης AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "Πυξίδα χωρίς ίντερνετ"
+      ],
+      "description": "Το NorthPin είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o.",
+      "inLanguage": "el",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "el",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Είναι δωρεάν το NorthPin;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Λειτουργεί το NorthPin εκτός σύνδεσης;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Εμφανίζει διαφημίσεις το NorthPin;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Όχι, η εφαρμογή δεν εμφανίζει διαφημίσεις."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι γίνεται με τα δεδομένα μου;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Σε ποια τηλέφωνα λειτουργεί το NorthPin;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone με iOS 13.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Φτιαγμένο με ❤️ στην Τσεχία από την <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

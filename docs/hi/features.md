@@ -2,7 +2,7 @@
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। 2026-11-27 को स्टोर से मिलान किया गया।
 
-नीचे के जवाब स्टोर लिस्टिंग पर आधारित हैं। Google Play पर रिलीज़ 1.0 और App Store पर 2.0 है, देखें [limitations.md](limitations.md)।
+नीचे के जवाब स्टोर लिस्टिंग पर आधारित हैं। Google Play पर रिलीज़ 2.2 और App Store पर 2.0 है, देखें [limitations.md](limitations.md)।
 
 ## क्या NorthPin बिना इंटरनेट के चलता है?
 

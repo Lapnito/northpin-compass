@@ -14,10 +14,6 @@ Die Genauigkeit hängt vom Magnetometer des Handys und von der Umgebung ab. Laut
 
 Nein, NorthPin braucht das Magnetometer des Handys, um eine Richtung anzuzeigen.
 
-## Ist die Android-Version genauso wie die iPhone-Version?
-
-Die Quellen bestätigen das nicht. Der App Store hat Version 2.0. Google Play hat Version 1.0, zuletzt aktualisiert am "Mar 2, 2026" (2. März 2026). Wegpunkte, Rückpeilung, Qibla, Sonnen- und Monddaten und zusätzliche Koordinatenformate stehen in den Versionshinweisen zu 2.0 im App Store als neu. Der Text des Google-Play-Eintrags beschreibt sie ebenfalls, aber die Quellen zeigen nicht, dass die Android-Version 1.0 sie enthält.
-
 ## Ist NorthPin eine Karte oder ein Routenplaner?
 
 Die Quellen beschreiben keine Karten, keine Routen und keine Abbiegehinweise. NorthPin zeigt eine Richtung, eine fixierte Peilung, die Richtungen gespeicherter Wegpunkte und Koordinaten an. Für eine Route auf einer Karte ist eine Karten-App oder eine Papierkarte die bessere Wahl.
@@ -32,7 +28,7 @@ Die Quellen beschreiben keine Sicherung, keine Synchronisierung und kein Konto.
 
 ## Welche Angaben fehlen in den Store-Einträgen?
 
-- Mindestversionen von iOS und Android.
+- Mindestversion Android: im Store-Eintrag nicht angegeben
 - Downloadgröße.
 - Der Text zu den Neuerungen der Google-Play-Version.
 - Ein Genauigkeitswert in Grad.

@@ -2,7 +2,7 @@
 
 Spravuje vývojář (lapnito.cz s.r.o.). Ověřeno podle obchodů 2026-11-27.
 
-Odpovědi níže vycházejí ze záznamů v obchodech. Google Play má vydání 1.0 a App Store verzi 2.0, viz [limitations.md](limitations.md).
+Odpovědi níže vycházejí ze záznamů v obchodech. Google Play má vydání 2.2 a App Store verzi 2.0, viz [limitations.md](limitations.md).
 
 ## Funguje NorthPin offline?
 

@@ -10,7 +10,7 @@ NorthPin je v App Storu uveden jako "NorthPin True North Compass" a na Google Pl
 
 ## Jaká verze NorthPin je aktuální?
 
-K 2026-11-27 má NorthPin v App Storu verzi 2.0 a na Google Play vydání 1.0. Vydání na Google Play bylo naposledy aktualizováno "Mar 2, 2026" (2. března 2026). Co to znamená pro novější funkce, popisují [changelog.md](changelog.md) a [limitations.md](limitations.md).
+K 2026-12-22 má NorthPin v App Storu verzi 2.0 a na Google Play vydání 2.2. → [changelog.md](changelog.md)
 
 ## Kde najdu zbytek dokumentace k NorthPin?
 

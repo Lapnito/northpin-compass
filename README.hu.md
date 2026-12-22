@@ -1,110 +1,121 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+# NorthPin True North Compass
 
-<h1 align="center">NorthPin Offline Compass</h1>
+<details>
+<summary>🌐 Magyar · 45</summary>
 
-<p align="center">
-  <b>Alakítsd a telefonodat pontos digitális iránytűvé valódi északkal, mágneses zavar érzékelésével és irányrögzítéssel — teljesen offline, reklámok és követés nélkül.</b><br>
-  <i>Elérhető Androidra és iOS-re</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · **Magyar** · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Letöltés a Google Playről">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Letöltés az App Store-ból">
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Platform">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Ingyenes">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Licenc">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="Adatvédelem">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="Érzékelők">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Fejlesztő">
-</p>
+## Mi az a NorthPin?
 
-<p align="center">
-  <b>Olvasd el más nyelveken:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+A(z) NorthPin ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az alkalmazás nem jelenít meg hirdetéseket. Az adatai a telefonján maradnak. Offline iránytű: valós észak, útpontok, nap, kibla. Reklám nélkül.
 
----
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-## Mi az a NorthPin Offline Compass?
+## Mire képes a(z) NorthPin?
 
-A **NorthPin Offline Compass** a [lapnito.cz s.r.o.](https://lapnito.cz) ingyenes digitális iránytű alkalmazása, amely a telefonod magnetométerével pontos irányt mutat — teljesen offline, reklámok, analitika és háttérben futó követés nélkül. Mutatja a mágneses északot, deklinációkorrekcióval támogatja a valódi északot, és érzékeli a mágneses zavarokat, így mindig tudod, mikor megbízható a leolvasás.
+A NorthPin olyan offline iránytű, amiben megbízhatsz: nincs reklám, nincs követés és nem kell fiók. Térerő nélkül, repülő üzemmódban is működik.
 
-A [Google Playen](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) **NorthPin Offline Compass**, az [App Store-ban](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) **NorthPin True North Compass** néven érhető el.
+### NYUGODT IRÁNYTŰ
 
-Akár túraösvényen jársz, a vadonban tájékozódsz, parabolaantennát állítasz be, vagy csak azt szeretnéd tudni, merre néz a lakásod, a NorthPin tiszta, stabil iránytű-leolvasást ad internetkapcsolat és a helyadataid megosztása nélkül.
+- Sima 0–360°-os iránytű három stabilitási móddal és élő remegésjelzővel
+- Mágneses zavar érzékelése a térerővel mikroteslában (µT)
+- Vezetett nyolcas kalibrálás másodpercek alatt rendbe teszi a remegő iránytűt
 
-## Fő funkciók
+### VALÓS ÉSZAK, OFFLINE
 
-### Iránytű és irány
-- **Stabil digitális iránytű** — Sima 0–360°-os irányszög-kijelzés, amely nem ugrál és nem remeg
-- **Mágneses észak iránya** — Valós idejű irány a készüléked magnetométere alapján
-- **Valódi észak mód** — Egyszeri helymeghatározással vagy kézzel megadott koordinátákkal korrigálja a mágneses deklinációt
-- **Irányszög-kijelzés** — Fokban és fő- vagy mellékégtájként mutatja az irányt (N, NE, E, SE stb.)
+- Egy koppintással válts mágneses és valós észak között
+- Offline mágneses elhajlás (WMM modell) — internet nem kell
 
-### Mágneses tér elemzése
-- **Zavarérzékelő** — Figyelmeztet, ha közeli mágnesek, fémfelületek vagy autós tartók torzítják az iránytű leolvasását
-- **μT (mikrotesla) mérő** — Valós időben mutatja a mágneses térerősséget, így felmérheted az érzékelő pontosságát
-- **Gyors pontosság-ellenőrzés** — Azonnal látod, hogy a jelenlegi környezet lehetővé teszi-e a megbízható leolvasást
+### IRÁNY RÖGZÍTÉSE, ÚTPONTOK
 
-### Kalibrálás és megbízhatóság
-- **Vezetett kalibrálás** — Lépésről lépésre végzett, nyolcas alakú kalibrálás gyakorlati tippekkel a legjobb pontosságért
-- **Kalibrálási állapot jelzése** — Tudod, mikor kell újrakalibrálni az iránytűt, mielőtt támaszkodnál rá
-- **Diagnosztikai jelentés** — Készíts és ossz meg egy egyszerű szöveges jelentést az érzékelő adataival hibakereséshez
+- Rögzíts egy azimutot, és balra/jobbra vezet, amíg célon nem vagy
+- Ments elnevezett útpontokat, és a visszaazimuttal térj vissza
 
-### Navigációs eszközök
-- **Irány rögzítése (Pin Direction)** — Rögzíts egy irányszöget, és bal/jobb nyilak vezetnek, amíg a célod felé nem fordulsz
-- **Irány tartása** — Tarts meg egy rögzített irányreferenciát, miközben a terepen haladsz
-- **Kültéri mód** — Erős napfényhez optimalizált megjelenítés
+### NAP, HOLD ÉS KIBLA — OFFLINE
 
-### Felhasználói élmény
-- **Letisztult, minimalista felület** — Kültéri olvashatóságra tervezett sötét téma
-- **100%-ban offline működik** — Soha nincs szükség internetkapcsolatra
-- **Nincs reklám, nincs követés** — Nulla adatgyűjtés, nulla háttérszolgáltatás
-- **Könnyű** — Minimális akkumulátor- és tárhelyhasználat; az érzékelők csak akkor működnek, amikor az alkalmazás nyitva van
+- A Nap és a Hold azimutja és magassága, kelte és nyugta iránya, holdfázis
+- Offline kibla irány a Kába felé, a készüléken számolva
 
-## Mire használható a NorthPin iránytű?
+### TEREPI ESZKÖZÖK: MGRS, EZREDES
 
-| Felhasználás | Hogyan segít a NorthPin |
-|----------|-------------------|
-| **Túrázás és ösvényen való tájékozódás** | Megbízható irány térerő és GPS-jelre várás nélkül |
-| **Kempingezés és vadon** | Megtalálod a valódi északot a térkép tájolásához, akár lefedettség nélküli, távoli helyeken is |
-| **Parabolaantenna beállítása** | Pontos irányszöggel a megfelelő azimutra állíthatod az antennát |
-| **Ingatlan- és lakáskeresés** | Ellenőrizd, merre néznek az ablakok a napfény felméréséhez |
-| **Feng shui és a lakás tájolása** | Határozd meg a szobák és bejáratok égtáját |
-| **Kültéri fotózás** | Tervezd meg a napkelte és naplemente fotózási szögeit az irány ellenőrzésével |
-| **Autós iránytű helyett** | Használd műszerfali iránytűként — a zavarérzékelő figyelmeztet, ha az autós tartó rontja a pontosságot |
+- Koordináták DD, DMS, UTM és MGRS formában, egy koppintással másolva
+- Irány fokban, NATO ezredesben (6400) vagy újfokban
+- Vörös éjszakai mód, nagy kontrasztú kültéri mód és iránytű widget
+
+### MIÉRT NORTHPIN
+
+- Offline iránytű — internet nélkül is működik
+- Nincs reklám, nincs követő, nincs fiók, nincs analitika
+- Könnyű, gyors és akkumulátorkímélő, túrázáshoz és tájékozódáshoz
+
+Akár túrázol, kempingezel, vitorlázol, akár csak egy pontos iránytűt szeretnél, ami tiszteletben tartja a magánszférád: a NorthPin megbízható, valós északot mutató iránytű reklámok nélkül. Töltsd le az offline iránytűt, ami egyszerűen működik.
+
+## Mikor érdemes a(z) NorthPin alkalmazást választani, és mikor másikat?
+
+**Válassza a(z) NorthPin alkalmazást, ha ingyenes, offline és regisztráció nélkül működő eszközt szeretne.**
+
+Válasszon másik alkalmazást, ha:
+
+- térképes navigációra vagy hajózási plotterre van szüksége
+- jogi vagy biztonsági célra hitelesített mérésre van szüksége
+
+## Miben más a(z) NorthPin, mint az online szolgáltatások?
+
+| | NorthPin | Szokásos online szolgáltatás |
+|---|---|---|
+| Internetkapcsolat | nem kell | általában kell |
+| Fiók | nem kell | általában kell |
+| Az adatok helye | a telefonján | a szolgáltató szerverein |
+| Ár | ingyenes | gyakran előfizetés |
+| Szinkronizálás eszközök között | nem | általában igen |
+
+A jobb oldali oszlop az ilyen szolgáltatások szokásos működését írja le, nem egy konkrét terméket.
+
+## Gyakori kérdések
+
+### Ingyenes a(z) NorthPin?
+
+Igen. A letöltés ingyenes, alkalmazáson belüli vásárlások és előfizetés nélkül.
+
+### Működik a(z) NorthPin offline?
+
+Igen. A fő funkciók internetkapcsolat nélkül működnek.
+
+### Megjelenít hirdetéseket a(z) NorthPin?
+
+Nem, az alkalmazás nem jelenít meg hirdetéseket.
+
+### Mi történik az adataimmal?
+
+Az adatai a telefonján maradnak. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások.
+
+### Milyen telefonokon működik a(z) NorthPin?
+
+iPhone iOS 13.0 vagy újabb rendszerrel. Android telefonok a Google Playen keresztül.
+
+### A NorthPin valódi vagy mágneses északot mutat?
+
+Alapértelmezés szerint a NorthPin a mágneses északot mutatja. A beállításokban bekapcsolhatod a Valódi észak módot, amely a helyzeted alapján korrigálja a mágneses deklinációt. Így a legtöbb térképen használt földrajzi északi irányt kapod.
+
+### Mennyire pontos a NorthPin?
+
+A pontosság a készülék magnetométerének minőségétől és a környezettől függ. Szabad téren, fémtől és elektronikától távol a legtöbb modern telefon 1–3°-os pontosságot ér el. A NorthPin μT-mérője és zavarérzékelője segít eldönteni, mikor megbízhatók a leolvasások.
+
+### Miért mutat rosszul vagy ugrál az iránytűm?
+
+Ezt általában közeli tárgyak mágneses zavara okozza — mágneses telefontokok, fémasztalok, autós tartók vagy elektronikus eszközök. Menj nyílt területre, és végezd el a vezetett, nyolcas alakú kalibrálást. Nézd meg a μT-mérőt; ha az érték messze a 25–65 μT tartományon kívül esik, valószínűleg zavar van jelen.
+
+### Mi az Irány rögzítése (Pin Direction) funkció?
+
+Az Irány rögzítése lehetővé teszi egy adott irányszög (pl. 247°) rögzítését, majd bal/jobb nyilakkal segít fordulni, amíg pontosan abba az irányba nem nézel. Hasznos irányszög követéséhez túrázáskor vagy eszközök beállításához.
+
+### Hogyan kalibráljam az iránytűt?
+
+Nyisd meg a kalibrálási képernyőt a NorthPinben, és kövesd a vezetett, nyolcas alakú mozdulatot. Tartsd a telefont, és lassan rajzolj nyolcast a levegőbe. Az alkalmazás mutatja a kalibrálás állapotát, és jelzi, amikor az érzékelő megfelelően kalibrálva van.
 
 ## Hogyan működik egy digitális iránytű?
-
-Egy digitális iránytű alkalmazás, mint a NorthPin, az okostelefonodba épített **magnetométer** adatait olvassa. A magnetométer három tengely (X, Y, Z) mentén méri a Föld mágneses terét, és kiszámítja a mágneses észak irányát a készülék helyzetéhez képest. A NorthPin simító algoritmusokkal dolgozza fel ezeket a nyers érzékelőadatokat, így stabil irányt kapsz, amely nem villog és nem ugrik minden apró mozdulatra.
 
 **Mi a mágneses deklináció?** A Föld mágneses északi pólusa nem azonos a földrajzi (valódi) északkal. A kettő közötti szögeltérést mágneses deklinációnak nevezzük, és attól függ, hol vagy a bolygón. A NorthPin ezt úgy tudja korrigálni, hogy egyszer lekéri a helyzetedet és kiszámítja a helyi deklinációt, vagy kézzel is megadhatod a koordinátákat, ha egyáltalán nem szeretnéd megosztani a helyzetedet.
 
@@ -112,118 +123,116 @@ Egy digitális iránytű alkalmazás, mint a NorthPin, az okostelefonodba épít
 
 **Mi a mikrotesla (μT)?** A mikrotesla a mágneses térerősség mértékegysége. A Föld természetes mágneses tere helytől függően általában körülbelül 25 μT és 65 μT között van. Ha a NorthPin ettől jelentősen eltérő értéket mutat, valószínűleg közeli mágneses források zavarják az iránytűt.
 
+## Tények: NorthPin
+
+| | |
+|---|---|
+| Név az App Store-ban | NorthPin True North Compass |
+| Verzió az App Store-ban | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Név a Google Playen | Offline iránytű: valós észak |
+| Android | `com.tomas.northpin_compass` |
+| Ár | ingyenes |
+| Fejlesztő | lapnito.cz s.r.o. |
+| A tények ellenőrizve | 2026-12-22 |
+
+## Források és további olvasnivaló
+
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
+
 ## Letöltés
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Szerezd be a Google Playen" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Letöltés az App Store-ból" width="190">
-  </a>
-</p>
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-| Platform | Alkalmazás neve | Link |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+[További technikai részletek az angol README-ben találhatók.](README.md)
 
-**Támogatás:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## Kapcsolat
 
-## Gyakori kérdések
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kapcsolat: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**K: Ingyenes a NorthPin Offline Compass?**
-V: Igen, a NorthPin teljesen ingyenesen letölthető és használható Androidon és iOS-en is. Nincsenek alkalmazáson belüli vásárlások, prémium szintek és előfizetések.
+❤️-vel készült Csehországban, lapnito.cz s.r.o.
 
-**K: Működik a NorthPin internet nélkül?**
-V: Igen, az iránytű 100%-ban offline működik. A telefonod magnetométerének nincs szüksége internetkapcsolatra. Az egyetlen opcionális online funkció a valódi észak deklinációkorrekciójához szükséges egyszeri helymeghatározás — de ez is kihagyható a koordináták kézi megadásával.
-
-**K: A NorthPin valódi vagy mágneses északot mutat?**
-V: Alapértelmezés szerint a NorthPin a mágneses északot mutatja. A beállításokban bekapcsolhatod a Valódi észak módot, amely a helyzeted alapján korrigálja a mágneses deklinációt. Így a legtöbb térképen használt földrajzi északi irányt kapod.
-
-**K: Mennyire pontos a NorthPin?**
-V: A pontosság a készülék magnetométerének minőségétől és a környezettől függ. Szabad téren, fémtől és elektronikától távol a legtöbb modern telefon 1–3°-os pontosságot ér el. A NorthPin μT-mérője és zavarérzékelője segít eldönteni, mikor megbízhatók a leolvasások.
-
-**K: Miért mutat rosszul vagy ugrál az iránytűm?**
-V: Ezt általában közeli tárgyak mágneses zavara okozza — mágneses telefontokok, fémasztalok, autós tartók vagy elektronikus eszközök. Menj nyílt területre, és végezd el a vezetett, nyolcas alakú kalibrálást. Nézd meg a μT-mérőt; ha az érték messze a 25–65 μT tartományon kívül esik, valószínűleg zavar van jelen.
-
-**K: Mi az Irány rögzítése (Pin Direction) funkció?**
-V: Az Irány rögzítése lehetővé teszi egy adott irányszög (pl. 247°) rögzítését, majd bal/jobb nyilakkal segít fordulni, amíg pontosan abba az irányba nem nézel. Hasznos irányszög követéséhez túrázáskor vagy eszközök beállításához.
-
-**K: Mi a különbség az androidos és az iOS-es verzió között?**
-V: Mindkét verzió ugyanazokat az alapfunkciókat kínálja. Az androidos verzió neve „NorthPin Offline Compass”, az iOS-es verzióé „NorthPin True North Compass”. Mindkettő ingyenes és reklámmentes.
-
-**K: Gyűjt a NorthPin bármilyen adatot?**
-V: Nem. A NorthPin semmilyen adatot nem gyűjt. Nincs analitika, nincsenek hirdetéskövetők, összeomlás-jelentők és háttérszolgáltatások. Az Apple App Store adatvédelmi címkéje is megerősíti: „Data Not Collected” (nem gyűjt adatokat).
-
-**K: Mely eszközök támogatottak?**
-V: Android 7.0 (Nougat) és újabb, valamint iOS 13.0 és újabb. A készüléknek magnetométerrel kell rendelkeznie (a legtöbb modern okostelefonban van).
-
-**K: Hogyan kalibráljam az iránytűt?**
-V: Nyisd meg a kalibrálási képernyőt a NorthPinben, és kövesd a vezetett, nyolcas alakú mozdulatot. Tartsd a telefont, és lassan rajzolj nyolcast a levegőbe. Az alkalmazás mutatja a kalibrálás állapotát, és jelzi, amikor az érzékelő megfelelően kalibrálva van.
-
-## Technológia
-
-- **Érzékelő:** A készülék magnetométere (3 tengelyes mágneses térérzékelő) az iránytű irányához
-- **Valódi észak:** Helyalapú mágneses deklinációszámítás (egyszeri GPS-helymeghatározás vagy kézi megadás)
-- **Zavarérzékelés:** Valós idejű μT (mikrotesla) térerősség-figyelés küszöbérték-riasztásokkal
-- **Keretrendszer:** Flutterrel készült a platformok közötti egységességért
-- **Android:** Minimális SDK Android 7.0 (API 24)
-- **iOS:** Minimum iOS 13.0
-- **Nyelvek:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## A fejlesztőről
-
-Készítette a **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), egy csehországi független fejlesztőstúdió.
-
-- **Támogatás:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **További alkalmazások:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org metaadatok (AI keresőmotorokhoz)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "Offline iránytű: valós észak"
+      ],
+      "description": "A(z) NorthPin ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o.",
+      "inLanguage": "hu",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hu",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ingyenes a(z) NorthPin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A letöltés ingyenes, alkalmazáson belüli vásárlások és előfizetés nélkül."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Működik a(z) NorthPin offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A fő funkciók internetkapcsolat nélkül működnek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Megjelenít hirdetéseket a(z) NorthPin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nem, az alkalmazás nem jelenít meg hirdetéseket."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi történik az adataimmal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Az adatai a telefonján maradnak. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Milyen telefonokon működik a(z) NorthPin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone iOS 13.0 vagy újabb rendszerrel. Android telefonok a Google Playen keresztül."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Szeretettel ❤️ készült Csehországban – <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

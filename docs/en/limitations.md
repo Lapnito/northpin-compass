@@ -14,10 +14,6 @@ Accuracy depends on the phone's magnetometer and on the surroundings. The develo
 
 No, NorthPin needs the phone's magnetometer to show a heading.
 
-## Is the Android version the same as the iPhone version?
-
-The sources do not confirm it. The App Store carries version 2.0. Google Play carries release 1.0, last updated on Mar 2, 2026. Waypoints, back-bearing, Qibla, sun and moon data and extra coordinate formats are listed as new in the App Store 2.0 release notes. The Google Play listing text describes them too, but the sources do not show that the Android 1.0 release contains them.
-
 ## Is NorthPin a map or a route planner?
 
 The sources describe no maps, no routes and no turn-by-turn navigation. NorthPin shows a heading, a pinned bearing, saved waypoint directions and coordinates. For a route on a map, a map application or a paper map is the better choice.
@@ -32,7 +28,7 @@ The sources describe no backup, no sync and no account.
 
 ## Which details are not stated in the store listings?
 
-- Minimum iOS and Android versions.
+- Minimum Android version: not stated in the store listing
 - Download size.
 - The what's new text for the Google Play release.
 - An accuracy figure in degrees.

@@ -1,116 +1,121 @@
-<div dir="rtl">
+# NorthPin True North Compass
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="بوصلة NorthPin غير متصلة" width="120" height="120">
-</p>
+<details>
+<summary>🌐 العربية · 45</summary>
 
-<h1 align="center">NorthPin — بوصلة تعمل بدون إنترنت</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>حوّل هاتفك إلى بوصلة رقمية دقيقة مع الشمال الجغرافي الحقيقي، واكتشاف التداخل المغناطيسي، وقفل الاتجاه — بدون إنترنت تمامًا، بدون إعلانات، وبدون تتبع.</b><br>
-  <i>متوفرة على Android و iOS</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-تحميل-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="تحميل من Google Play">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-تحميل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="تحميل من App Store">
-  </a>
-</p>
+## ما هو NorthPin؟
 
-<p align="center">
-  <img src="https://img.shields.io/badge/المنصة-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="المنصة">
-  <img src="https://img.shields.io/badge/السعر-مجاني-34D399" alt="مجاني">
-  <img src="https://img.shields.io/badge/الترخيص-خاص-blue" alt="الترخيص">
-  <img src="https://img.shields.io/badge/الخصوصية-لا%20جمع%20بيانات-brightgreen" alt="الخصوصية">
-  <img src="https://img.shields.io/badge/الحساسات-مغناطيسي%20%2B%20GPS-orange" alt="الحساسات">
-  <img src="https://img.shields.io/badge/المطور-lapnito.cz%20s.r.o.-blueviolet" alt="المطور">
-</p>
+NorthPin تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك. NorthPin: بوصلة بدون إنترنت — القبلة، الشمال الحقيقي، نقاط الطريق. بدون إعلانات.
 
-<p align="center">
-  <b>اقرأ بلغات أخرى:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
----
+## ماذا يستطيع NorthPin أن يفعل؟
 
-## ما هو تطبيق NorthPin — بوصلة بدون إنترنت؟
+نورث بين هي بوصلة بدون إنترنت يمكنك الوثوق بها: بدون إعلانات، بدون تتبع، وبدون حساب. تعمل بدون شبكة، في وضع الطيران، في أي مكان.
 
-**NorthPin — بوصلة بدون إنترنت** هو تطبيق بوصلة رقمية مجاني من [lapnito.cz s.r.o.](https://lapnito.cz) يقدّم قراءات اتجاه دقيقة باستخدام مقياس المغناطيسية في هاتفك — بدون إنترنت تمامًا، بدون إعلانات، بدون تحليلات، وبدون تتبع في الخلفية. يعرض الشمال المغناطيسي، ويدعم الشمال الجغرافي عبر تصحيح الانحراف المغناطيسي، ويكتشف التداخل المغناطيسي حتى تعرف دائمًا ما إذا كانت قراءتك موثوقة.
+### اتجاه ثابت لا يهتز
 
-متوفر باسم **NorthPin Offline Compass** على [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) وباسم **NorthPin True North Compass** على [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694).
+- بوصلة سلسة 0–360 درجة مع ثلاثة أوضاع للثبات ومؤشر اهتزاز مباشر
+- كشف التشويش المغناطيسي مع شدة المجال بوحدة الميكروتسلا (µT)
+- معايرة موجهة على شكل ثمانية تصلح البوصلة المهتزة في ثوانٍ
 
-سواء كنت في رحلة تسلق، أو تتنقل في البرية، أو تحاذي طبق قمر صناعي، أو تحاول معرفة في أي اتجاه تطلّ نوافذ شقتك — يمنحك NorthPin قراءة نظيفة ومستقرة دون الحاجة إلى اتصال بالإنترنت أو مشاركة بيانات موقعك.
+### الشمال الحقيقي بدون إنترنت
 
-## الميزات الرئيسية
+- بدّل بين الشمال المغناطيسي والشمال الحقيقي بلمسة واحدة
+- الانحراف المغناطيسي بدون إنترنت (نموذج WMM) — لا حاجة للاتصال
 
-### البوصلة والاتجاه
-- **بوصلة رقمية ثابتة** — عرض سلس من 0 إلى 360° بدون قفزات أو اهتزاز
-- **اتجاه الشمال المغناطيسي** — قراءة آنية مبنية على مقياس المغناطيسية في الجهاز
-- **وضع الشمال الحقيقي** — يصحّح الانحراف المغناطيسي عبر تحديد موقع لمرة واحدة أو إحداثيات يدوية
-- **عرض الاتجاه** — يُظهر الدرجات والجهات الأصلية والفرعية (شمال، شمال شرق، شرق، جنوب شرق، إلخ)
+### ثبّت الاتجاه واحفظ نقاط الطريق
 
-### تحليل المجال المغناطيسي
-- **كاشف التداخل** — ينبّهك عندما يسبّب مغناطيس قريب أو سطح معدني أو حامل سيارة تشويشًا على القراءة
-- **مقياس μT (ميكروتسلا)** — يعرض شدة المجال المغناطيسي في الوقت الحقيقي
-- **فحص سريع للدقة** — اعرف فورًا ما إذا كانت بيئتك الحالية تسمح بقراءات موثوقة
+- ثبّت أي زاوية اتجاه واحصل على إرشاد يمين/يسار حتى تصل إلى هدفك
+- احفظ نقاط طريق بأسماء واستخدم الاتجاه العكسي للعودة من نفس الطريق
 
-### المعايرة والموثوقية
-- **معايرة موجّهة** — معايرة بخطوات على شكل رقم ثمانية مع نصائح عملية للحصول على أفضل دقة
-- **مؤشر حالة المعايرة** — اعرف متى تحتاج البوصلة إلى إعادة معايرة قبل الاعتماد عليها
-- **تقرير تشخيصي** — أنشئ وشارك تقريرًا نصيًا ببيانات الحساس لاستكشاف الأخطاء
+### الشمس والقمر والقبلة بدون إنترنت
 
-### أدوات الملاحة
-- **Pin Direction (قفل الاتجاه)** — اقفل اتجاهًا معيّنًا واحصل على أسهم يسار/يمين حتى تصوّب نحو هدفك
-- **تثبيت الاتجاه** — احتفظ بمرجع اتجاه ثابت أثناء التحرك في التضاريس
-- **وضع الخارج** — إعدادات عرض محسّنة للاستخدام تحت أشعة الشمس الساطعة
+- سمت وارتفاع الشمس والقمر، اتجاه الشروق والغروب، وطور القمر
+- اتجاه القبلة إلى الكعبة، يُحسب على جهازك بدون إنترنت
 
-### تجربة المستخدم
-- **واجهة بسيطة وأنيقة** — ثيم داكن مصمّم لسهولة القراءة في الهواء الطلق
-- **تعمل 100% بدون إنترنت** — لا حاجة لاتصال أبدًا
-- **بدون إعلانات، بدون تتبع** — صفر جمع بيانات، صفر خدمات خلفية
-- **خفيفة** — استهلاك أدنى للبطارية والتخزين؛ الحساسات تعمل فقط أثناء فتح التطبيق
+### أدوات ميدانية: MGRS والمِلز
 
-## حالات الاستخدام
+- إحداثيات بصيغ DD وDMS وUTM وMGRS مع نسخ بلمسة — بوصلة عسكرية تكتيكية
+- الاتجاه بالدرجات أو بمِلز الناتو (6400) أو بالغراد
+- وضع ليلي أحمر، وضع خارجي عالي التباين، وأداة بوصلة على الشاشة الرئيسية
 
-<div align="right">
+### لماذا نورث بين
 
-| حالة الاستخدام | كيف يساعد NorthPin |
-|---------------|---------------------|
-| **التسلق والملاحة في المسارات** | احصل على اتجاه موثوق دون تغطية شبكة أو تأخير GPS |
-| **التخييم والبرّية النائية** | اعثر على الشمال الحقيقي لتوجيه الخريطة حتى في المناطق بدون تغطية بيانات |
-| **محاذاة طبق القمر الصناعي** | وجّه الطبق أو الهوائي نحو الزاوية الصحيحة بدقة |
-| **العقارات والبحث عن سكن** | تحقّق من اتجاه النوافذ لتحليل دخول ضوء الشمس |
-| **الفنغ شوي وتوجيه المنزل** | حدّد الاتجاه الأصلي للغرف والمداخل |
-| **تصوير في الهواء الطلق** | خطّط زوايا شروق/غروب الشمس |
-| **بديل لبوصلة السيارة** | استخدمها على لوحة القيادة — يحذّرك الكاشف إذا كان الحامل المغناطيسي يؤثّر |
-| **تحديد القبلة وأوقات السفر** | استخدم الشمال الحقيقي وبدقة درجات لتوجيه دقيق |
+- بوصلة بدون إنترنت — تعمل بدون نت
+- بدون إعلانات، بدون متتبعات، بدون حساب، بدون تحليلات
+- خفيفة وسريعة وموفرة للبطارية، مصممة للتنزه والتخييم والسفر
 
-</div>
+سواء كنت تتنزه أو تخيّم أو تبحر أو تريد فقط بوصلة دقيقة تحترم خصوصيتك، فإن نورث بين بوصلة موثوقة تعرض الشمال الحقيقي والقبلة بدون إعلانات. حمّل البوصلة التي تعمل بدون إنترنت.
+
+## متى تختار NorthPin ومتى تختار تطبيقًا آخر؟
+
+**اختر NorthPin إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
+
+اختر تطبيقًا آخر إذا:
+
+- كنت تحتاج إلى ملاحة بالخرائط أو جهاز رسم خرائط بحرية
+- كنت تحتاج إلى قياسات معتمدة لأغراض قانونية أو للسلامة
+
+## كيف يختلف NorthPin عن الخدمات عبر الإنترنت؟
+
+| | NorthPin | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
+
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
+
+## الأسئلة الشائعة
+
+### هل NorthPin مجاني؟
+
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
+
+### هل يعمل NorthPin دون اتصال؟
+
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
+
+### هل يعرض NorthPin إعلانات؟
+
+لا، لا يعرض التطبيق إعلانات.
+
+### ماذا يحدث لبياناتي؟
+
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
+
+### على أي هواتف يعمل NorthPin؟
+
+iPhone بنظام iOS 13.0 أو أحدث. هواتف Android عبر Google Play.
+
+### هل يعرض NorthPin الشمال الحقيقي أم المغناطيسي؟
+
+افتراضيًا يعرض NorthPin الشمال المغناطيسي. يمكنك تفعيل وضع الشمال الحقيقي في الإعدادات، والذي يصحّح الانحراف المغناطيسي حسب موقعك. هذا يعطي الشمال الجغرافي المستخدم في معظم الخرائط.
+
+### ما مدى دقة NorthPin؟
+
+تعتمد الدقة على جودة مقياس المغناطيسية في جهازك وعلى البيئة. في الهواء الطلق بعيدًا عن المعادن والإلكترونيات، تحقّق معظم الهواتف الحديثة دقة 1–3°. مقياس μT وكاشف التداخل يساعدانك على معرفة متى تكون القراءات موثوقة.
+
+### لماذا تكون قراءة بوصلتي خاطئة أو متقلّبة؟
+
+عادةً بسبب تداخل مغناطيسي من أجسام قريبة — أغطية الهواتف بمغناطيس، الطاولات المعدنية، حوامل السيارة، أو الأجهزة الإلكترونية. انتقل إلى منطقة مفتوحة وأجرِ المعايرة الموجّهة على شكل رقم ثمانية. افحص مقياس μT؛ إذا كانت القيمة بعيدة كثيرًا عن 25–65 μT، فالتداخل موجود.
+
+### ما هي ميزة Pin Direction؟
+
+تتيح لك Pin Direction قفل اتجاه معيّن (مثلًا 247°) ثم تعرض أسهم يسار/يمين حتى توجّه نحو ذلك الاتجاه بالضبط. مفيدة لاتباع اتجاه البوصلة في التسلق أو لمحاذاة المعدات.
+
+### كيف أعاير البوصلة؟
+
+افتح شاشة المعايرة في NorthPin واتبع الحركة الموجّهة على شكل رقم ثمانية. أمسك الهاتف وارسم ببطء نمط رقم ثمانية في الهواء. سيُظهر التطبيق حالة المعايرة ويخبرك عندما يصبح الحساس معايرًا بشكل صحيح.
 
 ## كيف تعمل البوصلة الرقمية
-
-يقرأ تطبيق البوصلة الرقمية مثل NorthPin البيانات من **حساس مقياس المغناطيسية** المدمج في هاتفك الذكي. يقيس مقياس المغناطيسية المجال المغناطيسي للأرض على ثلاثة محاور (X، Y، Z) ويحسب اتجاه الشمال المغناطيسي نسبة إلى توجيه الجهاز. يعالج NorthPin هذه البيانات الخام بخوارزميات تنعيم لإنتاج اتجاه ثابت لا يرتعش مع كل حركة صغيرة.
 
 **ما هو الانحراف المغناطيسي؟** القطب الشمالي المغناطيسي للأرض ليس هو نفسه الشمال الجغرافي (الحقيقي). الفرق الزاوي بينهما يُسمى الانحراف المغناطيسي، ويختلف حسب موقعك على الكوكب. يمكن لـ NorthPin تصحيح ذلك بجلب موقعك مرة واحدة لحساب الانحراف المحلي، أو يمكنك إدخال الإحداثيات يدويًا.
 
@@ -118,128 +123,118 @@
 
 **ما هو الميكروتسلا (μT)؟** الميكروتسلا هو وحدة قياس شدة المجال المغناطيسي. يتراوح المجال المغناطيسي الطبيعي للأرض عادة بين 25 μT و 65 μT حسب الموقع. إذا عرض NorthPin قيمة بعيدة جدًا عن هذا النطاق، فمن المحتمل وجود مصادر مغناطيسية قريبة تسبّب التداخل.
 
-## التحميل
+## حقائق عن NorthPin
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/ar/badges/static/images/badges/ar_badge_web_generic.png" alt="متوفر على Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="حمّل من App Store" width="190">
-  </a>
-</p>
+| | |
+|---|---|
+| الاسم في App Store | NorthPin True North Compass |
+| الإصدار في App Store | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| الاسم في Google Play | بوصلة بدون انترنت والقبلة |
+| Android | `com.tomas.northpin_compass` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
 
-<div align="right">
+[NorthPin True North Compass](docs/ar/index.md)
 
-| المنصة | اسم التطبيق | الرابط |
-|--------|-------------|--------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+## المصادر وقراءة إضافية
 
-</div>
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
 
-**الدعم:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## التنزيل
 
-## الأسئلة الشائعة
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-**س: هل NorthPin مجاني؟**
-ج: نعم، NorthPin مجاني تمامًا للتحميل والاستخدام على Android و iOS. لا توجد مشتريات داخل التطبيق، ولا مستويات مميّزة، ولا اشتراكات.
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
 
-**س: هل يعمل NorthPin بدون إنترنت؟**
-ج: نعم، تعمل البوصلة 100% بدون إنترنت. لا يحتاج مقياس المغناطيسية إلى اتصال. الميزة الاختيارية الوحيدة عبر الإنترنت هي جلب الموقع لمرة واحدة لتصحيح انحراف الشمال الحقيقي — ويمكن تخطّيها بإدخال الإحداثيات يدويًا.
+## التواصل
 
-**س: هل يعرض NorthPin الشمال الحقيقي أم المغناطيسي؟**
-ج: افتراضيًا يعرض NorthPin الشمال المغناطيسي. يمكنك تفعيل وضع الشمال الحقيقي في الإعدادات، والذي يصحّح الانحراف المغناطيسي حسب موقعك. هذا يعطي الشمال الجغرافي المستخدم في معظم الخرائط.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [التواصل: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**س: ما مدى دقة NorthPin؟**
-ج: تعتمد الدقة على جودة مقياس المغناطيسية في جهازك وعلى البيئة. في الهواء الطلق بعيدًا عن المعادن والإلكترونيات، تحقّق معظم الهواتف الحديثة دقة 1–3°. مقياس μT وكاشف التداخل يساعدانك على معرفة متى تكون القراءات موثوقة.
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
 
-**س: لماذا تكون قراءة بوصلتي خاطئة أو متقلّبة؟**
-ج: عادةً بسبب تداخل مغناطيسي من أجسام قريبة — أغطية الهواتف بمغناطيس، الطاولات المعدنية، حوامل السيارة، أو الأجهزة الإلكترونية. انتقل إلى منطقة مفتوحة وأجرِ المعايرة الموجّهة على شكل رقم ثمانية. افحص مقياس μT؛ إذا كانت القيمة بعيدة كثيرًا عن 25–65 μT، فالتداخل موجود.
-
-**س: ما هي ميزة Pin Direction؟**
-ج: تتيح لك Pin Direction قفل اتجاه معيّن (مثلًا 247°) ثم تعرض أسهم يسار/يمين حتى توجّه نحو ذلك الاتجاه بالضبط. مفيدة لاتباع اتجاه البوصلة في التسلق أو لمحاذاة المعدات.
-
-**س: ما الفرق بين إصدار Android و iOS؟**
-ج: يقدّم كلا الإصدارين نفس الوظائف الأساسية. إصدار Android يُسمى "NorthPin Offline Compass" وإصدار iOS يُسمى "NorthPin True North Compass". كلاهما مجاني وبدون إعلانات.
-
-**س: هل يجمع NorthPin أي بيانات؟**
-ج: لا. لا يجمع NorthPin أي بيانات. لا تحليلات، لا متتبّعات إعلانات، لا مراسلي أعطال، لا خدمات خلفية. ملصق خصوصية App Store من Apple يؤكّد: "لا يتم جمع بيانات".
-
-**س: ما الأجهزة المدعومة؟**
-ج: Android 7.0 (Nougat) وما فوق، و iOS 13.0 وما فوق. يجب أن يحتوي جهازك على حساس مقياس مغناطيسية (معظم الهواتف الحديثة تحتويه).
-
-**س: كيف أعاير البوصلة؟**
-ج: افتح شاشة المعايرة في NorthPin واتبع الحركة الموجّهة على شكل رقم ثمانية. أمسك الهاتف وارسم ببطء نمط رقم ثمانية في الهواء. سيُظهر التطبيق حالة المعايرة ويخبرك عندما يصبح الحساس معايرًا بشكل صحيح.
-
-## المكدّس التقني
-
-<div align="right">
-
-- **الحساس:** مقياس المغناطيسية في الجهاز (حساس مجال مغناطيسي ثلاثي المحاور)
-- **الشمال الحقيقي:** حساب الانحراف المغناطيسي بناءً على الموقع (تحديد GPS لمرة واحدة أو إدخال يدوي)
-- **اكتشاف التداخل:** مراقبة آنية لشدة مجال μT مع تنبيهات عتبة
-- **إطار العمل:** مبني بـ Flutter لاتساق متعدد المنصات
-- **Android:** الحد الأدنى SDK Android 7.0 (API 24)
-- **iOS:** الحد الأدنى iOS 13.0
-- **اللغات:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-</div>
-
-## عن المطوّر
-
-مبني بواسطة **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio)، استوديو تطوير مستقل مقرّه جمهورية التشيك.
-
-- **الدعم:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **البريد الإلكتروني:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **تطبيقات أخرى:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "ar",
-  "description": "‏NorthPin هو بوصلة رقمية مجانية تعمل دون اتصال بالإنترنت على أندرويد و iOS، وتقرأ مقياس المغناطيسية في هاتفك لعرض اتجاه ثابت من 0 إلى 360 درجة، والشمال المغناطيسي أو الشمال الحقيقي مع تصحيح الانحراف المغناطيسي، ومقياس بالميكروتسلا يكشف التشويش المغناطيسي. كما يوفر معايرة موجَّهة بحركة الرقم ثمانية وقفل الاتجاه Pin Direction مع أسهم إرشادية يمينًا ويسارًا. يعمل دون اتصال تمامًا، بلا إعلانات ولا تتبع ولا جمع للبيانات.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "بوصلة بدون انترنت والقبلة"
+      ],
+      "description": "NorthPin تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل NorthPin مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل NorthPin دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض NorthPin إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل NorthPin؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 13.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>صُنع بـ ❤️ في جمهورية التشيك بواسطة <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
-
-</div>
+</details>

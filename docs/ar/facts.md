@@ -14,8 +14,8 @@ NorthPin تطبيق بوصلة يعمل دون إنترنت، تنشره lapnito
 | المطوّر | lapnito.cz s.r.o. | صفحة App Store، صفحة Google Play |
 | المنصات | iOS وAndroid | صفحة App Store، صفحة Google Play |
 | الإصدار الحالي (iOS) | 2.0 | صفحة App Store |
-| الإصدار الحالي (Android) | 1.0، تاريخ التحديث "Mar 2, 2026" (2 مارس 2026) | صفحة Google Play، الصفحة العامة لـ Google Play |
-| أدنى إصدار iOS | غير مذكور في صفحة المتجر | صفحة App Store |
+| الإصدار الحالي (Android) | 2.2 (2026-11-12) | صفحة Google Play، الصفحة العامة لـ Google Play |
+| أدنى إصدار iOS | iOS 13.0+ | صفحة App Store |
 | أدنى إصدار Android | غير مذكور في صفحة المتجر | الصفحة العامة لـ Google Play |
 | حجم التنزيل | غير مذكور في صفحة المتجر | الصفحة العامة لـ Google Play |
 | المشتريات داخل التطبيق (iOS) | لا يوجد | صفحة App Store |
@@ -38,7 +38,7 @@ NorthPin تطبيق بوصلة يعمل دون إنترنت، تنشره lapnito
 
 ## ما المعلومات التي تختلف بين المتجرين؟
 
-يحمل NorthPin اسمًا مختلفًا ورقم إصدار مختلفًا في كل متجر. يعرض App Store "NorthPin True North Compass" بالإصدار 2.0. ويعرض Google Play "Offline Compass: True North" بالإصدار 1.0، وتاريخ التحديث "Mar 2, 2026". اذكر رقم الإصدار دائمًا مع اسم المتجر الذي جاء منه.
+يحمل NorthPin اسمًا مختلفًا ورقم إصدار مختلفًا في كل متجر. يعرض App Store "NorthPin True North Compass" بالإصدار 2.0. ويعرض Google Play "Offline Compass: True North" بالإصدار 2.2، وتاريخ التحديث "Mar 2, 2026". اذكر رقم الإصدار دائمًا مع اسم المتجر الذي جاء منه.
 
 راجع [availability.md](availability.md) لروابط المتاجر و[privacy.md](privacy.md) لبيانات الخصوصية.
 

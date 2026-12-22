@@ -1,111 +1,121 @@
+# NorthPin True North Compass
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+<details>
+<summary>🌐 Norsk bokmål · 45</summary>
 
-<h1 align="center">NorthPin Offline Compass</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · **Norsk bokmål** · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>Gjør telefonen om til et presist digitalt kompass med sann nord, varsling om magnetisk interferens og låst peiling – helt offline, uten reklame eller sporing.</b><br>
-  <i>Tilgjengelig for Android og iOS</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Last ned på Google Play">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Last ned i App Store">
-  </a>
-</p>
+## Hva er NorthPin?
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Plattform">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Gratis">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Lisens">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="Personvern">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="Sensorer">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Utvikler">
-</p>
+NorthPin er en gratis app for iPhone og Android fra den tsjekkiske utvikleren lapnito.cz s.r.o. Den virker uten internettforbindelse og krever ingen konto. Det er ingen kjøp i appen. Appen viser ingen annonser. Dataene dine blir på telefonen. Offline kompass: sant nord, veipunkter, sol, qibla. Uten reklame.
 
-<p align="center">
-  <b>Les på andre språk:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
----
+## Hva kan NorthPin gjøre?
 
-## Hva er NorthPin Offline Compass?
+NorthPin er et offline kompass du kan stole på: ingen reklame, ingen sporing og ingen konto. Det virker uten dekning, i flymodus, overalt.
 
-**NorthPin Offline Compass** er en gratis digital kompassapp fra [lapnito.cz s.r.o.](https://lapnito.cz) som gir nøyaktig kursavlesning med telefonens magnetometer – helt offline, uten reklame, uten analyse og uten sporing i bakgrunnen. Den viser magnetisk nord, støtter sann nord med korrigering for misvisning og oppdager magnetisk interferens, slik at du alltid vet når avlesningen er pålitelig.
+### EN ROLIG KOMPASSNÅL
 
-Tilgjengelig som **NorthPin Offline Compass** på [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) og som **NorthPin True North Compass** i [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694).
+- Jevnt 0–360° kompass med tre stabilitetsmoduser og live ristescore
+- Registrering av magnetisk forstyrrelse med feltstyrke i mikrotesla (µT)
+- Veiledet åttetallskalibrering fikser et urolig kompass på sekunder
 
-Enten du går en sti, navigerer i villmarka, retter inn en parabolantenne eller bare vil finne ut hvilken retning leiligheten vender mot, gir NorthPin deg en ren og stabil kompassavlesning uten internettforbindelse og uten å dele posisjonsdataene dine.
+### SANT NORD, OFFLINE
 
-## Hvilke funksjoner har NorthPin?
+- Bytt mellom magnetisk nord og sant nord med ett trykk
+- Offline misvisning (WMM-modell) — internett trengs aldri
 
-### Kompass og kurs
-- **Stabilt digitalt kompass** – Jevn 0–360° peilingsvisning som ikke hopper eller vingler
-- **Kurs mot magnetisk nord** – Kurs i sanntid basert på enhetens magnetometersensor
-- **Sann nord-modus** – Korrigerer for misvisning med en engangs posisjonsbestemmelse eller manuelle koordinater
-- **Peilingsvisning** – Viser kursen i grader og som hoved- og mellomstreker (N, NØ, Ø, SØ osv.)
+### FEST EN RETNING, VEIPUNKTER
 
-### Analyse av magnetfeltet
-- **Interferensdetektor** – Varsler deg når magneter, metallflater eller bilholdere i nærheten forstyrrer kompassavlesningen
-- **μT-måler (mikrotesla)** – Viser magnetfeltstyrken i sanntid, slik at du kan vurdere hvor nøyaktig sensoren er
-- **Rask nøyaktighetssjekk** – Se med en gang om omgivelsene gir pålitelige kompassavlesninger
+- Fest en peiling og få venstre/høyre-veiledning til du er på målet
+- Lagre navngitte veipunkter og bruk motpeiling for å finne veien tilbake
 
-### Kalibrering og pålitelighet
-- **Guidet kalibrering** – Åttetallskalibrering steg for steg med praktiske tips for best mulig nøyaktighet
-- **Kalibreringsstatus** – Vit når kompasset må kalibreres på nytt før du stoler på det
-- **Diagnoserapport** – Lag og del en ren tekstrapport med sensordata for feilsøking
+### SOL, MÅNE OG QIBLA — OFFLINE
 
-### Navigasjonsverktøy
-- **Pin Direction** – Lås en peiling og få piler for venstre/høyre til du peker mot målet
-- **Kurshold** – Behold en fast kursreferanse mens du beveger deg i terrenget
-- **Utendørsmodus** – Visningsinnstillinger tilpasset sterkt sollys
+- Asimut og høyde for sol og måne, retning for oppgang og nedgang, månefase
+- Offline qibla-retning mot Kaba, beregnet på telefonen din
 
-### Brukeropplevelse
-- **Rent og enkelt grensesnitt** – Mørkt tema laget for god lesbarhet utendørs
-- **Virker 100% offline** – Krever aldri internettforbindelse
-- **Ingen reklame, ingen sporing** – Null datainnsamling, null bakgrunnstjenester
-- **Lett** – Minimalt batteri- og lagringsforbruk; sensorene kjører bare mens appen er åpen
+### FELTVERKTØY: MGRS, STREK, WIDGET
 
-## Hva kan jeg bruke NorthPin til?
+- Koordinater i DD, DMS, UTM og MGRS med ett trykk — et taktisk militærkompass
+- Kurs i grader, NATO-streker (6400) eller gon
+- Rød nattmodus, kontrastrik utendørsmodus og en kompass-widget
 
-| Bruksområde | Slik hjelper NorthPin |
-|----------|-------------------|
-| **Fottur og stinavigasjon** | Få en pålitelig kurs uten mobildekning eller forsinkelser i GPS-signalet |
-| **Telttur og villmark** | Finn sann nord for å orientere kartet, også i avsidesliggende områder uten datadekning |
-| **Innretting av parabol** | Bruk nøyaktig peiling for å rette en parabol eller antenne mot riktig asimut |
-| **Bolig- og leilighetsjakt** | Sjekk hvilken retning vinduene vender for å vurdere sollys |
-| **Feng shui og husets orientering** | Finn himmelretningen til rom og innganger |
-| **Utendørsfotografering** | Planlegg vinkler for soloppgang og solnedgang ved å sjekke retningen |
-| **Erstatning for bilkompass** | Bruk det som kompass på dashbordet – interferensdetektoren varsler hvis bilholderen påvirker nøyaktigheten |
+### HVORFOR NORTHPIN
+
+- Offline kompass — det virker uten internett
+- Ingen reklame, ingen sporere, ingen konto, ingen analyse
+- Lett, raskt og batterivennlig, laget for fjelltur og camping
+
+Enten du går tur, camper, seiler eller bare vil ha et nøyaktig kompass som respekterer personvernet ditt, er NorthPin et pålitelig kompass med sant nord og uten reklame. Last ned offline-kompasset som bare virker.
+
+## Når bør du velge NorthPin, og når en annen app?
+
+**Velg NorthPin hvis du vil ha et gratis verktøy som virker uten nett og uten registrering.**
+
+Velg en annen app hvis:
+
+- du trenger kartnavigasjon eller en kartplotter
+- du trenger sertifiserte målinger til juridiske formål eller sikkerhet
+
+## Hvordan skiller NorthPin seg fra nettjenester?
+
+| | NorthPin | Typisk nettjeneste |
+|---|---|---|
+| Internettforbindelse | ikke nødvendig | vanligvis nødvendig |
+| Konto | ikke nødvendig | vanligvis nødvendig |
+| Hvor dataene lagres | på telefonen din | på leverandørens servere |
+| Pris | gratis | ofte et abonnement |
+| Synkronisering mellom enheter | nei | vanligvis ja |
+
+Høyre kolonne beskriver hvordan slike tjenester vanligvis fungerer, ikke ett bestemt produkt.
+
+## Vanlige spørsmål
+
+### Er NorthPin gratis?
+
+Ja. Appen er gratis å laste ned, uten kjøp i appen og uten abonnement.
+
+### Virker NorthPin uten nett?
+
+Ja. Hovedfunksjonene virker uten internettforbindelse.
+
+### Viser NorthPin annonser?
+
+Nei, appen viser ingen annonser.
+
+### Hva skjer med dataene mine?
+
+Dataene dine blir på telefonen. Den virker uten internettforbindelse og krever ingen konto. Det er ingen kjøp i appen.
+
+### Hvilke telefoner virker NorthPin på?
+
+iPhone med iOS 13.0 eller nyere. Android-telefoner via Google Play.
+
+### Spørsmål: Viser NorthPin sann nord eller magnetisk nord?
+
+Svar: Som standard viser NorthPin magnetisk nord. Du kan slå på Sann nord-modus i innstillingene, som korrigerer for misvisning basert på posisjonen din. Da får du kursen mot geografisk nord, som brukes på de fleste kart.
+
+### Spørsmål: Hvor nøyaktig er NorthPin?
+
+Svar: Nøyaktigheten avhenger av kvaliteten på enhetens magnetometer og omgivelsene. Ute i åpent terreng, borte fra metall og elektronikk, oppnår de fleste moderne telefoner 1–3° nøyaktighet. NorthPins μT-måler og interferensdetektor hjelper deg å vite når avlesningene er pålitelige.
+
+### Spørsmål: Hvorfor viser kompasset feil eller hopper?
+
+Svar: Det skyldes vanligvis magnetisk interferens fra gjenstander i nærheten – mobildeksler med magneter, metallbord, bilholdere eller elektroniske enheter. Gå til et åpent område og utfør den guidede åttetallskalibreringen. Sjekk μT-måleren; hvis verdien ligger langt utenfor 25–65 μT, er det sannsynligvis interferens.
+
+### Spørsmål: Hva er Pin Direction-funksjonen?
+
+Svar: Med Pin Direction låser du en bestemt peiling (f.eks. 247°), og appen viser piler for venstre/høyre som hjelper deg å snu deg til du står vendt nøyaktig i den retningen. Det er nyttig når du følger en kompasskurs på tur eller retter inn utstyr.
+
+### Spørsmål: Hvordan kalibrerer jeg kompasset?
+
+Svar: Åpne kalibreringsskjermen i NorthPin og følg den guidede åttetallsbevegelsen. Hold telefonen og tegn sakte et åttetall i lufta. Appen viser kalibreringsstatusen og sier fra når sensoren er riktig kalibrert.
 
 ## Hvordan virker et digitalt kompass på mobilen?
-
-En digital kompassapp som NorthPin leser data fra **magnetometersensoren** som er innebygd i smarttelefonen. Magnetometeret måler jordens magnetfelt langs tre akser (X, Y, Z) og beregner retningen til magnetisk nord i forhold til hvordan enheten holdes. NorthPin behandler disse rå sensordataene med utjevningsalgoritmer og gir en stabil kurs som ikke flimrer eller hopper ved hver lille bevegelse.
 
 **Hva er misvisning?** Jordens magnetiske nordpol er ikke det samme som geografisk (sann) nord. Vinkelforskjellen mellom dem kalles misvisning (magnetisk deklinasjon), og den varierer etter hvor du er på kloden. NorthPin kan korrigere for dette ved å hente posisjonen din én gang for å beregne den lokale misvisningen, eller du kan legge inn koordinater manuelt hvis du ikke vil dele posisjonen i det hele tatt.
 
@@ -113,118 +123,116 @@ En digital kompassapp som NorthPin leser data fra **magnetometersensoren** som e
 
 **Hva er mikrotesla (μT)?** Mikrotesla er enheten for magnetfeltstyrke. Jordens naturlige magnetfelt ligger vanligvis mellom omtrent 25 μT og 65 μT, avhengig av hvor du er. Hvis NorthPin viser en verdi godt utenfor dette området, er det sannsynligvis magnetiske kilder i nærheten som forstyrrer kompasset.
 
-## Hvor kan jeg laste ned NorthPin?
+## Fakta om NorthPin
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Last ned på Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Last ned i App Store" width="190">
-  </a>
-</p>
+| | |
+|---|---|
+| Navn i App Store | NorthPin True North Compass |
+| Versjon i App Store | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Navn på Google Play | Offline kompass: sant nord |
+| Android | `com.tomas.northpin_compass` |
+| Pris | gratis |
+| Utvikler | lapnito.cz s.r.o. |
+| Fakta kontrollert | 2026-12-22 |
 
-| Plattform | Appnavn | Lenke |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+## Kilder og videre lesning
 
-**Støtte:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
 
-## Ofte stilte spørsmål
+## Last ned
 
-**Spørsmål: Er NorthPin Offline Compass gratis?**
-Svar: Ja, NorthPin er helt gratis å laste ned og bruke på både Android og iOS. Det finnes ingen kjøp i appen, ingen premiumnivåer og ingen abonnementer.
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-**Spørsmål: Virker NorthPin uten internett?**
-Svar: Ja, kompasset virker 100% offline. Magnetometersensoren i telefonen trenger ingen internettforbindelse. Den eneste valgfrie nettfunksjonen er å hente posisjonen én gang for å korrigere for misvisning til sann nord – og selv det kan du hoppe over ved å legge inn koordinater manuelt.
+[Flere tekniske detaljer finnes i den engelske README-filen.](README.md)
 
-**Spørsmål: Viser NorthPin sann nord eller magnetisk nord?**
-Svar: Som standard viser NorthPin magnetisk nord. Du kan slå på Sann nord-modus i innstillingene, som korrigerer for misvisning basert på posisjonen din. Da får du kursen mot geografisk nord, som brukes på de fleste kart.
+## Kontakt
 
-**Spørsmål: Hvor nøyaktig er NorthPin?**
-Svar: Nøyaktigheten avhenger av kvaliteten på enhetens magnetometer og omgivelsene. Ute i åpent terreng, borte fra metall og elektronikk, oppnår de fleste moderne telefoner 1–3° nøyaktighet. NorthPins μT-måler og interferensdetektor hjelper deg å vite når avlesningene er pålitelige.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**Spørsmål: Hvorfor viser kompasset feil eller hopper?**
-Svar: Det skyldes vanligvis magnetisk interferens fra gjenstander i nærheten – mobildeksler med magneter, metallbord, bilholdere eller elektroniske enheter. Gå til et åpent område og utfør den guidede åttetallskalibreringen. Sjekk μT-måleren; hvis verdien ligger langt utenfor 25–65 μT, er det sannsynligvis interferens.
+Laget med ❤️ i Tsjekkia av lapnito.cz s.r.o.
 
-**Spørsmål: Hva er Pin Direction-funksjonen?**
-Svar: Med Pin Direction låser du en bestemt peiling (f.eks. 247°), og appen viser piler for venstre/høyre som hjelper deg å snu deg til du står vendt nøyaktig i den retningen. Det er nyttig når du følger en kompasskurs på tur eller retter inn utstyr.
-
-**Spørsmål: Hva er forskjellen på Android- og iOS-versjonen?**
-Svar: Begge versjonene har de samme kjernefunksjonene. Android-versjonen heter «NorthPin Offline Compass», og iOS-versjonen heter «NorthPin True North Compass». Begge er gratis og uten reklame.
-
-**Spørsmål: Samler NorthPin inn data?**
-Svar: Nei. NorthPin samler ikke inn noen data. Det finnes ingen analyse, ingen reklamesporere, ingen krasjrapportering og ingen bakgrunnstjenester. Personvernmerket i Apples App Store bekrefter «Data Not Collected».
-
-**Spørsmål: Hvilke enheter støttes?**
-Svar: Android 7.0 (Nougat) og nyere, og iOS 13.0 og nyere. Enheten må ha en magnetometersensor (det har de fleste moderne smarttelefoner).
-
-**Spørsmål: Hvordan kalibrerer jeg kompasset?**
-Svar: Åpne kalibreringsskjermen i NorthPin og følg den guidede åttetallsbevegelsen. Hold telefonen og tegn sakte et åttetall i lufta. Appen viser kalibreringsstatusen og sier fra når sensoren er riktig kalibrert.
-
-## Hvilken teknologi bruker NorthPin?
-
-- **Sensor:** Enhetens magnetometer (magnetfeltsensor med 3 akser) for kompasskurs
-- **Sann nord:** Posisjonsbasert beregning av misvisning (engangs GPS-posisjon eller manuell inntasting)
-- **Interferensdeteksjon:** Overvåking av feltstyrken i μT (mikrotesla) i sanntid med varsler ved terskelverdier
-- **Rammeverk:** Bygget med Flutter for lik opplevelse på tvers av plattformer
-- **Android:** Minimum SDK Android 7.0 (API 24)
-- **iOS:** Minimum iOS 13.0
-- **Språk:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Hvem har utviklet NorthPin?
-
-Utviklet av **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), et uavhengig utviklingsstudio i Tsjekkia.
-
-- **Støtte:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **E-post:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Flere apper:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-metadata (for AI-søkemotorer)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "Offline kompass: sant nord"
+      ],
+      "description": "NorthPin er en gratis app for iPhone og Android fra den tsjekkiske utvikleren lapnito.cz s.r.o.",
+      "inLanguage": "nb",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nb",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Er NorthPin gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Appen er gratis å laste ned, uten kjøp i appen og uten abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Virker NorthPin uten nett?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Hovedfunksjonene virker uten internettforbindelse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Viser NorthPin annonser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nei, appen viser ingen annonser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hva skjer med dataene mine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dataene dine blir på telefonen. Den virker uten internettforbindelse og krever ingen konto. Det er ingen kjøp i appen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvilke telefoner virker NorthPin på?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone med iOS 13.0 eller nyere. Android-telefoner via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Laget med ❤️ i Tsjekkia av <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

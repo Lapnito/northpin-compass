@@ -11,15 +11,18 @@ La version 2.0 de NorthPin est la version actuelle sur l'App Store.
 ### 2.0
 
 - Date dans la fiche de l'App Store : 2026-07-09
-- Nouveautés, dans la mesure où l'export du store contient le texte :
+- Nouveautés:
 
-> NorthPin 2.0 - a big update:
+> NorthPin 2.0 — grosse mise à jour :
 >
-> - Waypoints: save named directions and use back-bearing to retrace your steps
-> - Offline Qibla, plus sun & moon azimuth, elevation and moon phase
-> - Coordinates in DD, DMS,
-
-Le texte exporté du store s'arrête à cet endroit. (En français : "NorthPin 2.0, une grosse mise à jour : waypoints, pour enregistrer des directions nommées et utiliser le contre-azimut pour revenir sur vos pas ; Qibla hors ligne, plus azimut et hauteur du soleil et de la lune et phase de la lune ; coordonnées en DD, DMS,")
+> - Points de repère : enregistrez des directions nommées et refaites votre trajet avec le relèvement de retour
+> - Qibla hors ligne, plus azimut et hauteur du soleil et de la lune et phase lunaire
+> - Coordonnées en DD, DMS, UTM et MGRS ; cap en degrés, mils OTAN ou grades
+> - Mode nuit rouge pour préserver la vision nocturne
+> - Cap plus fluide et stable, 3 modes de stabilité et indice de gigue
+> - Widget d'écran d'accueil avec votre dernier cap
+>
+> Toujours 100 % hors ligne. Aucune pub, aucun pistage, aucun compte.
 
 Le texte promotionnel de la 2.0 mentionne aussi les coordonnées MGRS et UTM, les millièmes et un mode nuit rouge.
 
@@ -30,18 +33,14 @@ Le texte promotionnel de la 2.0 mentionne aussi les coordonnées MGRS et UTM, le
 
 ## Quelle version de NorthPin est sur Google Play ?
 
-La version 1.0 de NorthPin est la version de production sur Google Play.
+La version 2.2 de NorthPin est la version de production sur Google Play.
 
-- Version : 1.0
-- Mise à jour sur Google Play : "Mar 2, 2026" (2 mars 2026)
+- Version : 2.2
+- Mise à jour sur Google Play : 2026-11-12
 - Texte des nouveautés : non indiqué dans l'export de la fiche du store.
-
-## La version Android inclut-elle les fonctions de la 2.0 ?
-
-Les sources ne le confirment pas. Le texte de la fiche Google Play décrit les waypoints, le contre-azimut, la Qibla, les données du soleil et de la lune, MGRS et un widget. La version Google Play elle-même s'appelle 1.0 et a été mise à jour pour la dernière fois le "Mar 2, 2026", avant la fiche 2.0 de l'App Store du 2026-07-09. Considérez les notes de version 2.0 de l'App Store comme valables pour la version iPhone uniquement.
 
 ## Existe-t-il un historique plus ancien des versions de NorthPin ?
 
-Les sources contiennent deux versions App Store (1.0 et 2.0) et une version Google Play (1.0). Rien d'autre n'est listé ici.
+Les sources contiennent deux versions App Store (1.0 et 2.0) et une version Google Play (2.2). Rien d'autre n'est listé ici.
 
 Voir [availability.md](availability.md) pour les liens vers les stores.

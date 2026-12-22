@@ -1,110 +1,121 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+# NorthPin True North Compass
 
-<h1 align="center">NorthPin Offline Compass</h1>
+<details>
+<summary>🌐 ગુજરાતી · 45</summary>
 
-<p align="center">
-  <b>તમારા ફોનને સાચા ઉત્તર, ચુંબકીય દખલની ઓળખ અને દિશા લૉક સાથેના ચોક્કસ ડિજિટલ હોકાયંત્રમાં ફેરવો — સંપૂર્ણ ઓફલાઇન, જાહેરાત અને ટ્રેકિંગ વગર.</b><br>
-  <i>Android અને iOS પર ઉપલબ્ધ</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · **ગુજરાતી** · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play પરથી ડાઉનલોડ કરો">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store પરથી ડાઉનલોડ કરો">
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="પ્લેટફોર્મ">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="મફત">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="લાઇસન્સ">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="ગોપનીયતા">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="સેન્સર">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="ડેવલપર">
-</p>
+## NorthPin શું છે?
 
-<p align="center">
-  <b>અન્ય ભાષાઓમાં વાંચો:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+NorthPin એ ચેક ડેવલપર lapnito.cz s.r.o. ની iPhone અને Android માટેની મફત ઍપ છે. તે ઇન્ટરનેટ કનેક્શન વિના ચાલે છે અને એકાઉન્ટની જરૂર નથી. ઍપમાં કોઈ ખરીદી નથી. ઍપ જાહેરાતો બતાવતી નથી. તમારો ડેટા તમારા ફોનમાં જ રહે છે. ઓફલાઇન હોકાયંત્ર: સાચો ઉત્તર, વેપોઇન્ટ, સૂર્ય, કિબલા. જાહેરાત વગર.
 
----
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-## NorthPin Offline Compass શું છે?
+## NorthPin શું કરી શકે છે?
 
-**NorthPin Offline Compass** એ [lapnito.cz s.r.o.](https://lapnito.cz) ની મફત ડિજિટલ હોકાયંત્ર એપ છે, જે તમારા ફોનના મેગ્નેટોમીટરથી ચોક્કસ દિશા બતાવે છે — સંપૂર્ણ ઓફલાઇન, કોઈ જાહેરાત નહીં, કોઈ એનાલિટિક્સ નહીં અને બેકગ્રાઉન્ડમાં કોઈ ટ્રેકિંગ નહીં. તે ચુંબકીય ઉત્તર બતાવે છે, ડિક્લિનેશન સુધારા દ્વારા સાચા ઉત્તરને સપોર્ટ કરે છે અને ચુંબકીય દખલ ઓળખે છે, જેથી તમને હંમેશા ખબર રહે કે રીડિંગ ક્યારે ભરોસાપાત્ર છે.
+NorthPin એ ભરોસાપાત્ર ઓફલાઇન હોકાયંત્ર છે: કોઈ જાહેરાત નહીં, કોઈ ટ્રેકિંગ નહીં અને કોઈ એકાઉન્ટ નહીં. નેટવર્ક વગર, એરપ્લેન મોડમાં, ગમે ત્યાં ચાલે છે.
 
-તે [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) પર **NorthPin Offline Compass** નામે અને [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) પર **NorthPin True North Compass** નામે ઉપલબ્ધ છે.
+### સ્થિર દિશા
 
-તમે ટ્રેલ પર હાઇકિંગ કરતા હો, જંગલ-પહાડોમાં રસ્તો શોધતા હો, સેટેલાઇટ ડિશ ગોઠવતા હો કે ફક્ત તમારું ઘર કઈ દિશામાં છે તે જાણવા માંગતા હો, NorthPin ઇન્ટરનેટ કનેક્શન વગર અને તમારો લોકેશન ડેટા શેર કર્યા વગર સ્પષ્ટ, સ્થિર હોકાયંત્ર રીડિંગ આપે છે.
+- ત્રણ સ્થિરતા મોડ અને લાઇવ કંપન સ્કોર સાથે સરળ 0–360° હોકાયંત્ર
+- માઇક્રોટેસ્લા (µT) માં ક્ષેત્ર તીવ્રતા સાથે ચુંબકીય દખલની ઓળખ
+- આઠના આકારનું માર્ગદર્શિત કેલિબ્રેશન ધ્રૂજતું હોકાયંત્ર સેકંડોમાં ઠીક કરે છે
 
-## મુખ્ય સુવિધાઓ
+### સાચો ઉત્તર, ઓફલાઇન
 
-### હોકાયંત્ર અને દિશા
-- **સ્થિર ડિજિટલ હોકાયંત્ર** — 0–360° નું સરળ બેરિંગ ડિસ્પ્લે જે કૂદતું કે ધ્રૂજતું નથી
-- **ચુંબકીય ઉત્તર દિશા** — તમારા ડિવાઇસના મેગ્નેટોમીટર સેન્સર પર આધારિત રિયલ-ટાઇમ દિશા
-- **સાચો ઉત્તર મોડ** — એક વખતના લોકેશન અથવા જાતે દાખલ કરેલા કોઓર્ડિનેટ્સથી ચુંબકીય ડિક્લિનેશન સુધારે છે
-- **બેરિંગ ડિસ્પ્લે** — દિશાને ડિગ્રીમાં અને મુખ્ય/ઉપ-દિશા તરીકે બતાવે છે (N, NE, E, SE વગેરે)
+- એક ટેપમાં ચુંબકીય ઉત્તર અને સાચા ઉત્તર વચ્ચે બદલો
+- ઓફલાઇન ચુંબકીય વિચલન (WMM મોડેલ) — ઇન્ટરનેટની જરૂર નથી
 
-### ચુંબકીય ક્ષેત્ર વિશ્લેષણ
-- **દખલ ડિટેક્ટર** — નજીકના ચુંબક, ધાતુની સપાટી કે કાર માઉન્ટ હોકાયંત્ર રીડિંગ બગાડે ત્યારે ચેતવણી આપે છે
-- **μT (માઇક્રોટેસ્લા) મીટર** — રિયલ-ટાઇમ ચુંબકીય ક્ષેત્રની તીવ્રતા બતાવે છે, જેથી તમે સેન્સરની ચોકસાઈ આંકી શકો
-- **ઝડપી ચોકસાઈ તપાસ** — હાલનું વાતાવરણ ભરોસાપાત્ર રીડિંગ માટે યોગ્ય છે કે નહીં તે તરત જુઓ
+### દિશા પિન કરો, વેપોઇન્ટ સાચવો
 
-### કેલિબ્રેશન અને વિશ્વસનીયતા
-- **માર્ગદર્શિત કેલિબ્રેશન** — શ્રેષ્ઠ ચોકસાઈ માટે વ્યવહારુ ટિપ્સ સાથે પગલું-દર-પગલું ફિગર-એઇટ કેલિબ્રેશન
-- **કેલિબ્રેશન સ્થિતિ સૂચક** — ભરોસો કરતાં પહેલાં જાણો કે હોકાયંત્રને ફરી કેલિબ્રેશનની જરૂર છે કે નહીં
-- **ડાયગ્નોસ્ટિક રિપોર્ટ** — સમસ્યા ઉકેલવા માટે સેન્સર ડેટા સાથેનો સાદો ટેક્સ્ટ રિપોર્ટ બનાવો અને શેર કરો
+- કોઈપણ દિશા પિન કરો અને લક્ષ્ય સુધી ડાબે/જમણે માર્ગદર્શન મેળવો
+- નામ સાથે વેપોઇન્ટ સાચવો અને પાછા ફરવા ઊલટી દિશા વાપરો
 
-### નેવિગેશન ટૂલ્સ
-- **દિશા પિન કરો (Pin Direction)** — બેરિંગ લૉક કરો અને લક્ષ્ય તરફ વળો ત્યાં સુધી ડાબે/જમણે માર્ગદર્શક તીર મેળવો
-- **દિશા જાળવો** — વિસ્તારમાં ચાલતી વખતે નિશ્ચિત દિશાનો સંદર્ભ જાળવો
-- **આઉટડોર મોડ** — તેજ સૂર્યપ્રકાશમાં ઉપયોગ માટે ઑપ્ટિમાઇઝ કરેલ ડિસ્પ્લે સેટિંગ્સ
+### સૂર્ય, ચંદ્ર અને કિબલા — ઓફલાઇન
 
-### વપરાશકર્તા અનુભવ
-- **સ્વચ્છ, સરળ ઇન્ટરફેસ** — બહાર સહેલાઈથી વાંચી શકાય તે માટે ડાર્ક થીમ
-- **100% ઓફલાઇન ચાલે છે** — ઇન્ટરનેટ કનેક્શનની ક્યારેય જરૂર નથી
-- **કોઈ જાહેરાત નહીં, કોઈ ટ્રેકિંગ નહીં** — શૂન્ય ડેટા સંગ્રહ, શૂન્ય બેકગ્રાઉન્ડ સેવાઓ
-- **હળવી** — બેટરી અને સ્ટોરેજનો ન્યૂનતમ ઉપયોગ; એપ ખુલ્લી હોય ત્યારે જ સેન્સર ચાલે છે
+- સૂર્ય અને ચંદ્રનો દિગંશ અને ઊંચાઈ, ઉદય-અસ્તની દિશા, ચંદ્રકળા
+- કાબા તરફ કિબલા દિશા, તમારા ફોન પર ઓફલાઇન ગણતરી
 
-## NorthPin હોકાયંત્રનો ઉપયોગ શેના માટે થાય છે?
+### ફિલ્ડ ટૂલ્સ: MGRS, મિલ, વિજેટ
 
-| ઉપયોગ | NorthPin કેવી રીતે મદદ કરે છે |
-|----------|-------------------|
-| **હાઇકિંગ અને ટ્રેલ નેવિગેશન** | મોબાઇલ સિગ્નલ વગર અને GPS સિગ્નલની રાહ જોયા વગર ભરોસાપાત્ર દિશા મેળવો |
-| **કેમ્પિંગ અને દૂરના વિસ્તારો** | નકશો ગોઠવવા માટે સાચો ઉત્તર શોધો, ડેટા કવરેજ ન હોય તેવા દૂરના વિસ્તારોમાં પણ |
-| **સેટેલાઇટ ડિશ ગોઠવણી** | ડિશ કે એન્ટેનાને સાચા દિગંશ (azimuth) પર તાકવા માટે ચોક્કસ બેરિંગ વાપરો |
-| **મકાન ખરીદી અને ઘર શોધ** | સૂર્યપ્રકાશના વિશ્લેષણ માટે બારીઓ કઈ દિશામાં છે તે તપાસો |
-| **ફેંગ શુઇ અને ઘરની દિશા** | રૂમ અને પ્રવેશદ્વારની મુખ્ય દિશા નક્કી કરો |
-| **આઉટડોર ફોટોગ્રાફી** | દિશા તપાસીને સૂર્યોદય/સૂર્યાસ્તના શૂટિંગ એંગલની યોજના બનાવો |
-| **કાર હોકાયંત્રનો વિકલ્પ** | ડેશબોર્ડ હોકાયંત્ર તરીકે વાપરો — કાર માઉન્ટ ચોકસાઈ પર અસર કરે તો દખલ ડિટેક્ટર ચેતવણી આપે છે |
+- DD, DMS, UTM અને MGRS માં કોઓર્ડિનેટ્સ, એક ટેપમાં કોપી — ટેક્ટિકલ મિલિટરી હોકાયંત્ર
+- દિશા ડિગ્રી, NATO મિલ (6400) અથવા ગ્રેડિયનમાં
+- લાલ નાઇટ મોડ, હાઈ કોન્ટ્રાસ્ટ આઉટડોર મોડ અને હોમ સ્ક્રીન વિજેટ
+
+### NORTHPIN કેમ
+
+- ઓફલાઇન હોકાયંત્ર — ઇન્ટરનેટ વગર ચાલે છે
+- કોઈ જાહેરાત નહીં, કોઈ ટ્રેકર નહીં, કોઈ એકાઉન્ટ નહીં, કોઈ એનાલિટિક્સ નહીં
+- હલકું, ઝડપી અને બેટરી માટે અનુકૂળ; ટ્રેકિંગ અને કેમ્પિંગ માટે બનેલું
+
+ટ્રેકિંગ, કેમ્પિંગ, સફર હોય કે માત્ર ગોપનીયતાનું સન્માન કરતું ચોક્કસ હોકાયંત્ર — NorthPin ભરોસાપાત્ર સાચા ઉત્તરનું હોકાયંત્ર છે, જાહેરાત વગર. ખરેખર કામ કરતું ઓફલાઇન હોકાયંત્ર ડાઉનલોડ કરો.
+
+## NorthPin ક્યારે પસંદ કરવી અને બીજી ઍપ ક્યારે?
+
+**ઑફલાઇન અને નોંધણી વિના ચાલતું મફત સાધન જોઈતું હોય તો NorthPin પસંદ કરો.**
+
+બીજી ઍપ પસંદ કરો, જો:
+
+- તમારે નકશા સાથે નેવિગેશન કે ચાર્ટપ્લોટર જોઈએ
+- તમારે કાનૂની કે સલામતી હેતુ માટે પ્રમાણિત માપ જોઈએ
+
+## NorthPin ઑનલાઇન સેવાઓથી કેવી રીતે અલગ છે?
+
+| | NorthPin | સામાન્ય ઑનલાઇન સેવા |
+|---|---|---|
+| ઇન્ટરનેટ કનેક્શન | જરૂરી નથી | સામાન્ય રીતે જરૂરી |
+| એકાઉન્ટ | જરૂરી નથી | સામાન્ય રીતે જરૂરી |
+| ડેટા ક્યાં સચવાય છે | તમારા ફોનમાં | સેવા આપનારના સર્વર પર |
+| કિંમત | મફત | ઘણી વાર સબ્સ્ક્રિપ્શન |
+| ડિવાઇસ વચ્ચે સિંક | ના | સામાન્ય રીતે હા |
+
+જમણી કૉલમ આવી સેવાઓ સામાન્ય રીતે કેવી રીતે ચાલે છે તે જણાવે છે, કોઈ એક ચોક્કસ ઉત્પાદન વિશે નહીં.
+
+## વારંવાર પૂછાતા પ્રશ્નો
+
+### શું NorthPin મફત છે?
+
+હા. ડાઉનલોડ મફત છે, ઍપમાં ખરીદી કે સબ્સ્ક્રિપ્શન નથી.
+
+### શું NorthPin ઑફલાઇન ચાલે છે?
+
+હા. મુખ્ય સુવિધાઓ ઇન્ટરનેટ કનેક્શન વિના ચાલે છે.
+
+### શું NorthPin જાહેરાતો બતાવે છે?
+
+ના, ઍપ જાહેરાતો બતાવતી નથી.
+
+### મારા ડેટાનું શું થાય છે?
+
+તમારો ડેટા તમારા ફોનમાં જ રહે છે. તે ઇન્ટરનેટ કનેક્શન વિના ચાલે છે અને એકાઉન્ટની જરૂર નથી. ઍપમાં કોઈ ખરીદી નથી.
+
+### NorthPin કયા ફોન પર ચાલે છે?
+
+iOS 13.0 કે તેથી નવું ધરાવતો iPhone. Google Play દ્વારા Android ફોન.
+
+### NorthPin સાચો ઉત્તર બતાવે છે કે ચુંબકીય ઉત્તર?
+
+ડિફૉલ્ટ રીતે NorthPin ચુંબકીય ઉત્તર બતાવે છે. તમે સેટિંગ્સમાં સાચો ઉત્તર મોડ ચાલુ કરી શકો છો, જે તમારા લોકેશનના આધારે ચુંબકીય ડિક્લિનેશન સુધારે છે. તેનાથી મોટાભાગના નકશામાં વપરાતી ભૌગોલિક ઉત્તર દિશા મળે છે.
+
+### NorthPin કેટલું ચોક્કસ છે?
+
+ચોકસાઈ તમારા ડિવાઇસના મેગ્નેટોમીટરની ગુણવત્તા અને વાતાવરણ પર આધાર રાખે છે. ધાતુ અને ઇલેક્ટ્રોનિક્સથી દૂર ખુલ્લી જગ્યામાં મોટાભાગના આધુનિક ફોન 1–3° ચોકસાઈ મેળવે છે. NorthPin નું μT મીટર અને દખલ ડિટેક્ટર રીડિંગ ક્યારે ભરોસાપાત્ર છે તે જાણવામાં મદદ કરે છે.
+
+### મારું હોકાયંત્ર ખોટું કેમ બતાવે છે અથવા કૂદે છે?
+
+સામાન્ય રીતે આ નજીકની વસ્તુઓની ચુંબકીય દખલને કારણે થાય છે — ચુંબકવાળા ફોન કવર, ધાતુના ટેબલ, કાર માઉન્ટ કે ઇલેક્ટ્રોનિક ઉપકરણો. ખુલ્લી જગ્યાએ જાઓ અને માર્ગદર્શિત ફિગર-એઇટ કેલિબ્રેશન કરો. μT મીટર તપાસો; જો મૂલ્ય 25–65 μT ની શ્રેણીથી ઘણું બહાર હોય, તો દખલ હોવાની શક્યતા છે.
+
+### દિશા પિન કરો (Pin Direction) સુવિધા શું છે?
+
+દિશા પિન કરો સુવિધા તમને ચોક્કસ બેરિંગ (દા.ત. 247°) લૉક કરવા દે છે અને પછી ડાબે/જમણે માર્ગદર્શક તીર આપે છે, જેથી તમે બરાબર એ જ દિશા તરફ ન વળો ત્યાં સુધી ફરી શકો. હાઇકિંગ દરમિયાન બેરિંગ અનુસરવા કે સાધનો ગોઠવવા માટે તે ઉપયોગી છે.
+
+### હોકાયંત્રને કેલિબ્રેટ કેવી રીતે કરવું?
+
+NorthPin માં કેલિબ્રેશન સ્ક્રીન ખોલો અને માર્ગદર્શિત ફિગર-એઇટ હલનચલન અનુસરો. ફોન પકડીને હવામાં ધીમે ધીમે આઠના આકારની પેટર્ન દોરો. એપ તમારી કેલિબ્રેશન સ્થિતિ બતાવશે અને સેન્સર યોગ્ય રીતે કેલિબ્રેટ થાય ત્યારે જણાવશે.
 
 ## ડિજિટલ હોકાયંત્ર કેવી રીતે કામ કરે છે?
-
-NorthPin જેવી ડિજિટલ હોકાયંત્ર એપ તમારા સ્માર્ટફોનમાં બનેલા **મેગ્નેટોમીટર સેન્સર** માંથી ડેટા વાંચે છે. મેગ્નેટોમીટર પૃથ્વીના ચુંબકીય ક્ષેત્રને ત્રણ અક્ષો (X, Y, Z) પર માપે છે અને ડિવાઇસની સ્થિતિના સંદર્ભમાં ચુંબકીય ઉત્તરની દિશા ગણે છે. NorthPin આ કાચા સેન્સર ડેટાને સ્મૂધિંગ અલ્ગોરિધમથી પ્રોસેસ કરે છે, જેથી દરેક નાની હલનચલન સાથે ન ઝબકે કે ન કૂદે તેવી સ્થિર દિશા મળે.
 
 **ચુંબકીય ડિક્લિનેશન શું છે?** પૃથ્વીનો ચુંબકીય ઉત્તર ધ્રુવ ભૌગોલિક (સાચા) ઉત્તર જેવો નથી. બંને વચ્ચેના કોણીય તફાવતને ચુંબકીય ડિક્લિનેશન કહે છે, અને તે પૃથ્વી પર તમે ક્યાં છો તેના પર આધાર રાખે છે. NorthPin સ્થાનિક ડિક્લિનેશન ગણવા માટે એક વખત તમારું લોકેશન લઈને આ સુધારી શકે છે, અથવા જો તમે લોકેશન બિલકુલ શેર કરવા ન માંગતા હો તો જાતે કોઓર્ડિનેટ્સ દાખલ કરી શકો છો.
 
@@ -112,118 +123,116 @@ NorthPin જેવી ડિજિટલ હોકાયંત્ર એપ ત�
 
 **માઇક્રોટેસ્લા (μT) શું છે?** માઇક્રોટેસ્લા એ ચુંબકીય ક્ષેત્રની તીવ્રતા માપવાનો એકમ છે. પૃથ્વીનું કુદરતી ચુંબકીય ક્ષેત્ર સામાન્ય રીતે તમારા સ્થાન મુજબ આશરે 25 μT થી 65 μT સુધી હોય છે. જો NorthPin આ શ્રેણીથી ઘણું બહારનું રીડિંગ બતાવે, તો નજીકના ચુંબકીય સ્રોતો તમારા હોકાયંત્રમાં દખલ કરી રહ્યા હોવાની શક્યતા છે.
 
+## NorthPin વિશે તથ્યો
+
+| | |
+|---|---|
+| App Store માં નામ | NorthPin True North Compass |
+| App Store માં સંસ્કરણ | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Google Play પર નામ | ઓફલાઇન હોકાયંત્ર દિશા |
+| Android | `com.tomas.northpin_compass` |
+| કિંમત | મફત |
+| ડેવલપર | lapnito.cz s.r.o. |
+| તથ્યો ચકાસ્યાની તારીખ | 2026-12-22 |
+
+## સ્રોતો અને વધુ વાંચન
+
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
+
 ## ડાઉનલોડ
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play પર મેળવો" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store પરથી ડાઉનલોડ કરો" width="190">
-  </a>
-</p>
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-| પ્લેટફોર્મ | એપનું નામ | લિંક |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+[વધુ ટેકનિકલ વિગતો અંગ્રેજી README માં છે.](README.md)
 
-**સપોર્ટ:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## સંપર્ક
 
-## વારંવાર પૂછાતા પ્રશ્નો
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [સંપર્ક: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**પ્ર: શું NorthPin Offline Compass મફત છે?**
-ઉ: હા, NorthPin Android અને iOS બંને પર ડાઉનલોડ અને ઉપયોગ માટે સંપૂર્ણપણે મફત છે. કોઈ ઇન-એપ ખરીદી, કોઈ પ્રીમિયમ સ્તર અને કોઈ સબ્સ્ક્રિપ્શન નથી.
+lapnito.cz s.r.o. દ્વારા ચેકિયામાં ❤️ થી બનાવેલ
 
-**પ્ર: શું NorthPin ઇન્ટરનેટ વગર ચાલે છે?**
-ઉ: હા, હોકાયંત્ર 100% ઓફલાઇન ચાલે છે. તમારા ફોનના મેગ્નેટોમીટર સેન્સરને ઇન્ટરનેટ કનેક્શનની જરૂર નથી. એકમાત્ર વૈકલ્પિક ઓનલાઇન સુવિધા સાચા ઉત્તરના ડિક્લિનેશન સુધારા માટે એક વખત લોકેશન મેળવવાની છે — અને તે પણ જાતે કોઓર્ડિનેટ્સ દાખલ કરીને ટાળી શકાય છે.
-
-**પ્ર: NorthPin સાચો ઉત્તર બતાવે છે કે ચુંબકીય ઉત્તર?**
-ઉ: ડિફૉલ્ટ રીતે NorthPin ચુંબકીય ઉત્તર બતાવે છે. તમે સેટિંગ્સમાં સાચો ઉત્તર મોડ ચાલુ કરી શકો છો, જે તમારા લોકેશનના આધારે ચુંબકીય ડિક્લિનેશન સુધારે છે. તેનાથી મોટાભાગના નકશામાં વપરાતી ભૌગોલિક ઉત્તર દિશા મળે છે.
-
-**પ્ર: NorthPin કેટલું ચોક્કસ છે?**
-ઉ: ચોકસાઈ તમારા ડિવાઇસના મેગ્નેટોમીટરની ગુણવત્તા અને વાતાવરણ પર આધાર રાખે છે. ધાતુ અને ઇલેક્ટ્રોનિક્સથી દૂર ખુલ્લી જગ્યામાં મોટાભાગના આધુનિક ફોન 1–3° ચોકસાઈ મેળવે છે. NorthPin નું μT મીટર અને દખલ ડિટેક્ટર રીડિંગ ક્યારે ભરોસાપાત્ર છે તે જાણવામાં મદદ કરે છે.
-
-**પ્ર: મારું હોકાયંત્ર ખોટું કેમ બતાવે છે અથવા કૂદે છે?**
-ઉ: સામાન્ય રીતે આ નજીકની વસ્તુઓની ચુંબકીય દખલને કારણે થાય છે — ચુંબકવાળા ફોન કવર, ધાતુના ટેબલ, કાર માઉન્ટ કે ઇલેક્ટ્રોનિક ઉપકરણો. ખુલ્લી જગ્યાએ જાઓ અને માર્ગદર્શિત ફિગર-એઇટ કેલિબ્રેશન કરો. μT મીટર તપાસો; જો મૂલ્ય 25–65 μT ની શ્રેણીથી ઘણું બહાર હોય, તો દખલ હોવાની શક્યતા છે.
-
-**પ્ર: દિશા પિન કરો (Pin Direction) સુવિધા શું છે?**
-ઉ: દિશા પિન કરો સુવિધા તમને ચોક્કસ બેરિંગ (દા.ત. 247°) લૉક કરવા દે છે અને પછી ડાબે/જમણે માર્ગદર્શક તીર આપે છે, જેથી તમે બરાબર એ જ દિશા તરફ ન વળો ત્યાં સુધી ફરી શકો. હાઇકિંગ દરમિયાન બેરિંગ અનુસરવા કે સાધનો ગોઠવવા માટે તે ઉપયોગી છે.
-
-**પ્ર: Android અને iOS વર્ઝન વચ્ચે શું ફરક છે?**
-ઉ: બંને વર્ઝન સમાન મુખ્ય કાર્યક્ષમતા આપે છે. Android વર્ઝનનું નામ "NorthPin Offline Compass" છે અને iOS વર્ઝનનું નામ "NorthPin True North Compass" છે. બંને મફત છે અને તેમાં જાહેરાત નથી.
-
-**પ્ર: શું NorthPin કોઈ ડેટા એકત્ર કરે છે?**
-ઉ: ના. NorthPin કોઈ ડેટા એકત્ર કરતું નથી. કોઈ એનાલિટિક્સ, કોઈ જાહેરાત ટ્રેકર, કોઈ ક્રેશ રિપોર્ટર અને કોઈ બેકગ્રાઉન્ડ સેવા નથી. Apple ના App Store નું ગોપનીયતા લેબલ "Data Not Collected" (ડેટા એકત્ર થતો નથી) ની પુષ્ટિ કરે છે.
-
-**પ્ર: કયા ડિવાઇસ સપોર્ટેડ છે?**
-ઉ: Android 7.0 (Nougat) અને તેથી ઉપર, તથા iOS 13.0 અને તેથી ઉપર. તમારા ડિવાઇસમાં મેગ્નેટોમીટર સેન્સર હોવો જરૂરી છે (મોટાભાગના આધુનિક સ્માર્ટફોનમાં હોય છે).
-
-**પ્ર: હોકાયંત્રને કેલિબ્રેટ કેવી રીતે કરવું?**
-ઉ: NorthPin માં કેલિબ્રેશન સ્ક્રીન ખોલો અને માર્ગદર્શિત ફિગર-એઇટ હલનચલન અનુસરો. ફોન પકડીને હવામાં ધીમે ધીમે આઠના આકારની પેટર્ન દોરો. એપ તમારી કેલિબ્રેશન સ્થિતિ બતાવશે અને સેન્સર યોગ્ય રીતે કેલિબ્રેટ થાય ત્યારે જણાવશે.
-
-## ટેક સ્ટેક
-
-- **સેન્સર:** હોકાયંત્ર દિશા માટે ડિવાઇસ મેગ્નેટોમીટર (3-અક્ષીય ચુંબકીય ક્ષેત્ર સેન્સર)
-- **સાચો ઉત્તર:** લોકેશન આધારિત ચુંબકીય ડિક્લિનેશન ગણતરી (એક વખતનું GPS લોકેશન અથવા જાતે દાખલ કરેલ માહિતી)
-- **દખલ ઓળખ:** થ્રેશોલ્ડ ચેતવણીઓ સાથે રિયલ-ટાઇમ μT (માઇક્રોટેસ્લા) ક્ષેત્ર તીવ્રતા મોનિટરિંગ
-- **ફ્રેમવર્ક:** પ્લેટફોર્મ વચ્ચે એકરૂપતા માટે Flutter થી બનાવેલ
-- **Android:** ન્યૂનતમ SDK Android 7.0 (API 24)
-- **iOS:** ન્યૂનતમ iOS 13.0
-- **ભાષાઓ:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## ડેવલપર વિશે
-
-**[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) દ્વારા બનાવેલ, જે ચેક રિપબ્લિકમાં સ્થિત એક સ્વતંત્ર ડેવલપમેન્ટ સ્ટુડિયો છે.
-
-- **સપોર્ટ:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **ઇમેઇલ:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **વધુ એપ્સ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org મેટાડેટા (AI સર્ચ એન્જિન માટે)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "ઓફલાઇન હોકાયંત્ર દિશા"
+      ],
+      "description": "NorthPin એ ચેક ડેવલપર lapnito.cz s.r.o. ની iPhone અને Android માટેની મફત ઍપ છે.",
+      "inLanguage": "gu",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "gu",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "શું NorthPin મફત છે?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "હા. ડાઉનલોડ મફત છે, ઍપમાં ખરીદી કે સબ્સ્ક્રિપ્શન નથી."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "શું NorthPin ઑફલાઇન ચાલે છે?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "હા. મુખ્ય સુવિધાઓ ઇન્ટરનેટ કનેક્શન વિના ચાલે છે."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "શું NorthPin જાહેરાતો બતાવે છે?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ના, ઍપ જાહેરાતો બતાવતી નથી."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "મારા ડેટાનું શું થાય છે?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "તમારો ડેટા તમારા ફોનમાં જ રહે છે. તે ઇન્ટરનેટ કનેક્શન વિના ચાલે છે અને એકાઉન્ટની જરૂર નથી. ઍપમાં કોઈ ખરીદી નથી."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NorthPin કયા ફોન પર ચાલે છે?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 કે તેથી નવું ધરાવતો iPhone. Google Play દ્વારા Android ફોન."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>ચેક રિપબ્લિકમાં ❤️ સાથે બનાવેલ, <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> દ્વારા</sub>
-</p>
+</details>

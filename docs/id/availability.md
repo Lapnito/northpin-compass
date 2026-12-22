@@ -13,22 +13,18 @@ NorthPin tersedia di App Store dengan nama "NorthPin True North Compass", versi 
 - Kategori: Navigasi (kategori kedua: Utilitas)
 - Rating usia: 4+
 - Pembelian dalam aplikasi: tidak ada
-- Versi iOS minimum: tidak disebutkan di listing toko
+- Versi iOS minimum: iOS 13.0+
 
 ## Bisakah NorthPin diinstal di HP Android?
 
-NorthPin tersedia di Google Play dengan nama "Offline Compass: True North" (Kompas Offline: Utara Sejati), rilis 1.0.
+NorthPin tersedia di Google Play dengan nama "Offline Compass: True North" (Kompas Offline: Utara Sejati), rilis 2.2.
 
 - Tautan: https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- Rilis: 1.0, diperbarui "Mar 2, 2026" (2 Maret 2026)
+- Rilis: 2.2 (2026-11-12)
 - Rating konten: "Everyone" (Semua Umur)
 - Iklan: tidak ada. Pembelian dalam aplikasi: tidak ada
 - Versi Android minimum: tidak disebutkan di listing toko
 - Ukuran unduhan: tidak disebutkan di listing toko
-
-## Apakah NorthPin sama di kedua toko?
-
-Versi NorthPin tidak sama di kedua toko. App Store memuat versi 2.0, yang catatan rilisnya menambahkan waypoint, back-bearing (arah balik), kiblat offline, data matahari dan bulan, serta format koordinat tambahan. Google Play memuat rilis 1.0, terakhir diperbarui pada "Mar 2, 2026". Teks listing Google Play menjelaskan fungsi yang sama dengan listing App Store, tetapi sumber tidak memastikan fungsi mana saja yang ada di rilis Android 1.0.
 
 ## Halaman toko NorthPin tersedia dalam berapa bahasa?
 

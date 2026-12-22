@@ -1,111 +1,121 @@
+# NorthPin True North Compass
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+<details>
+<summary>🌐 Română · 45</summary>
 
-<h1 align="center">NorthPin Offline Compass</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · **Română** · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>Transformă-ți telefonul într-o busolă digitală precisă, cu nord adevărat, detectarea interferențelor magnetice și blocarea direcției – complet offline, fără reclame și fără urmărire.</b><br>
-  <i>Disponibilă pe Android și iOS</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Descarcă de pe Google Play">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Descarcă din App Store">
-  </a>
-</p>
+## Ce este NorthPin?
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Platformă">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Gratuit">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Licență">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="Confidențialitate">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="Senzori">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Dezvoltator">
-</p>
+NorthPin este o aplicație gratuită pentru iPhone și Android, creată de dezvoltatorul ceh lapnito.cz s.r.o. Funcționează fără conexiune la internet și nu are nevoie de cont. Nu există achiziții în aplicație. Aplicația nu afișează reclame. Datele dumneavoastră rămân pe telefon. Busolă offline: nord real, puncte, soare, qibla. Fără reclame.
 
-<p align="center">
-  <b>Citește în alte limbi:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
----
+## Ce poate face NorthPin?
 
-## Ce este NorthPin Offline Compass?
+NorthPin este o busolă offline în care poți avea încredere: fără reclame, fără urmărire și fără cont. Funcționează fără semnal, în modul avion, oriunde.
 
-**NorthPin Offline Compass** este o aplicație gratuită de busolă digitală de la [lapnito.cz s.r.o.](https://lapnito.cz), care îți arată direcția precis folosind magnetometrul telefonului – complet offline, fără reclame, fără analiză și fără urmărire în fundal. Afișează nordul magnetic, oferă nordul adevărat prin corecția declinației și detectează interferențele magnetice, ca să știi mereu când citirea este de încredere.
+### UN AC LINIȘTIT
 
-Aplicația este disponibilă ca **NorthPin Offline Compass** pe [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) și ca **NorthPin True North Compass** în [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694).
+- Busolă fluidă 0–360° cu trei moduri de stabilitate și indice de tremur în timp real
+- Detectarea interferențelor magnetice cu intensitatea câmpului în microtesla (µT)
+- Calibrare ghidată în opt: repară o busolă instabilă în câteva secunde
 
-Fie că mergi pe un traseu montan, te orientezi în sălbăticie, reglezi o antenă de satelit sau vrei doar să afli spre ce punct cardinal e orientat apartamentul tău, NorthPin îți oferă o citire de busolă clară și stabilă, fără conexiune la internet și fără să-ți partajezi locația.
+### NORD REAL, OFFLINE
 
-## Funcții principale
+- Comută între nordul magnetic și nordul real dintr-o atingere
+- Declinație magnetică offline (model WMM) — fără internet
 
-### Busolă și direcție
-- **Busolă digitală stabilă** – Afișare fluidă a azimutului 0–360°, care nu sare și nu tremură
-- **Direcția nordului magnetic** – Direcție în timp real, pe baza magnetometrului din dispozitiv
-- **Modul Nord adevărat** – Corectează declinația magnetică folosind o localizare unică sau coordonate introduse manual
-- **Afișarea azimutului** – Arată direcția în grade și ca punct cardinal/intercardinal (N, NE, E, SE etc.)
+### FIXEAZĂ O DIRECȚIE, PUNCTE
 
-### Analiza câmpului magnetic
-- **Detector de interferențe** – Te avertizează când magneții, suprafețele metalice sau suporturile auto din apropiere distorsionează citirea busolei
-- **Măsurător μT (microtesla)** – Afișează în timp real intensitatea câmpului magnetic, ca să poți evalua precizia senzorului
-- **Verificare rapidă a preciziei** – Vezi imediat dacă mediul în care te afli permite citiri de încredere
+- Fixează un azimut și primești ghidare stânga/dreapta până ajungi la țintă
+- Salvează puncte de traseu și folosește azimutul invers pentru a te întoarce
 
-### Calibrare și fiabilitate
-- **Calibrare ghidată** – Calibrare pas cu pas prin mișcare în formă de opt, cu sfaturi practice pentru cea mai bună precizie
-- **Indicator de stare a calibrării** – Afli când busola trebuie recalibrată, înainte să te bazezi pe ea
-- **Raport de diagnostic** – Generează și partajează un raport text cu datele senzorului pentru depanare
+### SOARE, LUNĂ ȘI QIBLA — OFFLINE
 
-### Instrumente de navigație
-- **Pin Direction** – Blochează un azimut și primești săgeți stânga/dreapta până când ești orientat spre țintă
-- **Menținerea direcției** – Păstrează o direcție de referință fixă în timp ce te deplasezi pe teren
-- **Modul exterior** – Setări de afișare optimizate pentru lumina puternică a soarelui
+- Azimutul și înălțimea soarelui și lunii, direcția răsăritului și apusului, faza lunii
+- Direcția qibla către Kaaba, calculată offline pe telefon
 
-### Experiența utilizatorului
-- **Interfață curată și minimalistă** – Temă întunecată concepută pentru lizibilitate în aer liber
-- **Funcționează 100% offline** – Nu ai nevoie niciodată de conexiune la internet
-- **Fără reclame, fără urmărire** – Zero colectare de date, zero servicii în fundal
-- **Ușoară** – Consum minim de baterie și spațiu; senzorii funcționează doar cât timp aplicația este deschisă
+### UNELTE DE TEREN: MGRS, MIIMI
 
-## La ce folosește NorthPin?
+- Coordonate în DD, DMS, UTM și MGRS, copiate dintr-o atingere — busolă militară tactică
+- Direcție în grade, miimi NATO (6400) sau grade centesimale
+- Mod nocturn roșu, mod exterior cu contrast ridicat și widget de busolă
 
-| Utilizare | Cum ajută NorthPin |
-|----------|-------------------|
-| **Drumeții și navigație pe trasee** | Obții o direcție de încredere fără semnal mobil și fără întârzieri de semnal GPS |
-| **Camping și zone sălbatice** | Găsește nordul adevărat pentru orientarea hărții, chiar și în zone izolate fără acoperire de date |
-| **Reglarea antenei de satelit** | Folosește azimutul precis pentru a îndrepta o antenă parabolică spre azimutul corect |
-| **Căutarea unei locuințe** | Verifică spre ce direcție dau ferestrele, pentru a evalua lumina naturală |
-| **Feng shui și orientarea casei** | Stabilește punctul cardinal al camerelor și al intrărilor |
-| **Fotografie în aer liber** | Planifică unghiurile pentru răsărit și apus verificând direcția |
-| **Înlocuitor pentru busola auto** | Folosește-o ca busolă pe bord – detectorul de interferențe te avertizează dacă suportul auto afectează precizia |
+### DE CE NORTHPIN
+
+- Busolă offline — merge fără internet
+- Fără reclame, fără urmăritori, fără cont, fără analitice
+- Ușoară, rapidă și prietenoasă cu bateria, făcută pentru drumeții și camping
+
+Fie că mergi pe munte, la cort, pe apă sau vrei doar o busolă precisă care îți respectă intimitatea, NorthPin este o busolă cu nord real, fiabilă și fără reclame. Descarcă busola offline care pur și simplu funcționează.
+
+## Când să alegeți NorthPin și când altă aplicație?
+
+**Alegeți NorthPin dacă doriți un instrument gratuit care funcționează offline și fără înregistrare.**
+
+Alegeți altă aplicație dacă:
+
+- aveți nevoie de navigație cu hartă sau de un chartplotter
+- aveți nevoie de măsurători certificate în scop juridic sau de siguranță
+
+## Cum se compară NorthPin cu serviciile online?
+
+| | NorthPin | Serviciu online obișnuit |
+|---|---|---|
+| Conexiune la internet | nu este necesar | de obicei necesar |
+| Cont | nu este necesar | de obicei necesar |
+| Unde sunt păstrate datele | pe telefon | pe serverele furnizorului |
+| Preț | gratuit | adesea abonament |
+| Sincronizare între dispozitive | nu | de obicei da |
+
+Coloana din dreapta descrie cum funcționează de obicei astfel de servicii, nu un anumit produs.
+
+## Întrebări frecvente
+
+### Este NorthPin gratuită?
+
+Da. Descărcarea este gratuită, fără achiziții în aplicație și fără abonament.
+
+### Funcționează NorthPin offline?
+
+Da. Funcțiile principale merg fără conexiune la internet.
+
+### Afișează NorthPin reclame?
+
+Nu, aplicația nu afișează reclame.
+
+### Ce se întâmplă cu datele mele?
+
+Datele dumneavoastră rămân pe telefon. Funcționează fără conexiune la internet și nu are nevoie de cont. Nu există achiziții în aplicație.
+
+### Pe ce telefoane funcționează NorthPin?
+
+iPhone cu iOS 13.0 sau mai nou. Telefoane Android prin Google Play.
+
+### NorthPin arată nordul adevărat sau nordul magnetic?
+
+Implicit, NorthPin arată nordul magnetic. Poți activa modul Nord adevărat din setări, care corectează declinația magnetică în funcție de locația ta. Astfel obții direcția nordului geografic folosită pe majoritatea hărților.
+
+### Cât de precisă este NorthPin?
+
+Precizia depinde de calitatea magnetometrului din dispozitiv și de mediul în care te afli. În aer liber, într-un loc deschis, departe de metal și electronice, majoritatea telefoanelor moderne ating o precizie de 1–3°. Măsurătorul μT și detectorul de interferențe din NorthPin te ajută să știi când citirile sunt de încredere.
+
+### De ce busola arată greșit sau sare?
+
+De obicei cauza este interferența magnetică de la obiecte din apropiere – huse de telefon cu magneți, mese metalice, suporturi auto sau dispozitive electronice. Mută-te într-o zonă deschisă și fă calibrarea ghidată în formă de opt. Verifică măsurătorul μT; dacă valoarea este mult în afara intervalului 25–65 μT, probabil există interferențe.
+
+### Ce este funcția Pin Direction?
+
+Pin Direction îți permite să blochezi un anumit azimut (de ex. 247°) și apoi afișează săgeți stânga/dreapta care te ajută să te întorci până când ești orientat exact în acea direcție. Este utilă pentru a urma un azimut în drumeții sau pentru a alinia echipamente.
+
+### Cum calibrez busola?
+
+Deschide ecranul de calibrare din NorthPin și urmează mișcarea ghidată în formă de opt. Ține telefonul și desenează încet în aer un opt. Aplicația îți arată starea calibrării și îți spune când senzorul este calibrat corect.
 
 ## Cum funcționează o busolă digitală pe telefon?
-
-O aplicație de busolă digitală precum NorthPin citește datele **magnetometrului** integrat în smartphone-ul tău. Magnetometrul măsoară câmpul magnetic al Pământului pe trei axe (X, Y, Z) și calculează direcția nordului magnetic față de orientarea dispozitivului. NorthPin prelucrează aceste date brute cu algoritmi de netezire, pentru a obține o direcție stabilă care nu pâlpâie și nu sare la fiecare mișcare mică.
 
 **Ce este declinația magnetică?** Polul nord magnetic al Pământului nu coincide cu nordul geografic (adevărat). Diferența unghiulară dintre ele se numește declinație magnetică și variază în funcție de locul de pe planetă în care te afli. NorthPin o poate corecta preluând o singură dată locația ta pentru a calcula declinația locală, sau poți introduce coordonatele manual dacă nu vrei deloc să-ți partajezi locația.
 
@@ -113,118 +123,116 @@ O aplicație de busolă digitală precum NorthPin citește datele **magnetometru
 
 **Ce este microtesla (μT)?** Microtesla este unitatea de măsură a intensității câmpului magnetic. Câmpul magnetic natural al Pământului este de obicei între aproximativ 25 μT și 65 μT, în funcție de locație. Dacă NorthPin arată o valoare mult în afara acestui interval, probabil surse magnetice din apropiere interferează cu busola.
 
+## Date despre NorthPin
+
+| | |
+|---|---|
+| Numele în App Store | NorthPin True North Compass |
+| Versiunea din App Store | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Numele în Google Play | Busolă offline: nord real |
+| Android | `com.tomas.northpin_compass` |
+| Preț | gratuit |
+| Dezvoltator | lapnito.cz s.r.o. |
+| Date verificate la | 2026-12-22 |
+
+## Surse și lecturi suplimentare
+
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
+
 ## Descărcare
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Descarcă de pe Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Descarcă din App Store" width="190">
-  </a>
-</p>
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-| Platformă | Numele aplicației | Link |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+[Mai multe detalii tehnice se găsesc în README-ul în engleză.](README.md)
 
-**Asistență:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## Contact
 
-## Întrebări frecvente
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Contact: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**Î: Este NorthPin Offline Compass gratuită?**
-R: Da, NorthPin este complet gratuită pentru descărcare și utilizare, atât pe Android, cât și pe iOS. Nu are achiziții în aplicație, niveluri premium sau abonamente.
+Creat cu ❤️ în Republica Cehă de lapnito.cz s.r.o.
 
-**Î: Funcționează NorthPin fără internet?**
-R: Da, busola funcționează 100% offline. Magnetometrul din telefon nu are nevoie de conexiune la internet. Singura funcție online opțională este preluarea unică a locației pentru corecția declinației la nordul adevărat – și chiar și aceasta poate fi evitată introducând coordonatele manual.
-
-**Î: NorthPin arată nordul adevărat sau nordul magnetic?**
-R: Implicit, NorthPin arată nordul magnetic. Poți activa modul Nord adevărat din setări, care corectează declinația magnetică în funcție de locația ta. Astfel obții direcția nordului geografic folosită pe majoritatea hărților.
-
-**Î: Cât de precisă este NorthPin?**
-R: Precizia depinde de calitatea magnetometrului din dispozitiv și de mediul în care te afli. În aer liber, într-un loc deschis, departe de metal și electronice, majoritatea telefoanelor moderne ating o precizie de 1–3°. Măsurătorul μT și detectorul de interferențe din NorthPin te ajută să știi când citirile sunt de încredere.
-
-**Î: De ce busola arată greșit sau sare?**
-R: De obicei cauza este interferența magnetică de la obiecte din apropiere – huse de telefon cu magneți, mese metalice, suporturi auto sau dispozitive electronice. Mută-te într-o zonă deschisă și fă calibrarea ghidată în formă de opt. Verifică măsurătorul μT; dacă valoarea este mult în afara intervalului 25–65 μT, probabil există interferențe.
-
-**Î: Ce este funcția Pin Direction?**
-R: Pin Direction îți permite să blochezi un anumit azimut (de ex. 247°) și apoi afișează săgeți stânga/dreapta care te ajută să te întorci până când ești orientat exact în acea direcție. Este utilă pentru a urma un azimut în drumeții sau pentru a alinia echipamente.
-
-**Î: Care este diferența dintre versiunea pentru Android și cea pentru iOS?**
-R: Ambele versiuni oferă aceleași funcții de bază. Versiunea pentru Android se numește „NorthPin Offline Compass”, iar cea pentru iOS „NorthPin True North Compass”. Ambele sunt gratuite și fără reclame.
-
-**Î: Colectează NorthPin date?**
-R: Nu. NorthPin nu colectează niciun fel de date. Nu are analiză, trackere publicitare, raportare de erori sau servicii în fundal. Eticheta de confidențialitate din Apple App Store confirmă „Data Not Collected” (nu se colectează date).
-
-**Î: Ce dispozitive sunt compatibile?**
-R: Android 7.0 (Nougat) și versiunile ulterioare, precum și iOS 13.0 și versiunile ulterioare. Dispozitivul trebuie să aibă magnetometru (majoritatea smartphone-urilor moderne au).
-
-**Î: Cum calibrez busola?**
-R: Deschide ecranul de calibrare din NorthPin și urmează mișcarea ghidată în formă de opt. Ține telefonul și desenează încet în aer un opt. Aplicația îți arată starea calibrării și îți spune când senzorul este calibrat corect.
-
-## Tehnologii
-
-- **Senzor:** Magnetometrul dispozitivului (senzor de câmp magnetic pe 3 axe) pentru direcția busolei
-- **Nord adevărat:** Calculul declinației magnetice în funcție de locație (localizare GPS unică sau introducere manuală)
-- **Detectarea interferențelor:** Monitorizarea în timp real a intensității câmpului în μT (microtesla), cu alerte la depășirea pragului
-- **Framework:** Construită cu Flutter pentru consecvență pe toate platformele
-- **Android:** Min SDK Android 7.0 (API 24)
-- **iOS:** Min iOS 13.0
-- **Limbi:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Despre dezvoltator
-
-Creată de **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), un studio independent de dezvoltare din Republica Cehă.
-
-- **Asistență:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Alte aplicații:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadate Schema.org (pentru motoarele de căutare AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "Busolă offline: nord real",
+        "NorthPin"
+      ],
+      "description": "NorthPin este o aplicație gratuită pentru iPhone și Android, creată de dezvoltatorul ceh lapnito.cz s.r.o.",
+      "inLanguage": "ro",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ro",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Este NorthPin gratuită?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Descărcarea este gratuită, fără achiziții în aplicație și fără abonament."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funcționează NorthPin offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Funcțiile principale merg fără conexiune la internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Afișează NorthPin reclame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu, aplicația nu afișează reclame."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce se întâmplă cu datele mele?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Datele dumneavoastră rămân pe telefon. Funcționează fără conexiune la internet și nu are nevoie de cont. Nu există achiziții în aplicație."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pe ce telefoane funcționează NorthPin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone cu iOS 13.0 sau mai nou. Telefoane Android prin Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Creat cu ❤️ în Republica Cehă de <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

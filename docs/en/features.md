@@ -2,7 +2,7 @@
 
 Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 2026-11-27.
 
-The answers below follow the store listings. Google Play carries release 1.0 and the App Store carries 2.0, see [limitations.md](limitations.md).
+The answers below follow the store listings. Google Play carries release 2.2 and the App Store carries 2.0, see [limitations.md](limitations.md).
 
 ## Does NorthPin work offline?
 

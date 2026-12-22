@@ -10,7 +10,7 @@ NorthPin True North Compass تطبيق بوصلة يعمل دون اتصال ب�
 
 ## ما أحدث إصدار من NorthPin؟
 
-حتى 2026-11-27، يتوفر NorthPin بالإصدار 2.0 على App Store وبالإصدار 1.0 على Google Play. وكان آخر تحديث لإصدار Google Play في "Mar 2, 2026" (2 مارس 2026). راجع [changelog.md](changelog.md) و[limitations.md](limitations.md) لمعرفة ما يعنيه ذلك بالنسبة إلى الوظائف الأحدث.
+حتى 2026-12-22، يتوفر NorthPin بالإصدار 2.0 على App Store وبالإصدار 2.2 على Google Play. → [changelog.md](changelog.md)
 
 ## أين أجد بقية وثائق NorthPin؟
 

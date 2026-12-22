@@ -11,15 +11,18 @@ NorthPin version 2.0 is the current version on the App Store.
 ### 2.0
 
 - Date in the App Store record: 2026-07-09
-- What's new, as far as the store export holds the text:
+- What's new:
 
-> NorthPin 2.0 - a big update:
+> NorthPin 2.0 — a big update:
 >
 > - Waypoints: save named directions and use back-bearing to retrace your steps
 > - Offline Qibla, plus sun & moon azimuth, elevation and moon phase
-> - Coordinates in DD, DMS,
-
-The exported store text is cut off at that point.
+> - Coordinates in DD, DMS, UTM and MGRS; heading in degrees, NATO mils or gradians
+> - Red night mode to preserve your night vision
+> - Smoother, more stable heading with 3 stability modes and a live jitter score
+> - Home-screen widget with your last heading
+>
+> Still 100% offline. No ads, no tracking, no account.
 
 The promotional text for 2.0 also names MGRS and UTM coordinates, mils and a red night mode.
 
@@ -30,18 +33,14 @@ The promotional text for 2.0 also names MGRS and UTM coordinates, mils and a red
 
 ## Which NorthPin version is on Google Play?
 
-NorthPin release 1.0 is the production release on Google Play.
+NorthPin release 2.2 is the production release on Google Play.
 
-- Release: 1.0
-- Updated on Google Play: Mar 2, 2026
+- Release: 2.2
+- Updated on Google Play: 2026-11-12
 - What's new text: not stated in the store listing export.
-
-## Does the Android release include the 2.0 functions?
-
-The sources do not confirm it. The Google Play listing text describes waypoints, back bearing, Qibla, sun and moon data, MGRS and a widget. The Google Play release itself is named 1.0 and was last updated on Mar 2, 2026, before the App Store 2.0 record of 2026-07-09. Treat the App Store 2.0 release notes as a statement about the iPhone version only.
 
 ## Is there an older history of NorthPin releases?
 
-The sources hold two App Store versions (1.0 and 2.0) and one Google Play release (1.0). Nothing else is listed here.
+The sources hold two App Store versions (1.0 and 2.0) and one Google Play release (2.2). Nothing else is listed here.
 
 See [availability.md](availability.md) for store links.

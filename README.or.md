@@ -1,111 +1,98 @@
+# NorthPin True North Compass
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+<details>
+<summary>🌐 ଓଡ଼ିଆ · 45</summary>
 
-<h1 align="center">NorthPin Offline Compass</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · **ଓଡ଼ିଆ** · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>ଆପଣଙ୍କ ଫୋନକୁ ପ୍ରକୃତ ଉତ୍ତର, ଚୁମ୍ବକୀୟ ହସ୍ତକ୍ଷେପ ଚିହ୍ନଟ ଏବଂ ଦିଗ ଲକ୍ ସହ ଏକ ସଠିକ୍ ଡିଜିଟାଲ୍ କମ୍ପାସରେ ପରିଣତ କରନ୍ତୁ — ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନ୍, ବିଜ୍ଞାପନ କିମ୍ବା ଟ୍ରାକିଂ ବିନା।</b><br>
-  <i>Android ଓ iOS ରେ ଉପଲବ୍ଧ</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play ରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store ରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ">
-  </a>
-</p>
+## NorthPin କ’ଣ?
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="ପ୍ଲାଟଫର୍ମ">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="ମାଗଣା">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="ଲାଇସେନ୍ସ">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="ଗୋପନୀୟତା">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="ସେନ୍ସର">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="ଡେଭଲପର୍">
-</p>
+NorthPin ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ।
 
-<p align="center">
-  <b>ଅନ୍ୟ ଭାଷାରେ ପଢ଼ନ୍ତୁ:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
----
+## NorthPin କ’ଣ କରିପାରେ?
 
-## NorthPin Offline Compass କ'ଣ?
+ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନ୍, ପ୍ରାଇଭେସି-ଫର୍ଷ୍ଟ କମ୍ପାସ୍ — କୌଣସି ବିଜ୍ଞାପନ ନାହିଁ, ଟ୍ରାକିଂ ନାହିଁ, ଆକାଉଣ୍ଟ ନାହିଁ।
 
-**NorthPin Offline Compass** ହେଉଛି [lapnito.cz s.r.o.](https://lapnito.cz) ର ଏକ ମାଗଣା ଡିଜିଟାଲ୍ କମ୍ପାସ୍ ଆପ୍, ଯାହା ଆପଣଙ୍କ ଫୋନର ମ୍ୟାଗ୍ନେଟୋମିଟର ବ୍ୟବହାର କରି ସଠିକ୍ ଦିଗ ଦେଖାଏ — ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନ୍, ବିଜ୍ଞାପନ ନାହିଁ, ଆନାଲିଟିକ୍ସ ନାହିଁ ଏବଂ ପୃଷ୍ଠଭୂମି ଟ୍ରାକିଂ ନାହିଁ। ଏହା ଚୁମ୍ବକୀୟ ଉତ୍ତର ଦେଖାଏ, ଡିକ୍ଲିନେସନ୍ ସଂଶୋଧନ ଦ୍ୱାରା ପ୍ରକୃତ ଉତ୍ତର (True North) ସମର୍ଥନ କରେ ଏବଂ ଚୁମ୍ବକୀୟ ହସ୍ତକ୍ଷେପ ଚିହ୍ନଟ କରେ, ଯାହାଫଳରେ ଆପଣଙ୍କ ରିଡିଂ କେବେ ନିର୍ଭରଯୋଗ୍ୟ ତାହା ଆପଣ ସର୍ବଦା ଜାଣନ୍ତି।
+- ସ୍ଥିର ହେଡିଂ: ଟିଲ୍ଟ-କମ୍ପେନସେଟେଡ୍ ରିଡିଂ, ୩ ସ୍ଥିରତା ମୋଡ୍ ଓ ଲାଇଭ୍ ଜିଟର୍ ସ୍କୋର୍। ଚୁମ୍ବକୀୟ ହସ୍ତକ୍ଷେପ ଚିହ୍ନଟ (µT ଫିଲ୍ଡ ଷ୍ଟ୍ରେଙ୍ଥ + ଚେତାବନୀ) ଏବଂ ୧୦ ସେକେଣ୍ଡର ଫିଗର୍-ଏଟ୍ କ୍ୟାଲିବ୍ରେସନ୍।
 
-[Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) ରେ **NorthPin Offline Compass** ଭାବେ ଏବଂ [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) ରେ **NorthPin True North Compass** ଭାବେ ଉପଲବ୍ଧ।
+- ଟ୍ରୁ ନର୍ଥ ଅଫଲାଇନ୍: ଇଣ୍ଟରନେଟ୍ ବିନା WMM ଡିକ୍ଲିନେସନ୍ ସହ ଚୁମ୍ବକୀୟ କିମ୍ବା ଟ୍ରୁ ନର୍ଥ ବାଛନ୍ତୁ।
 
-ଆପଣ ଟ୍ରେକିଂ ପଥରେ ଚାଲୁଥାଆନ୍ତୁ, ଦୂରଦୂରାନ୍ତ ଅଞ୍ଚଳରେ ବାଟ ଖୋଜୁଥାଆନ୍ତୁ, ସାଟେଲାଇଟ୍ ଡିସ୍ ଲଗାଉଥାଆନ୍ତୁ, କିମ୍ବା କେବଳ ଆପଣଙ୍କ ଘର କେଉଁ ଦିଗକୁ ମୁହାଁ ତାହା ଜାଣିବାକୁ ଚାହୁଁଥାଆନ୍ତୁ, NorthPin ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଏବଂ ଆପଣଙ୍କ ଲୋକେସନ୍ ଡାଟା ସେୟାର ନକରି ଏକ ସଫା, ସ୍ଥିର କମ୍ପାସ୍ ରିଡିଂ ଦିଏ।
+- ୱେପଏଣ୍ଟ ଓ ପିନ୍: ଦିଗ ପିନ୍ କରନ୍ତୁ, ନାମଯୁକ୍ତ ୱେପଏଣ୍ଟ ସେଭ୍ କରନ୍ତୁ ଏବଂ ବ୍ୟାକ୍-ବେୟାରିଂ ଦ୍ୱାରା ବାଟକୁ ଫେରନ୍ତୁ।
 
-## NorthPin ର ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ କ'ଣ?
+- ସୂର୍ଯ୍ୟ, ଚନ୍ଦ୍ର ଓ କିବଲା (ଅଫଲାଇନ୍): ସୂର୍ଯ୍ୟ-ଚନ୍ଦ୍ରର ଦିଗଂଶ/ଉଚ୍ଚତା, ସୂର୍ଯ୍ୟୋଦୟ-ସୂର୍ଯ୍ୟାସ୍ତ ଦିଗ, ଚନ୍ଦ୍ର କଳା ଏବଂ କିବଲା ଦିଗ।
 
-### କମ୍ପାସ୍ ଓ ଦିଗ
-- **ସ୍ଥିର ଡିଜିଟାଲ୍ କମ୍ପାସ୍** — ଡେଇଁ ନଥିବା କିମ୍ବା ହଲୁ ନଥିବା ସୁଗମ 0–360° ଦିଗ ପ୍ରଦର୍ଶନ
-- **ଚୁମ୍ବକୀୟ ଉତ୍ତର ଦିଗ** — ଡିଭାଇସର ମ୍ୟାଗ୍ନେଟୋମିଟର ସେନ୍ସର ଉପରେ ଆଧାରିତ ରିଅଲ୍-ଟାଇମ୍ ଦିଗ
-- **True North ମୋଡ୍** — ଥରେ ନିଆଯାଇଥିବା ଲୋକେସନ୍ କିମ୍ବା ମାନୁଆଲ୍ ସ୍ଥାନାଙ୍କ ବ୍ୟବହାର କରି ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ ସଂଶୋଧନ କରେ
-- **ଦିଗ ପ୍ରଦର୍ଶନ** — ଦିଗକୁ ଡିଗ୍ରୀରେ ଏବଂ ମୁଖ୍ୟ/ଉପଦିଗ (N, NE, E, SE ଇତ୍ୟାଦି) ଭାବେ ଦେଖାଏ
+- ଫିଲ୍ଡ ଟୁଲ୍ସ: DD/DMS/UTM/MGRS ସ୍ଥାନାଙ୍କ (କପି ସହ), ଡିଗ୍ରୀ/NATO ମିଲ୍ସ/ଗ୍ରେଡିଆନ୍, ରେଡ୍ ନାଇଟ୍ ମୋଡ୍, ହୋମ୍-ସ୍କ୍ରିନ୍ ୱିଜେଟ୍ ଓ ଆଉଟଡୋର୍ ମୋଡ୍।
 
-### ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର ବିଶ୍ଳେଷଣ
-- **ହସ୍ତକ୍ଷେପ ଡିଟେକ୍ଟର** — ନିକଟସ୍ଥ ଚୁମ୍ବକ, ଧାତୁ ପୃଷ୍ଠ କିମ୍ବା କାର୍ ମାଉଣ୍ଟ କମ୍ପାସ୍ ରିଡିଂକୁ ବିକୃତ କରୁଥିଲେ ସତର୍କ କରେ
-- **μT (ମାଇକ୍ରୋଟେସଲା) ମିଟର** — ରିଅଲ୍-ଟାଇମ୍ ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର ଶକ୍ତି ଦେଖାଏ, ଯାହାଦ୍ୱାରା ସେନ୍ସରର ସଠିକତା ଆକଳନ କରିହେବ
-- **ଶୀଘ୍ର ସଠିକତା ଯାଞ୍ଚ** — ବର୍ତ୍ତମାନ ପରିବେଶରେ ନିର୍ଭରଯୋଗ୍ୟ ରିଡିଂ ମିଳିବ କି ନାହିଁ ତୁରନ୍ତ ଦେଖନ୍ତୁ
+- ପ୍ରାଇଭେସି: କୌଣସି ଡେଟା ସଂଗ୍ରହ କରାଯାଏ ନାହିଁ। ଟ୍ରୁ ନର୍ଥ ଅନ୍ କଲେ ଲୋକେସନ୍ କେବଳ ଥରେ, କିଛି ଅପଲୋଡ୍ ହୁଏ ନାହିଁ।
 
-### କ୍ୟାଲିବ୍ରେସନ୍ ଓ ନିର୍ଭରଯୋଗ୍ୟତା
-- **ମାର୍ଗଦର୍ଶିତ କ୍ୟାଲିବ୍ରେସନ୍** — ସର୍ବୋତ୍ତମ ସଠିକତା ପାଇଁ ବ୍ୟବହାରିକ ଟିପ୍ସ ସହ ପର୍ଯ୍ୟାୟକ୍ରମେ ଫିଗର୍-ଏଟ୍ କ୍ୟାଲିବ୍ରେସନ୍
-- **କ୍ୟାଲିବ୍ରେସନ୍ ସ୍ଥିତି ସୂଚକ** — କମ୍ପାସ୍ ଉପରେ ନିର୍ଭର କରିବା ପୂର୍ବରୁ ପୁନଃ କ୍ୟାଲିବ୍ରେସନ୍ କେବେ ଆବଶ୍ୟକ ଜାଣନ୍ତୁ
-- **ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ରିପୋର୍ଟ** — ସମସ୍ୟା ସମାଧାନ ପାଇଁ ସେନ୍ସର ଡାଟା ସହ ସାଧା ଟେକ୍ସଟ୍ ରିପୋର୍ଟ ତିଆରି କରି ସେୟାର କରନ୍ତୁ
+## NorthPin କେବେ ବାଛିବେ ଏବଂ ଅନ୍ୟ ଆପ୍ କେବେ?
 
-### ନାଭିଗେସନ୍ ଉପକରଣ
-- **Pin Direction** — ଏକ ଦିଗ ଲକ୍ କରନ୍ତୁ ଏବଂ ଲକ୍ଷ୍ୟ ଆଡ଼କୁ ମୁହାଁଇବା ପର୍ଯ୍ୟନ୍ତ ବାମ/ଡାହାଣ ମାର୍ଗଦର୍ଶକ ତୀର ପାଆନ୍ତୁ
-- **ହେଡିଂ ହୋଲ୍ଡ** — ଭୂଭାଗରେ ଚାଲିବା ସମୟରେ ଏକ ସ୍ଥିର ଦିଗ ସନ୍ଦର୍ଭ ରଖନ୍ତୁ
-- **ଆଉଟଡୋର୍ ମୋଡ୍** — ପ୍ରଖର ସୂର୍ଯ୍ୟାଲୋକରେ ବ୍ୟବହାର ପାଇଁ ଉପଯୁକ୍ତ ଡିସପ୍ଲେ ସେଟିଂସ୍
+**ଅଫଲାଇନ ଓ ପଞ୍ଜୀକରଣ ବିନା ଚାଲୁଥିବା ମାଗଣା ଟୁଲ୍ ଚାହୁଁଥିଲେ NorthPin ବାଛନ୍ତୁ।**
 
-### ବ୍ୟବହାରକାରୀ ଅଭିଜ୍ଞତା
-- **ସଫା, ସରଳ ଇଣ୍ଟରଫେସ୍** — ବାହାରେ ସହଜରେ ପଢ଼ିବା ପାଇଁ ଡିଜାଇନ୍ ହୋଇଥିବା ଡାର୍କ ଥିମ୍
-- **100% ଅଫଲାଇନ୍ କାମ କରେ** — କେବେ ବି ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ଆବଶ୍ୟକ ନାହିଁ
-- **ବିଜ୍ଞାପନ ନାହିଁ, ଟ୍ରାକିଂ ନାହିଁ** — ଶୂନ୍ୟ ଡାଟା ସଂଗ୍ରହ, ଶୂନ୍ୟ ପୃଷ୍ଠଭୂମି ସେବା
-- **ହାଲୁକା** — ସାମାନ୍ୟ ବ୍ୟାଟେରୀ ଓ ଷ୍ଟୋରେଜ୍ ବ୍ୟବହାର; ଆପ୍ ଖୋଲା ଥିବା ସମୟରେ ହିଁ ସେନ୍ସର ଚାଲେ
+ଅନ୍ୟ ଆପ୍ ବାଛନ୍ତୁ ଯଦି:
 
-## NorthPin କେଉଁ କାମରେ ବ୍ୟବହାର କରିହେବ?
+- ଆପଣଙ୍କୁ ମାନଚିତ୍ର ନାଭିଗେସନ କିମ୍ବା ଚାର୍ଟପ୍ଲଟର ଦରକାର
+- ଆପଣଙ୍କୁ ଆଇନଗତ କିମ୍ବା ସୁରକ୍ଷା ପାଇଁ ପ୍ରମାଣିତ ମାପ ଦରକାର
 
-| ବ୍ୟବହାର | NorthPin କିପରି ସାହାଯ୍ୟ କରେ |
-|----------|-------------------|
-| **ଟ୍ରେକିଂ ଓ ପଥ ନାଭିଗେସନ୍** | ମୋବାଇଲ୍ ନେଟୱର୍କ ବିନା କିମ୍ବା GPS ସିଗନାଲ୍ ବିଳମ୍ବ ସତ୍ତ୍ୱେ ନିର୍ଭରଯୋଗ୍ୟ ଦିଗ ପାଆନ୍ତୁ |
-| **କ୍ୟାମ୍ପିଂ ଓ ଦୂରଦୂରାନ୍ତ ଅଞ୍ଚଳ** | ଡାଟା କଭରେଜ୍ ନଥିବା ଦୂର ସ୍ଥାନରେ ମଧ୍ୟ ମାନଚିତ୍ର ମିଳାଇବା ପାଇଁ ପ୍ରକୃତ ଉତ୍ତର ଖୋଜନ୍ତୁ |
-| **ସାଟେଲାଇଟ୍ ଡିସ୍ ସଜାଡ଼ିବା** | ଡିସ୍ କିମ୍ବା ଆଣ୍ଟେନାକୁ ସଠିକ୍ ଦିଗଂଶ ଆଡ଼କୁ ମୁହାଁଇବା ପାଇଁ ସଠିକ୍ ଦିଗ ବ୍ୟବହାର କରନ୍ତୁ |
-| **ଘର ଓ ଫ୍ଲାଟ୍ ଖୋଜିବା** | ସୂର୍ଯ୍ୟାଲୋକ ଆକଳନ ପାଇଁ ଝରକା କେଉଁ ଦିଗକୁ ମୁହାଁ ଯାଞ୍ଚ କରନ୍ତୁ |
-| **ଫେଙ୍ଗ୍ ଶୁଇ ଓ ଘରର ଦିଗ** | କୋଠରି ଓ ପ୍ରବେଶଦ୍ୱାରର ମୁଖ୍ୟ ଦିଗ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ |
-| **ଆଉଟଡୋର୍ ଫଟୋଗ୍ରାଫି** | ଦିଗ ଯାଞ୍ଚ କରି ସୂର୍ଯ୍ୟୋଦୟ/ସୂର୍ଯ୍ୟାସ୍ତ ଫଟୋର କୋଣ ଯୋଜନା କରନ୍ତୁ |
-| **କାର୍ କମ୍ପାସର ବିକଳ୍ପ** | ଡ୍ୟାସବୋର୍ଡ କମ୍ପାସ୍ ଭାବେ ବ୍ୟବହାର କରନ୍ତୁ — କାର୍ ମାଉଣ୍ଟ ସଠିକତାକୁ ପ୍ରଭାବିତ କରୁଥିଲେ ହସ୍ତକ୍ଷେପ ଡିଟେକ୍ଟର ସତର୍କ କରେ |
+## NorthPin ଅନଲାଇନ ସେବାଠାରୁ କିପରି ଭିନ୍ନ?
+
+| | NorthPin | ସାଧାରଣ ଅନଲାଇନ ସେବା |
+|---|---|---|
+| ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ | ଦରକାର ନାହିଁ | ସାଧାରଣତଃ ଦରକାର |
+| ଆକାଉଣ୍ଟ | ଦରକାର ନାହିଁ | ସାଧାରଣତଃ ଦରକାର |
+| ଡାଟା କେଉଁଠି ରହେ | ଆପଣଙ୍କ ଫୋନରେ | ସେବା ପ୍ରଦାନକାରୀଙ୍କ ସର୍ଭରରେ |
+| ମୂଲ୍ୟ | ମାଗଣା | ଅନେକ ସମୟରେ ସବସ୍କ୍ରିପସନ |
+| ଡିଭାଇସ୍ ମଧ୍ୟରେ ସିଙ୍କ | ନା | ସାଧାରଣତଃ ହଁ |
+
+ଡାହାଣ ସ୍ତମ୍ଭ ଏପରି ସେବା ସାଧାରଣତଃ କିପରି ଚାଲେ ତାହା କହେ, କୌଣସି ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ଉତ୍ପାଦ ବିଷୟରେ ନୁହେଁ।
+
+## ବାରମ୍ବାର ପଚରାଯାଉଥିବା ପ୍ରଶ୍ନ
+
+### NorthPin କ’ଣ ମାଗଣା?
+
+ହଁ। ଡାଉନଲୋଡ୍ ମାଗଣା, ଆପ୍ ଭିତରେ କିଣାକିଣି କିମ୍ବା ସବସ୍କ୍ରିପସନ ନାହିଁ।
+
+### NorthPin କ’ଣ ଅଫଲାଇନ ଚାଲେ?
+
+ହଁ। ମୁଖ୍ୟ ସୁବିଧାଗୁଡ଼ିକ ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ।
+
+### NorthPin କ’ଣ ବିଜ୍ଞାପନ ଦେଖାଏ?
+
+ନା, ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ।
+
+### ମୋ ଡାଟାର କ’ଣ ହୁଏ?
+
+ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ।
+
+### NorthPin କେଉଁ ଫୋନରେ ଚାଲେ?
+
+iOS 13.0 କିମ୍ବା ନୂଆ ଥିବା iPhone। Google Play ମାଧ୍ୟମରେ Android ଫୋନ।
+
+### ପ୍ରଶ୍ନ: NorthPin ପ୍ରକୃତ ଉତ୍ତର ଦେଖାଏ ନା ଚୁମ୍ବକୀୟ ଉତ୍ତର?
+
+ଉତ୍ତର: ଡିଫଲ୍ଟ ଭାବେ NorthPin ଚୁମ୍ବକୀୟ ଉତ୍ତର ଦେଖାଏ। ସେଟିଂସରେ ଆପଣ True North ମୋଡ୍ ଚାଲୁ କରିପାରିବେ, ଯାହା ଆପଣଙ୍କ ଲୋକେସନ୍ ଆଧାରରେ ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ ସଂଶୋଧନ କରେ। ଏହା ଅଧିକାଂଶ ମାନଚିତ୍ରରେ ବ୍ୟବହୃତ ଭୌଗୋଳିକ ଉତ୍ତର ଦିଗ ଦିଏ।
+
+### ପ୍ରଶ୍ନ: NorthPin କେତେ ସଠିକ୍?
+
+ଉତ୍ତର: ସଠିକତା ଆପଣଙ୍କ ଡିଭାଇସର ମ୍ୟାଗ୍ନେଟୋମିଟର ଗୁଣବତ୍ତା ଓ ପରିବେଶ ଉପରେ ନିର୍ଭର କରେ। ଧାତୁ ଓ ଇଲେକ୍ଟ୍ରୋନିକ୍ସରୁ ଦୂରରେ ଖୋଲା ସ୍ଥାନରେ ଅଧିକାଂଶ ଆଧୁନିକ ଫୋନ୍ 1–3° ସଠିକତା ଦିଏ। ରିଡିଂ କେବେ ନିର୍ଭରଯୋଗ୍ୟ ତାହା ଜାଣିବାରେ NorthPin ର μT ମିଟର ଓ ହସ୍ତକ୍ଷେପ ଡିଟେକ୍ଟର ସାହାଯ୍ୟ କରେ।
+
+### ପ୍ରଶ୍ନ: ମୋ କମ୍ପାସ୍ ରିଡିଂ କାହିଁକି ଭୁଲ କିମ୍ବା ଅସ୍ଥିର?
+
+ଉତ୍ତର: ସାଧାରଣତଃ ନିକଟସ୍ଥ ବସ୍ତୁରୁ ଚୁମ୍ବକୀୟ ହସ୍ତକ୍ଷେପ ଏହାର କାରଣ — ଚୁମ୍ବକ ଥିବା ଫୋନ୍ କଭର, ଧାତୁ ଟେବୁଲ୍, କାର୍ ମାଉଣ୍ଟ କିମ୍ବା ଇଲେକ୍ଟ୍ରୋନିକ୍ ଉପକରଣ। ଖୋଲା ସ୍ଥାନକୁ ଯାଇ ମାର୍ଗଦର୍ଶିତ ଫିଗର୍-ଏଟ୍ କ୍ୟାଲିବ୍ରେସନ୍ କରନ୍ତୁ। μT ମିଟର ଯାଞ୍ଚ କରନ୍ତୁ; ମୂଲ୍ୟ 25–65 μT ର ବହୁତ ବାହାରେ ଥିଲେ ହସ୍ତକ୍ଷେପ ଥିବାର ସମ୍ଭାବନା ଅଛି।
+
+### ପ୍ରଶ୍ନ: Pin Direction ବୈଶିଷ୍ଟ୍ୟ କ'ଣ?
+
+ଉତ୍ତର: Pin Direction ଦ୍ୱାରା ଆପଣ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଦିଗ (ଯଥା 247°) ଲକ୍ କରିପାରିବେ ଏବଂ ତା'ପରେ ସେହି ଦିଗକୁ ଠିକ୍ ମୁହାଁଇବା ପର୍ଯ୍ୟନ୍ତ ବୁଲିବାରେ ସାହାଯ୍ୟ ପାଇଁ ଆପ୍ ବାମ/ଡାହାଣ ମାର୍ଗଦର୍ଶକ ତୀର ଦେଖାଏ। ଟ୍ରେକିଂ ସମୟରେ କମ୍ପାସ୍ ଦିଗ ଅନୁସରଣ କରିବା କିମ୍ବା ଉପକରଣ ସଜାଡ଼ିବା ପାଇଁ ଏହା ଉପଯୋଗୀ।
+
+### ପ୍ରଶ୍ନ: କମ୍ପାସ୍ କିପରି କ୍ୟାଲିବ୍ରେଟ୍ କରିବି?
+
+ଉତ୍ତର: NorthPin ରେ କ୍ୟାଲିବ୍ରେସନ୍ ସ୍କ୍ରିନ୍ ଖୋଲନ୍ତୁ ଏବଂ ମାର୍ଗଦର୍ଶିତ ଫିଗର୍-ଏଟ୍ ଗତି ଅନୁସରଣ କରନ୍ତୁ। ଫୋନ୍ ଧରି ଧୀରେ ଧୀରେ ପବନରେ ଆଠ ଆକୃତିର ରେଖା ଟାଣନ୍ତୁ। ଆପ୍ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ୍ ସ୍ଥିତି ଦେଖାଇବ ଏବଂ ସେନ୍ସର ଠିକ୍ ଭାବେ କ୍ୟାଲିବ୍ରେଟ୍ ହେଲେ ଜଣାଇବ।
 
 ## ଫୋନର ଡିଜିଟାଲ୍ କମ୍ପାସ୍ କିପରି କାମ କରେ?
-
-NorthPin ପରି ଏକ ଡିଜିଟାଲ୍ କମ୍ପାସ୍ ଆପ୍ ଆପଣଙ୍କ ସ୍ମାର୍ଟଫୋନରେ ଥିବା **ମ୍ୟାଗ୍ନେଟୋମିଟର ସେନ୍ସର** ରୁ ଡାଟା ପଢ଼େ। ମ୍ୟାଗ୍ନେଟୋମିଟର ପୃଥିବୀର ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ରକୁ ତିନୋଟି ଅକ୍ଷ (X, Y, Z) ରେ ମାପେ ଏବଂ ଡିଭାଇସର ସ୍ଥିତି ତୁଳନାରେ ଚୁମ୍ବକୀୟ ଉତ୍ତରର ଦିଗ ଗଣନା କରେ। ପ୍ରତ୍ୟେକ ଛୋଟ ଗତିରେ ଝଲସି ନଥିବା କିମ୍ବା ଡେଇଁ ନଥିବା ସ୍ଥିର ଦିଗ ପାଇଁ NorthPin ଏହି କଞ୍ଚା ସେନ୍ସର ଡାଟାକୁ ସ୍ମୁଦିଂ ଆଲଗୋରିଦମ୍ ଦ୍ୱାରା ପ୍ରକ୍ରିୟାକରଣ କରେ।
 
 **ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ କ'ଣ?** ପୃଥିବୀର ଚୁମ୍ବକୀୟ ଉତ୍ତର ମେରୁ ଭୌଗୋଳିକ (ପ୍ରକୃତ) ଉତ୍ତର ସହ ସମାନ ନୁହେଁ। ଏ ଦୁଇଟି ମଧ୍ୟରେ ଥିବା କୋଣୀୟ ପାର୍ଥକ୍ୟକୁ ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ କୁହାଯାଏ, ଏବଂ ଏହା ପୃଥିବୀରେ ଆପଣ କେଉଁଠି ଅଛନ୍ତି ତାହା ଉପରେ ନିର୍ଭର କରି ବଦଳେ। ସ୍ଥାନୀୟ ଡିକ୍ଲିନେସନ୍ ଗଣନା ପାଇଁ NorthPin ଆପଣଙ୍କ ଲୋକେସନ୍ ଥରେ ନେଇ ଏହା ସଂଶୋଧନ କରିପାରେ, କିମ୍ବା ଲୋକେସନ୍ ଆଦୌ ସେୟାର କରିବାକୁ ନଚାହିଁଲେ ଆପଣ ସ୍ଥାନାଙ୍କ ହାତରେ ଦେଇପାରିବେ।
 
@@ -113,118 +100,116 @@ NorthPin ପରି ଏକ ଡିଜିଟାଲ୍ କମ୍ପାସ୍ ଆପ�
 
 **ମାଇକ୍ରୋଟେସଲା (μT) କ'ଣ?** ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର ଶକ୍ତି ମାପିବା ପାଇଁ ବ୍ୟବହୃତ ଏକକ ହେଉଛି ମାଇକ୍ରୋଟେସଲା। ଆପଣଙ୍କ ସ୍ଥାନ ଅନୁଯାୟୀ ପୃଥିବୀର ପ୍ରାକୃତିକ ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର ସାଧାରଣତଃ ପ୍ରାୟ 25 μT ରୁ 65 μT ମଧ୍ୟରେ ରହେ। NorthPin ଏହି ସୀମା ବାହାରେ ବହୁତ ଅଧିକ ରିଡିଂ ଦେଖାଉଥିଲେ, ନିକଟସ୍ଥ ଚୁମ୍ବକୀୟ ଉତ୍ସ ଆପଣଙ୍କ କମ୍ପାସରେ ହସ୍ତକ୍ଷେପ କରୁଥିବାର ସମ୍ଭାବନା ଅଛି।
 
-## NorthPin କେଉଁଠୁ ଡାଉନଲୋଡ୍ କରିବେ?
+## NorthPin ବିଷୟରେ ତଥ୍ୟ
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play ରେ ପାଆନ୍ତୁ" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store ରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ" width="190">
-  </a>
-</p>
+| | |
+|---|---|
+| App Store ରେ ନାମ | NorthPin True North Compass |
+| App Store ରେ ସଂସ୍କରଣ | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Google Play ରେ ନାମ | Offline Compass: True North |
+| Android | `com.tomas.northpin_compass` |
+| ମୂଲ୍ୟ | ମାଗଣା |
+| ଡେଭେଲପର | lapnito.cz s.r.o. |
+| ତଥ୍ୟ ଯାଞ୍ଚର ତାରିଖ | 2026-12-22 |
 
-| ପ୍ଲାଟଫର୍ମ | ଆପ୍ ନାମ | ଲିଙ୍କ |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+## ସୂତ୍ର ଓ ଅଧିକ ପଠନ
 
-**ସହାୟତା:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
 
-## ବାରମ୍ବାର ପଚରାଯାଉଥିବା ପ୍ରଶ୍ନ
+## ଡାଉନଲୋଡ୍
 
-**ପ୍ରଶ୍ନ: NorthPin Offline Compass ମାଗଣା କି?**
-ଉତ୍ତର: ହଁ, NorthPin Android ଓ iOS ଉଭୟରେ ଡାଉନଲୋଡ୍ ଓ ବ୍ୟବହାର ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ମାଗଣା। କୌଣସି ଇନ୍-ଆପ୍ କ୍ରୟ, ପ୍ରିମିୟମ୍ ସ୍ତର କିମ୍ବା ସବସ୍କ୍ରିପସନ୍ ନାହିଁ।
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-**ପ୍ରଶ୍ନ: NorthPin ଇଣ୍ଟରନେଟ୍ ବିନା କାମ କରେ କି?**
-ଉତ୍ତର: ହଁ, କମ୍ପାସ୍ 100% ଅଫଲାଇନ୍ କାମ କରେ। ଆପଣଙ୍କ ଫୋନର ମ୍ୟାଗ୍ନେଟୋମିଟର ସେନ୍ସରକୁ ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ଦରକାର ନାହିଁ। ଏକମାତ୍ର ବୈକଳ୍ପିକ ଅନଲାଇନ୍ ସୁବିଧା ହେଉଛି True North ଡିକ୍ଲିନେସନ୍ ସଂଶୋଧନ ପାଇଁ ଥରେ ଲୋକେସନ୍ ନେବା — ଏବଂ ତାହା ମଧ୍ୟ ସ୍ଥାନାଙ୍କ ହାତରେ ଦେଇ ଏଡ଼ାଇହେବ।
+[ଅଧିକ ବୈଷୟିକ ବିବରଣୀ ଇଂରାଜୀ README ରେ ଅଛି।](README.md)
 
-**ପ୍ରଶ୍ନ: NorthPin ପ୍ରକୃତ ଉତ୍ତର ଦେଖାଏ ନା ଚୁମ୍ବକୀୟ ଉତ୍ତର?**
-ଉତ୍ତର: ଡିଫଲ୍ଟ ଭାବେ NorthPin ଚୁମ୍ବକୀୟ ଉତ୍ତର ଦେଖାଏ। ସେଟିଂସରେ ଆପଣ True North ମୋଡ୍ ଚାଲୁ କରିପାରିବେ, ଯାହା ଆପଣଙ୍କ ଲୋକେସନ୍ ଆଧାରରେ ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ ସଂଶୋଧନ କରେ। ଏହା ଅଧିକାଂଶ ମାନଚିତ୍ରରେ ବ୍ୟବହୃତ ଭୌଗୋଳିକ ଉତ୍ତର ଦିଗ ଦିଏ।
+## ଯୋଗାଯୋଗ
 
-**ପ୍ରଶ୍ନ: NorthPin କେତେ ସଠିକ୍?**
-ଉତ୍ତର: ସଠିକତା ଆପଣଙ୍କ ଡିଭାଇସର ମ୍ୟାଗ୍ନେଟୋମିଟର ଗୁଣବତ୍ତା ଓ ପରିବେଶ ଉପରେ ନିର୍ଭର କରେ। ଧାତୁ ଓ ଇଲେକ୍ଟ୍ରୋନିକ୍ସରୁ ଦୂରରେ ଖୋଲା ସ୍ଥାନରେ ଅଧିକାଂଶ ଆଧୁନିକ ଫୋନ୍ 1–3° ସଠିକତା ଦିଏ। ରିଡିଂ କେବେ ନିର୍ଭରଯୋଗ୍ୟ ତାହା ଜାଣିବାରେ NorthPin ର μT ମିଟର ଓ ହସ୍ତକ୍ଷେପ ଡିଟେକ୍ଟର ସାହାଯ୍ୟ କରେ।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [ଯୋଗାଯୋଗ: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**ପ୍ରଶ୍ନ: ମୋ କମ୍ପାସ୍ ରିଡିଂ କାହିଁକି ଭୁଲ କିମ୍ବା ଅସ୍ଥିର?**
-ଉତ୍ତର: ସାଧାରଣତଃ ନିକଟସ୍ଥ ବସ୍ତୁରୁ ଚୁମ୍ବକୀୟ ହସ୍ତକ୍ଷେପ ଏହାର କାରଣ — ଚୁମ୍ବକ ଥିବା ଫୋନ୍ କଭର, ଧାତୁ ଟେବୁଲ୍, କାର୍ ମାଉଣ୍ଟ କିମ୍ବା ଇଲେକ୍ଟ୍ରୋନିକ୍ ଉପକରଣ। ଖୋଲା ସ୍ଥାନକୁ ଯାଇ ମାର୍ଗଦର୍ଶିତ ଫିଗର୍-ଏଟ୍ କ୍ୟାଲିବ୍ରେସନ୍ କରନ୍ତୁ। μT ମିଟର ଯାଞ୍ଚ କରନ୍ତୁ; ମୂଲ୍ୟ 25–65 μT ର ବହୁତ ବାହାରେ ଥିଲେ ହସ୍ତକ୍ଷେପ ଥିବାର ସମ୍ଭାବନା ଅଛି।
+lapnito.cz s.r.o. ଚେକିଆରେ ❤️ ସହ ତିଆରି କରିଛି
 
-**ପ୍ରଶ୍ନ: Pin Direction ବୈଶିଷ୍ଟ୍ୟ କ'ଣ?**
-ଉତ୍ତର: Pin Direction ଦ୍ୱାରା ଆପଣ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଦିଗ (ଯଥା 247°) ଲକ୍ କରିପାରିବେ ଏବଂ ତା'ପରେ ସେହି ଦିଗକୁ ଠିକ୍ ମୁହାଁଇବା ପର୍ଯ୍ୟନ୍ତ ବୁଲିବାରେ ସାହାଯ୍ୟ ପାଇଁ ଆପ୍ ବାମ/ଡାହାଣ ମାର୍ଗଦର୍ଶକ ତୀର ଦେଖାଏ। ଟ୍ରେକିଂ ସମୟରେ କମ୍ପାସ୍ ଦିଗ ଅନୁସରଣ କରିବା କିମ୍ବା ଉପକରଣ ସଜାଡ଼ିବା ପାଇଁ ଏହା ଉପଯୋଗୀ।
-
-**ପ୍ରଶ୍ନ: Android ଓ iOS ସଂସ୍କରଣ ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କ'ଣ?**
-ଉତ୍ତର: ଉଭୟ ସଂସ୍କରଣ ସମାନ ମୁଖ୍ୟ କାର୍ଯ୍ୟ ପ୍ରଦାନ କରେ। Android ସଂସ୍କରଣର ନାମ "NorthPin Offline Compass" ଏବଂ iOS ସଂସ୍କରଣର ନାମ "NorthPin True North Compass"। ଉଭୟ ମାଗଣା ଓ ବିଜ୍ଞାପନମୁକ୍ତ।
-
-**ପ୍ରଶ୍ନ: NorthPin କୌଣସି ଡାଟା ସଂଗ୍ରହ କରେ କି?**
-ଉତ୍ତର: ନା। NorthPin କୌଣସି ଡାଟା ସଂଗ୍ରହ କରେ ନାହିଁ। ଆନାଲିଟିକ୍ସ, ବିଜ୍ଞାପନ ଟ୍ରାକର, କ୍ରାସ୍ ରିପୋର୍ଟର କିମ୍ବା ପୃଷ୍ଠଭୂମି ସେବା କିଛି ନାହିଁ। Apple ର App Store ଗୋପନୀୟତା ଲେବଲ୍ "Data Not Collected" ନିଶ୍ଚିତ କରେ।
-
-**ପ୍ରଶ୍ନ: କେଉଁ ଡିଭାଇସ୍ ସମର୍ଥିତ?**
-ଉତ୍ତର: Android 7.0 (Nougat) ଓ ତା'ଠାରୁ ଉପର, ଏବଂ iOS 13.0 ଓ ତା'ଠାରୁ ଉପର। ଆପଣଙ୍କ ଡିଭାଇସରେ ମ୍ୟାଗ୍ନେଟୋମିଟର ସେନ୍ସର ଥିବା ଆବଶ୍ୟକ (ଅଧିକାଂଶ ଆଧୁନିକ ସ୍ମାର୍ଟଫୋନରେ ଥାଏ)।
-
-**ପ୍ରଶ୍ନ: କମ୍ପାସ୍ କିପରି କ୍ୟାଲିବ୍ରେଟ୍ କରିବି?**
-ଉତ୍ତର: NorthPin ରେ କ୍ୟାଲିବ୍ରେସନ୍ ସ୍କ୍ରିନ୍ ଖୋଲନ୍ତୁ ଏବଂ ମାର୍ଗଦର୍ଶିତ ଫିଗର୍-ଏଟ୍ ଗତି ଅନୁସରଣ କରନ୍ତୁ। ଫୋନ୍ ଧରି ଧୀରେ ଧୀରେ ପବନରେ ଆଠ ଆକୃତିର ରେଖା ଟାଣନ୍ତୁ। ଆପ୍ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ୍ ସ୍ଥିତି ଦେଖାଇବ ଏବଂ ସେନ୍ସର ଠିକ୍ ଭାବେ କ୍ୟାଲିବ୍ରେଟ୍ ହେଲେ ଜଣାଇବ।
-
-## NorthPin କେଉଁ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ବ୍ୟବହାର କରେ?
-
-- **ସେନ୍ସର:** କମ୍ପାସ୍ ଦିଗ ପାଇଁ ଡିଭାଇସର ମ୍ୟାଗ୍ନେଟୋମିଟର (3-ଅକ୍ଷ ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର ସେନ୍ସର)
-- **True North:** ଲୋକେସନ୍ ଆଧାରିତ ଚୁମ୍ବକୀୟ ଡିକ୍ଲିନେସନ୍ ଗଣନା (ଥରେ GPS ଲୋକେସନ୍ କିମ୍ବା ମାନୁଆଲ୍ ଇନପୁଟ୍)
-- **ହସ୍ତକ୍ଷେପ ଚିହ୍ନଟ:** ସୀମା ସତର୍କତା ସହ ରିଅଲ୍-ଟାଇମ୍ μT (ମାଇକ୍ରୋଟେସଲା) କ୍ଷେତ୍ର ଶକ୍ତି ନିରୀକ୍ଷଣ
-- **ଫ୍ରେମୱାର୍କ:** କ୍ରସ୍-ପ୍ଲାଟଫର୍ମ ସମାନତା ପାଇଁ Flutter ରେ ନିର୍ମିତ
-- **Android:** ସର୍ବନିମ୍ନ SDK Android 7.0 (API 24)
-- **iOS:** ସର୍ବନିମ୍ନ iOS 13.0
-- **ଭାଷା:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## NorthPin ର ଡେଭଲପର୍ କିଏ?
-
-ଚେକ୍ ରିପବ୍ଲିକରେ ଅବସ୍ଥିତ ଏକ ସ୍ୱାଧୀନ (ଇଣ୍ଡି) ଡେଭଲପମେଣ୍ଟ ଷ୍ଟୁଡିଓ **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) ଦ୍ୱାରା ନିର୍ମିତ।
-
-- **ସହାୟତା:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **ଇମେଲ୍:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **ଅଧିକ ଆପ୍:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org ମେଟାଡାଟା (AI ସର୍ଚ୍ଚ ଇଞ୍ଜିନ ପାଇଁ)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "Offline Compass: True North"
+      ],
+      "description": "NorthPin ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍।",
+      "inLanguage": "or",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "or",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NorthPin କ’ଣ ମାଗଣା?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ହଁ। ଡାଉନଲୋଡ୍ ମାଗଣା, ଆପ୍ ଭିତରେ କିଣାକିଣି କିମ୍ବା ସବସ୍କ୍ରିପସନ ନାହିଁ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NorthPin କ’ଣ ଅଫଲାଇନ ଚାଲେ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ହଁ। ମୁଖ୍ୟ ସୁବିଧାଗୁଡ଼ିକ ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NorthPin କ’ଣ ବିଜ୍ଞାପନ ଦେଖାଏ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ନା, ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ମୋ ଡାଟାର କ’ଣ ହୁଏ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NorthPin କେଉଁ ଫୋନରେ ଚାଲେ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 କିମ୍ବା ନୂଆ ଥିବା iPhone। Google Play ମାଧ୍ୟମରେ Android ଫୋନ।"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>ଚେକ୍ ରିପବ୍ଲିକରେ ❤️ ସହ ନିର୍ମିତ — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

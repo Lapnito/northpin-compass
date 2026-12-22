@@ -11,15 +11,18 @@ NorthPin versi 2.0 adalah versi saat ini di App Store.
 ### 2.0
 
 - Tanggal di catatan App Store: 2026-07-09
-- Yang baru, sejauh teks yang tersimpan di ekspor toko:
+- Yang baru:
 
-> NorthPin 2.0 - a big update:
+> NorthPin 2.0 — pembaruan besar:
 >
-> - Waypoints: save named directions and use back-bearing to retrace your steps
-> - Offline Qibla, plus sun & moon azimuth, elevation and moon phase
-> - Coordinates in DD, DMS,
-
-Teks toko yang diekspor terpotong di titik itu. (Artinya: "NorthPin 2.0, pembaruan besar: waypoint untuk menyimpan arah bernama dan back-bearing untuk menelusuri jalan kembali; kiblat offline, plus azimut dan ketinggian matahari dan bulan serta fase bulan; koordinat dalam DD, DMS,")
+> - Titik arah: simpan arah bernama dan gunakan baringan balik untuk menyusuri kembali jejak Anda
+> - Kiblat offline, plus azimut dan ketinggian Matahari dan Bulan serta fase Bulan
+> - Koordinat dalam DD, DMS, UTM, dan MGRS; arah dalam derajat, mil NATO, atau grad
+> - Mode malam merah yang menjaga penglihatan malam Anda
+> - Arah yang lebih halus dan stabil dengan 3 mode stabilitas dan skor getaran langsung
+> - Widget layar utama dengan arah terakhir Anda
+>
+> Tetap 100% offline. Tanpa iklan, tanpa pelacakan, tanpa akun.
 
 Teks promosi untuk 2.0 juga menyebut koordinat MGRS dan UTM, satuan mil, dan mode malam merah.
 
@@ -30,18 +33,14 @@ Teks promosi untuk 2.0 juga menyebut koordinat MGRS dan UTM, satuan mil, dan mod
 
 ## Versi NorthPin mana yang ada di Google Play?
 
-NorthPin rilis 1.0 adalah rilis produksi di Google Play.
+NorthPin rilis 2.2 adalah rilis produksi di Google Play.
 
-- Rilis: 1.0
-- Diperbarui di Google Play: "Mar 2, 2026" (2 Maret 2026)
+- Rilis: 2.2
+- Diperbarui di Google Play: 2026-11-12
 - Teks yang baru: tidak disebutkan di ekspor listing toko.
-
-## Apakah rilis Android sudah memuat fungsi versi 2.0?
-
-Sumber tidak memastikannya. Teks listing Google Play menjelaskan waypoint, back-bearing, kiblat, data matahari dan bulan, MGRS, dan widget. Namun rilis Google Play itu sendiri bernomor 1.0 dan terakhir diperbarui pada "Mar 2, 2026", sebelum catatan App Store 2.0 tertanggal 2026-07-09. Anggap catatan rilis App Store 2.0 hanya berlaku untuk versi iPhone.
 
 ## Apakah ada riwayat rilis NorthPin yang lebih lama?
 
-Sumber memuat dua versi App Store (1.0 dan 2.0) dan satu rilis Google Play (1.0). Tidak ada yang lain yang dicantumkan di sini.
+Sumber memuat dua versi App Store (1.0 dan 2.0) dan satu rilis Google Play (2.2). Tidak ada yang lain yang dicantumkan di sini.
 
 Lihat [availability.md](availability.md) untuk tautan toko.

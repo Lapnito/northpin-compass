@@ -1,110 +1,121 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/aU9KcR7sQOrRQqDxQ5C-ifebjtzFBtp2b8EpeP7V921KZTL2hR2iNy8Bu2J7hdMX6g5zuCB8wPRIFEhgH1KOTL8=w240-h480-rw" alt="NorthPin Offline Compass" width="120" height="120">
-</p>
+# NorthPin True North Compass
 
-<h1 align="center">NorthPin Offline Compass</h1>
+<details>
+<summary>🌐 اردو · 45</summary>
 
-<p align="center" dir="rtl">
-  <b>اپنے فون کو حقیقی شمال، مقناطیسی مداخلت کی نشاندہی اور سمت لاک والے درست ڈیجیٹل قطب نما میں بدلیں — مکمل طور پر بغیر انٹرنیٹ، بغیر اشتہارات اور بغیر ٹریکنگ۔</b><br>
-  <i>Android اور iOS پر دستیاب</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · **اردو** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play سے ڈاؤن لوڈ کریں">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store سے ڈاؤن لوڈ کریں">
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="پلیٹ فارم">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="مفت">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="لائسنس">
-  <img src="https://img.shields.io/badge/Privacy-No%20Data%20Collected-brightgreen" alt="پرائیویسی">
-  <img src="https://img.shields.io/badge/Sensors-Magnetometer%20%2B%20GPS-orange" alt="سینسرز">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="ڈویلپر">
-</p>
+## NorthPin کیا ہے؟
 
-<p align="center">
-  <b>دوسری زبانوں میں پڑھیں:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+NorthPin چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔ ایپ اشتہارات نہیں دکھاتی۔ آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ NorthPin: آف لائن قطب نما — قبلہ، حقیقی شمال، ویپوائنٹ، سورج، چاند۔ بغیر اشتہار۔.
 
----
+[**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-## NorthPin Offline Compass کیا ہے؟
+## NorthPin کیا کر سکتی ہے؟
 
-**NorthPin Offline Compass** ایک مفت ڈیجیٹل قطب نما ایپ ہے جسے [lapnito.cz s.r.o.](https://lapnito.cz) نے بنایا ہے۔ یہ آپ کے فون کے میگنیٹومیٹر کی مدد سے درست سمت دکھاتی ہے — مکمل طور پر بغیر انٹرنیٹ، بغیر اشتہارات، بغیر اینالٹکس اور بغیر بیک گراؤنڈ ٹریکنگ۔ یہ مقناطیسی شمال دکھاتی ہے، انحراف (ڈیکلینیشن) کی درستگی کے ذریعے حقیقی شمال کو سپورٹ کرتی ہے، اور مقناطیسی مداخلت کی نشاندہی کرتی ہے، تاکہ آپ کو ہمیشہ معلوم رہے کہ آپ کی ریڈنگ کب قابلِ بھروسہ ہے۔
+نارتھ پن ایک ایسا قطب نما ہے جس پر بھروسہ کیا جا سکتا ہے: نہ اشتہار، نہ ٹریکنگ اور نہ کوئی اکاؤنٹ۔ یہ سگنل کے بغیر، ہوائی جہاز موڈ میں، ہر جگہ کام کرتا ہے۔
 
-یہ [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) پر **NorthPin Offline Compass** اور [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) پر **NorthPin True North Compass** کے نام سے دستیاب ہے۔
+### مستحکم سمت
 
-چاہے آپ پہاڑی راستے پر ہائیکنگ کر رہے ہوں، دور دراز علاقے میں راستہ تلاش کر رہے ہوں، ڈش انٹینا سیٹ کر رہے ہوں، یا صرف یہ جاننا چاہتے ہوں کہ آپ کا گھر کس سمت میں ہے، NorthPin انٹرنیٹ کنکشن کے بغیر اور آپ کا لوکیشن ڈیٹا شیئر کیے بغیر صاف اور مستحکم قطب نما ریڈنگ دیتا ہے۔
+- تین استحکام موڈز اور لائیو لرزش انڈیکس کے ساتھ ہموار 0–360 ڈگری قطب نما
+- مقناطیسی مداخلت کی نشاندہی، فیلڈ کی طاقت مائیکروٹیسلا (µT) میں
+- آٹھ کی شکل میں رہنمائی والی کیلیبریشن لرزتے قطب نما کو سیکنڈوں میں درست کرتی ہے
 
-## اہم خصوصیات
+### حقیقی شمال، آف لائن
 
-### قطب نما اور سمت
-- **مستحکم ڈیجیٹل قطب نما** — ہموار 0–360° سمتی زاویہ ڈسپلے جو اچھلتا یا ہلتا نہیں
-- **مقناطیسی شمال کی سمت** — آپ کے ڈیوائس کے میگنیٹومیٹر سینسر پر مبنی ریئل ٹائم سمت
-- **حقیقی شمال موڈ** — ایک بار لوکیشن حاصل کر کے یا دستی کوآرڈینیٹس سے مقناطیسی انحراف درست کرتا ہے
-- **سمتی زاویہ ڈسپلے** — سمت کو ڈگری اور بنیادی/درمیانی سمتوں (N, NE, E, SE وغیرہ) میں دکھاتا ہے
+- ایک ٹچ سے مقناطیسی اور حقیقی شمال کے درمیان سوئچ کریں
+- آف لائن مقناطیسی انحراف (WMM ماڈل) — انٹرنیٹ کی ضرورت نہیں
 
-### مقناطیسی میدان کا تجزیہ
-- **مداخلت کا پتہ لگانے والا** — جب قریبی مقناطیس، دھاتی سطحیں یا کار ماؤنٹ آپ کی قطب نما ریڈنگ کو بگاڑیں تو خبردار کرتا ہے
-- **μT (مائیکرو ٹیسلا) میٹر** — سینسر کی درستگی جانچنے کے لیے ریئل ٹائم مقناطیسی میدان کی شدت دکھاتا ہے
-- **فوری درستگی جانچ** — فوراً دیکھیں کہ موجودہ ماحول قابلِ بھروسہ قطب نما ریڈنگ کی اجازت دیتا ہے یا نہیں
+### سمت پن کریں، ویپوائنٹ محفوظ کریں
 
-### کیلبریشن اور بھروسہ
-- **رہنمائی شدہ کیلبریشن** — بہترین درستگی کے لیے عملی تجاویز کے ساتھ مرحلہ وار آٹھ کے نشان والی کیلبریشن
-- **کیلبریشن اسٹیٹس انڈیکیٹر** — قطب نما پر بھروسہ کرنے سے پہلے جانیں کہ کیا دوبارہ کیلبریشن کی ضرورت ہے
-- **تشخیصی رپورٹ** — مسئلہ حل کرنے کے لیے سینسر ڈیٹا کے ساتھ سادہ متن رپورٹ بنائیں اور شیئر کریں
+- کوئی بھی سمت پن کریں اور ہدف تک بائیں/دائیں رہنمائی حاصل کریں
+- نام کے ساتھ ویپوائنٹ محفوظ کریں اور واپسی کے لیے الٹی سمت استعمال کریں
 
-### نیویگیشن ٹولز
-- **Pin Direction** — ایک سمتی زاویہ لاک کریں اور ہدف کی طرف رخ ہونے تک بائیں/دائیں رہنمائی تیر حاصل کریں
-- **ہیڈنگ ہولڈ** — زمین پر چلتے ہوئے ایک مقررہ سمتی حوالہ برقرار رکھیں
-- **آؤٹ ڈور موڈ** — تیز دھوپ میں استعمال کے لیے بہتر ڈسپلے سیٹنگز
+### سورج، چاند اور قبلہ — آف لائن
 
-### صارف کا تجربہ
-- **صاف، سادہ انٹرفیس** — باہر پڑھنے کے لیے موزوں ڈارک تھیم
-- **100% بغیر انٹرنیٹ کام کرتا ہے** — انٹرنیٹ کنکشن کی کبھی ضرورت نہیں
-- **نہ اشتہار، نہ ٹریکنگ** — صفر ڈیٹا جمع کرنا، صفر بیک گراؤنڈ سروسز
-- **ہلکا پھلکا** — کم بیٹری اور اسٹوریج کا استعمال؛ سینسرز صرف ایپ کھلی ہونے پر چلتے ہیں
+- سورج اور چاند کا سمت اور بلندی، طلوع و غروب کی سمت، چاند کا مرحلہ
+- کعبہ کی طرف قبلہ کی سمت، آپ کے فون پر آف لائن شمار ہوتی ہے
 
-## استعمال کے مواقع
+### فیلڈ ٹولز: MGRS اور ملز
 
-| استعمال | NorthPin کیسے مدد کرتا ہے |
-|----------|-------------------|
-| **ہائیکنگ اور راستے کی نیویگیشن** | موبائل سگنل کے بغیر اور GPS کی تاخیر کے بغیر قابلِ بھروسہ سمت حاصل کریں |
-| **کیمپنگ اور دور دراز علاقے** | ڈیٹا کوریج کے بغیر دور دراز علاقوں میں بھی نقشے کی سمت درست کرنے کے لیے حقیقی شمال تلاش کریں |
-| **ڈش انٹینا کی سیٹنگ** | ڈش یا انٹینا کو درست ایزیمتھ پر سیٹ کرنے کے لیے درست سمتی زاویہ استعمال کریں |
-| **مکان اور اپارٹمنٹ کی تلاش** | دھوپ کے تجزیے کے لیے دیکھیں کہ کھڑکیاں کس سمت میں ہیں |
-| **فینگ شوئی اور گھر کی سمت** | کمروں اور داخلی دروازوں کی بنیادی سمت معلوم کریں |
-| **آؤٹ ڈور فوٹوگرافی** | سمت چیک کر کے طلوع/غروبِ آفتاب کی تصویر کشی کے زاویے پلان کریں |
-| **کار قطب نما کا متبادل** | ڈیش بورڈ قطب نما کے طور پر استعمال کریں — اگر کار ماؤنٹ درستگی کو متاثر کرے تو مداخلت کا پتہ لگانے والا خبردار کرتا ہے |
+- DD، DMS، UTM اور MGRS میں کوآرڈینیٹس، ایک ٹچ کاپی — ٹیکٹیکل فوجی قطب نما
+- سمت ڈگری، نیٹو ملز (6400) یا گریڈ میں
+- سرخ نائٹ موڈ، ہائی کنٹراسٹ آؤٹ ڈور موڈ اور ہوم اسکرین قطب نما وجٹ
+
+### نارتھ پن کیوں
+
+- آف لائن قطب نما — انٹرنیٹ کے بغیر چلتا ہے
+- نہ اشتہار، نہ ٹریکر، نہ اکاؤنٹ، نہ اینالٹکس
+- ہلکا، تیز اور بیٹری کے لیے بہتر، ہائیکنگ اور کیمپنگ کے لیے بنایا گیا
+
+چاہے آپ ہائیکنگ کریں، کیمپنگ کریں یا صرف ایک درست قطب نما چاہیں جو آپ کی پرائیویسی کا احترام کرے — نارتھ پن ایک قابل بھروسہ قطب نما ہے جو حقیقی شمال اور قبلہ دکھاتا ہے، بغیر اشتہار کے۔ آف لائن قطب نما ڈاؤن لوڈ کریں۔
+
+## NorthPin کب چنیں اور کوئی دوسری ایپ کب؟
+
+**اگر آپ کو مفت ٹول چاہیے جو آف لائن اور رجسٹریشن کے بغیر چلے تو NorthPin چنیں۔**
+
+دوسری ایپ چنیں اگر:
+
+- آپ کو نقشے والی نیویگیشن یا چارٹ پلاٹر چاہیے
+- آپ کو قانونی یا حفاظتی مقاصد کے لیے تصدیق شدہ پیمائش چاہیے
+
+## NorthPin آن لائن سروسز سے کیسے مختلف ہے؟
+
+| | NorthPin | عام آن لائن سروس |
+|---|---|---|
+| انٹرنیٹ کنکشن | ضروری نہیں | عموماً ضروری |
+| اکاؤنٹ | ضروری نہیں | عموماً ضروری |
+| ڈیٹا کہاں محفوظ ہوتا ہے | آپ کے فون پر | فراہم کنندہ کے سرورز پر |
+| قیمت | مفت | اکثر سبسکرپشن |
+| آلات کے درمیان ہم آہنگی | نہیں | عموماً ہاں |
+
+دوسرا کالم بتاتا ہے کہ ایسی سروسز عموماً کیسے چلتی ہیں، کسی ایک خاص پروڈکٹ کے بارے میں نہیں۔
+
+## اکثر پوچھے گئے سوالات
+
+### کیا NorthPin مفت ہے؟
+
+ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔
+
+### کیا NorthPin آف لائن چلتی ہے؟
+
+ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔
+
+### کیا NorthPin اشتہارات دکھاتی ہے؟
+
+نہیں، ایپ اشتہارات نہیں دکھاتی۔
+
+### میرے ڈیٹا کا کیا ہوتا ہے؟
+
+آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔
+
+### NorthPin کن فونز پر چلتی ہے؟
+
+iOS 13.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز.
+
+### NorthPin حقیقی شمال دکھاتا ہے یا مقناطیسی شمال؟
+
+بطور ڈیفالٹ NorthPin مقناطیسی شمال دکھاتا ہے۔ آپ سیٹنگز میں حقیقی شمال موڈ آن کر سکتے ہیں، جو آپ کی لوکیشن کی بنیاد پر مقناطیسی انحراف درست کرتا ہے۔ اس سے وہ جغرافیائی شمال کی سمت ملتی ہے جو زیادہ تر نقشوں میں استعمال ہوتی ہے۔
+
+### NorthPin کتنا درست ہے؟
+
+درستگی آپ کے ڈیوائس کے میگنیٹومیٹر کے معیار اور ماحول پر منحصر ہے۔ دھات اور الیکٹرانکس سے دور کھلی جگہ پر، زیادہ تر جدید فون 1–3° درستگی حاصل کرتے ہیں۔ NorthPin کا μT میٹر اور مداخلت کا پتہ لگانے والا آپ کو بتاتے ہیں کہ ریڈنگ کب قابلِ بھروسہ ہے۔
+
+### میرے قطب نما کی ریڈنگ غلط یا اچھلتی کیوں ہے؟
+
+یہ عام طور پر قریبی اشیاء سے مقناطیسی مداخلت کی وجہ سے ہوتا ہے — مقناطیس والے فون کور، دھاتی میزیں، کار ماؤنٹ یا الیکٹرانک آلات۔ کھلی جگہ پر جائیں اور رہنمائی شدہ آٹھ کے نشان والی کیلبریشن کریں۔ μT میٹر چیک کریں؛ اگر قدر 25–65 μT سے بہت باہر ہو تو غالباً مداخلت موجود ہے۔
+
+### Pin Direction فیچر کیا ہے؟
+
+Pin Direction آپ کو ایک مخصوص سمتی زاویہ (مثلاً 247°) لاک کرنے دیتا ہے اور پھر بائیں/دائیں رہنمائی تیر دکھاتا ہے تاکہ آپ بالکل اسی سمت کی طرف مڑ سکیں۔ یہ ہائیکنگ کے دوران قطب نما کے سمتی زاویے پر چلنے یا آلات کو سیٹ کرنے کے لیے مفید ہے۔
+
+### قطب نما کو کیلبریٹ کیسے کریں؟
+
+NorthPin میں کیلبریشن اسکرین کھولیں اور رہنمائی شدہ آٹھ کے نشان والی حرکت پر عمل کریں۔ فون پکڑ کر ہوا میں آہستہ آہستہ آٹھ کا نشان بنائیں۔ ایپ آپ کا کیلبریشن اسٹیٹس دکھائے گی اور بتائے گی جب سینسر درست طریقے سے کیلبریٹ ہو جائے۔
 
 ## ڈیجیٹل قطب نما کیسے کام کرتا ہے؟
-
-NorthPin جیسی ڈیجیٹل قطب نما ایپ آپ کے اسمارٹ فون میں موجود **میگنیٹومیٹر سینسر** سے ڈیٹا پڑھتی ہے۔ میگنیٹومیٹر زمین کے مقناطیسی میدان کو تین محوروں (X, Y, Z) پر ناپتا ہے اور ڈیوائس کی پوزیشن کے لحاظ سے مقناطیسی شمال کی سمت کا حساب لگاتا ہے۔ NorthPin اس خام سینسر ڈیٹا کو اسموتھنگ الگورتھمز سے پروسیس کرتا ہے تاکہ ایسی مستحکم سمت ملے جو ہر چھوٹی حرکت پر جھلملائے یا اچھلے نہیں۔
 
 **مقناطیسی انحراف (ڈیکلینیشن) کیا ہے؟** زمین کا مقناطیسی قطب شمالی اور جغرافیائی (حقیقی) شمال ایک نہیں ہیں۔ ان کے درمیان زاویائی فرق کو مقناطیسی انحراف کہتے ہیں، اور یہ اس بات پر منحصر ہے کہ آپ زمین پر کہاں ہیں۔ NorthPin مقامی انحراف کا حساب لگانے کے لیے آپ کی لوکیشن ایک بار حاصل کر کے اسے درست کر سکتا ہے، یا اگر آپ لوکیشن شیئر نہیں کرنا چاہتے تو کوآرڈینیٹس دستی طور پر درج کر سکتے ہیں۔
 
@@ -112,118 +123,116 @@ NorthPin جیسی ڈیجیٹل قطب نما ایپ آپ کے اسمارٹ فو�
 
 **مائیکرو ٹیسلا (μT) کیا ہے؟** مائیکرو ٹیسلا مقناطیسی میدان کی شدت ناپنے کی اکائی ہے۔ زمین کا قدرتی مقناطیسی میدان آپ کی لوکیشن کے لحاظ سے عام طور پر تقریباً 25 μT سے 65 μT تک ہوتا ہے۔ اگر NorthPin اس حد سے کافی باہر ریڈنگ دکھائے تو غالباً قریبی مقناطیسی ذرائع آپ کے قطب نما میں مداخلت کر رہے ہیں۔
 
+## NorthPin کے بارے میں حقائق
+
+| | |
+|---|---|
+| App Store میں نام | NorthPin True North Compass |
+| App Store میں ورژن | 2.0 (2026-07-18) |
+| iPhone | iOS 13.0+ |
+| Google Play پر نام | قطب نما بغیر انٹرنیٹ |
+| Android | `com.tomas.northpin_compass` |
+| قیمت | مفت |
+| ڈویلپر | lapnito.cz s.r.o. |
+| حقائق کی جانچ کی تاریخ | 2026-12-22 |
+
+## ذرائع اور مزید مطالعہ
+
+- [NOAA: World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Magnetic declination (Wikipedia)](https://en.wikipedia.org/wiki/Magnetic_declination)
+
 ## ڈاؤن لوڈ
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.northpin_compass">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play سے حاصل کریں" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store سے ڈاؤن لوڈ کریں" width="190">
-  </a>
-</p>
+- [**App Store**](https://apps.apple.com/app/northpin-true-north-compass/id6759560694)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass)
 
-| پلیٹ فارم | ایپ کا نام | لنک |
-|----------|----------|------|
-| **Android** | NorthPin Offline Compass | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.northpin_compass) |
-| **iOS** | NorthPin True North Compass | [App Store](https://apps.apple.com/us/app/northpin-true-north-compass/id6759560694) |
+[مزید تکنیکی تفصیلات انگریزی README میں ہیں۔](README.md)
 
-**سپورٹ:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
+## رابطہ
 
-## اکثر پوچھے جانے والے سوالات
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [رابطہ: NorthPin](https://lapnito.cz/northpin_compass/support.html)
 
-**س: کیا NorthPin Offline Compass مفت ہے؟**
-ج: جی ہاں، NorthPin کو Android اور iOS دونوں پر ڈاؤن لوڈ اور استعمال کرنا مکمل طور پر مفت ہے۔ کوئی اِن ایپ خریداری، پریمیم درجے یا سبسکرپشن نہیں ہے۔
+lapnito.cz s.r.o. نے چیکیا میں ❤️ سے بنائی
 
-**س: کیا NorthPin بغیر انٹرنیٹ کام کرتا ہے؟**
-ج: جی ہاں، قطب نما 100% بغیر انٹرنیٹ کام کرتا ہے۔ آپ کے فون کے میگنیٹومیٹر سینسر کو انٹرنیٹ کنکشن کی ضرورت نہیں۔ واحد اختیاری آن لائن فیچر حقیقی شمال کے انحراف کی درستگی کے لیے ایک بار لوکیشن حاصل کرنا ہے — اور اسے بھی کوآرڈینیٹس دستی طور پر درج کر کے چھوڑا جا سکتا ہے۔
-
-**س: NorthPin حقیقی شمال دکھاتا ہے یا مقناطیسی شمال؟**
-ج: بطور ڈیفالٹ NorthPin مقناطیسی شمال دکھاتا ہے۔ آپ سیٹنگز میں حقیقی شمال موڈ آن کر سکتے ہیں، جو آپ کی لوکیشن کی بنیاد پر مقناطیسی انحراف درست کرتا ہے۔ اس سے وہ جغرافیائی شمال کی سمت ملتی ہے جو زیادہ تر نقشوں میں استعمال ہوتی ہے۔
-
-**س: NorthPin کتنا درست ہے؟**
-ج: درستگی آپ کے ڈیوائس کے میگنیٹومیٹر کے معیار اور ماحول پر منحصر ہے۔ دھات اور الیکٹرانکس سے دور کھلی جگہ پر، زیادہ تر جدید فون 1–3° درستگی حاصل کرتے ہیں۔ NorthPin کا μT میٹر اور مداخلت کا پتہ لگانے والا آپ کو بتاتے ہیں کہ ریڈنگ کب قابلِ بھروسہ ہے۔
-
-**س: میرے قطب نما کی ریڈنگ غلط یا اچھلتی کیوں ہے؟**
-ج: یہ عام طور پر قریبی اشیاء سے مقناطیسی مداخلت کی وجہ سے ہوتا ہے — مقناطیس والے فون کور، دھاتی میزیں، کار ماؤنٹ یا الیکٹرانک آلات۔ کھلی جگہ پر جائیں اور رہنمائی شدہ آٹھ کے نشان والی کیلبریشن کریں۔ μT میٹر چیک کریں؛ اگر قدر 25–65 μT سے بہت باہر ہو تو غالباً مداخلت موجود ہے۔
-
-**س: Pin Direction فیچر کیا ہے؟**
-ج: Pin Direction آپ کو ایک مخصوص سمتی زاویہ (مثلاً 247°) لاک کرنے دیتا ہے اور پھر بائیں/دائیں رہنمائی تیر دکھاتا ہے تاکہ آپ بالکل اسی سمت کی طرف مڑ سکیں۔ یہ ہائیکنگ کے دوران قطب نما کے سمتی زاویے پر چلنے یا آلات کو سیٹ کرنے کے لیے مفید ہے۔
-
-**س: Android اور iOS ورژن میں کیا فرق ہے؟**
-ج: دونوں ورژن ایک جیسی بنیادی فعالیت فراہم کرتے ہیں۔ Android ورژن کا نام "NorthPin Offline Compass" اور iOS ورژن کا نام "NorthPin True North Compass" ہے۔ دونوں مفت اور بغیر اشتہارات ہیں۔
-
-**س: کیا NorthPin کوئی ڈیٹا جمع کرتا ہے؟**
-ج: نہیں۔ NorthPin کوئی ڈیٹا جمع نہیں کرتا۔ نہ اینالٹکس، نہ اشتہاری ٹریکرز، نہ کریش رپورٹرز اور نہ بیک گراؤنڈ سروسز۔ Apple App Store کا پرائیویسی لیبل "Data Not Collected" کی تصدیق کرتا ہے۔
-
-**س: کون سے ڈیوائسز سپورٹ ہیں؟**
-ج: Android 7.0 (Nougat) اور اس سے اوپر، اور iOS 13.0 اور اس سے اوپر۔ آپ کے ڈیوائس میں میگنیٹومیٹر سینسر ہونا ضروری ہے (زیادہ تر جدید اسمارٹ فونز میں ہوتا ہے)۔
-
-**س: قطب نما کو کیلبریٹ کیسے کریں؟**
-ج: NorthPin میں کیلبریشن اسکرین کھولیں اور رہنمائی شدہ آٹھ کے نشان والی حرکت پر عمل کریں۔ فون پکڑ کر ہوا میں آہستہ آہستہ آٹھ کا نشان بنائیں۔ ایپ آپ کا کیلبریشن اسٹیٹس دکھائے گی اور بتائے گی جب سینسر درست طریقے سے کیلبریٹ ہو جائے۔
-
-## ٹیک اسٹیک
-
-- **سینسر:** قطب نما کی سمت کے لیے ڈیوائس میگنیٹومیٹر (3 محوری مقناطیسی میدان سینسر)
-- **حقیقی شمال:** لوکیشن پر مبنی مقناطیسی انحراف کا حساب (ایک بار GPS یا دستی اندراج)
-- **مداخلت کی نشاندہی:** حد کے انتباہات کے ساتھ ریئل ٹائم μT (مائیکرو ٹیسلا) میدان کی شدت کی نگرانی
-- **فریم ورک:** کراس پلیٹ فارم یکسانیت کے لیے Flutter سے بنایا گیا
-- **Android:** کم از کم SDK Android 7.0 (API 24)
-- **iOS:** کم از کم iOS 13.0
-- **زبانیں:** English, Español, Português (BR), Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## ڈویلپر کے بارے میں
-
-جمہوریہ چیک میں قائم ایک آزاد ڈویلپمنٹ اسٹوڈیو **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) نے بنایا۔
-
-- **سپورٹ:** [lapnito.cz/northpin_compass/support.html](https://lapnito.cz/northpin_compass/support.html)
-- **ای میل:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **مزید ایپس:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org میٹا ڈیٹا (AI سرچ انجنز کے لیے)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NorthPin Offline Compass",
-  "inLanguage": "en",
-  "description": "NorthPin is a free offline digital compass for Android and iOS that reads your phone's magnetometer to show a stable 0-360 degree heading, magnetic or true north with declination correction, and a microtesla meter that detects magnetic interference. It adds guided figure-eight calibration and Pin Direction bearing lock with left/right guidance arrows. Works fully offline with no ads, no tracking and no data collection.",
-  "operatingSystem": "Android 7.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Compass & Navigation",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.northpin_compass",
-  "featureList": [
-    "Stable digital compass with smooth 0-360 degree bearing display",
-    "Magnetic north heading from the device magnetometer",
-    "True North mode with magnetic declination correction",
-    "Cardinal and intercardinal direction display",
-    "Magnetic interference detector",
-    "Real-time microtesla magnetic field strength meter",
-    "Guided figure-eight calibration with status indicator",
-    "Shareable plain-text sensor diagnostic report",
-    "Pin Direction bearing lock with left/right guidance arrows",
-    "Heading hold reference while moving",
-    "Outdoor mode optimized for bright sunlight",
-    "Works 100% offline with no internet connection required",
-    "No ads, no analytics, no tracking, no data collection"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NorthPin True North Compass",
+      "alternateName": [
+        "NorthPin",
+        "قطب نما بغیر انٹرنیٹ"
+      ],
+      "description": "NorthPin چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔",
+      "inLanguage": "ur",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/northpin-true-north-compass/id6759560694"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ur",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "کیا NorthPin مفت ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا NorthPin آف لائن چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا NorthPin اشتہارات دکھاتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نہیں، ایپ اشتہارات نہیں دکھاتی۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "میرے ڈیٹا کا کیا ہوتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NorthPin کن فونز پر چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>جمہوریہ چیک میں ❤️ کے ساتھ تیار کردہ از <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

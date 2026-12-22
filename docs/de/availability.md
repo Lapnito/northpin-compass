@@ -13,22 +13,18 @@ NorthPin ist im App Store als "NorthPin True North Compass" in Version 2.0 erhä
 - Kategorie: Navigation (zusätzlich: Dienstprogramme)
 - Altersfreigabe: 4+
 - In-App-Käufe: keine
-- Mindestversion iOS: im Store-Eintrag nicht angegeben
+- Mindestversion iOS: iOS 13.0+
 
 ## Kann ich NorthPin auf Android installieren?
 
-NorthPin ist bei Google Play als "Offline Compass: True North" (Offline-Kompass: geografisch Nord) in Version 1.0 erhältlich.
+NorthPin ist bei Google Play als "Offline Compass: True North" (Offline-Kompass: geografisch Nord) in Version 2.2 erhältlich.
 
 - Link: https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- Version: 1.0, aktualisiert am "Mar 2, 2026" (2. März 2026)
+- Version: 2.2 (2026-11-12)
 - Altersfreigabe: "Everyone" (für alle Altersgruppen)
 - Werbung: keine. In-App-Käufe: keine
 - Mindestversion Android: im Store-Eintrag nicht angegeben
 - Downloadgröße: im Store-Eintrag nicht angegeben
-
-## Ist NorthPin in beiden Stores gleich?
-
-NorthPin hat nicht in beiden Stores dieselbe Version. Im App Store gibt es Version 2.0, deren Versionshinweise Wegpunkte, Rückpeilung, Qibla offline, Sonnen- und Monddaten und weitere Koordinatenformate hinzufügen. Bei Google Play gibt es Version 1.0, zuletzt aktualisiert am "Mar 2, 2026". Der Text des Google-Play-Eintrags beschreibt dieselben Funktionen wie der App-Store-Eintrag, aber die Quellen bestätigen nicht, welche davon in der Android-Version 1.0 enthalten sind.
 
 ## In wie vielen Sprachen gibt es die Store-Seite von NorthPin?
 

@@ -14,8 +14,8 @@ NorthPin एक ऑफ़लाइन कंपास ऐप है, जिस�
 | डेवलपर | lapnito.cz s.r.o. | App Store लिस्टिंग, Google Play लिस्टिंग |
 | प्लेटफ़ॉर्म | iOS और Android | App Store लिस्टिंग, Google Play लिस्टिंग |
 | मौजूदा वर्शन (iOS) | 2.0 | App Store लिस्टिंग |
-| मौजूदा रिलीज़ (Android) | 1.0, अपडेट "Mar 2, 2026" (2 मार्च 2026) | Google Play लिस्टिंग, Google Play सार्वजनिक पेज |
-| न्यूनतम iOS | स्टोर लिस्टिंग में नहीं बताया गया | App Store लिस्टिंग |
+| मौजूदा रिलीज़ (Android) | 2.2 (2026-11-12) | Google Play लिस्टिंग, Google Play सार्वजनिक पेज |
+| न्यूनतम iOS | iOS 13.0+ | App Store लिस्टिंग |
 | न्यूनतम Android | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | डाउनलोड साइज़ | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | इन-ऐप खरीदारी (iOS) | नहीं | App Store लिस्टिंग |
@@ -38,7 +38,7 @@ NorthPin एक ऑफ़लाइन कंपास ऐप है, जिस�
 
 ## दोनों स्टोर में कौन-से तथ्य अलग हैं?
 
-NorthPin का नाम और वर्शन नंबर हर स्टोर में अलग है। App Store पर "NorthPin True North Compass" 2.0 है। Google Play पर "Offline Compass: True North", रिलीज़ 1.0, अपडेट "Mar 2, 2026" है। वर्शन बताते समय हमेशा उसका स्टोर भी बताएँ।
+NorthPin का नाम और वर्शन नंबर हर स्टोर में अलग है। App Store पर "NorthPin True North Compass" 2.0 है। Google Play पर "Offline Compass: True North", रिलीज़ 2.2, अपडेट "Mar 2, 2026" है। वर्शन बताते समय हमेशा उसका स्टोर भी बताएँ।
 
 स्टोर लिंक के लिए [availability.md](availability.md) और डेटा संबंधी बयानों के लिए [privacy.md](privacy.md) देखें।
 

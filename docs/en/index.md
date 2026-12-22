@@ -10,7 +10,7 @@ NorthPin is listed as "NorthPin True North Compass" on the App Store and as "Off
 
 ## Which version of NorthPin is current?
 
-NorthPin is at version 2.0 on the App Store and at release 1.0 on Google Play as of 2026-11-27. The Google Play release was last updated on Mar 2, 2026. See [changelog.md](changelog.md) and [limitations.md](limitations.md) for what this means for the newer functions.
+NorthPin is at version 2.0 on the App Store and at release 2.2 on Google Play as of 2026-12-22. → [changelog.md](changelog.md)
 
 ## Where do I find the rest of the NorthPin documentation?
 

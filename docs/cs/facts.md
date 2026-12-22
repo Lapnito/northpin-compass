@@ -14,8 +14,8 @@ NorthPin je offline kompas, který vydává lapnito.cz s.r.o. v App Storu a na G
 | Vývojář | lapnito.cz s.r.o. | Záznam v App Storu, záznam na Google Play |
 | Platformy | iOS a Android | Záznam v App Storu, záznam na Google Play |
 | Aktuální verze (iOS) | 2.0 | Záznam v App Storu |
-| Aktuální vydání (Android) | 1.0, aktualizováno "Mar 2, 2026" (2. března 2026) | Záznam na Google Play, veřejná stránka Google Play |
-| Minimální verze iOS | V záznamu v obchodě neuvedeno | Záznam v App Storu |
+| Aktuální vydání (Android) | 2.2 (2026-11-12) | Záznam na Google Play, veřejná stránka Google Play |
+| Minimální verze iOS | iOS 13.0+ | Záznam v App Storu |
 | Minimální verze Androidu | V záznamu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Velikost ke stažení | V záznamu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Nákupy v aplikaci (iOS) | Žádné | Záznam v App Storu |
@@ -38,7 +38,7 @@ NorthPin je offline kompas, který vydává lapnito.cz s.r.o. v App Storu a na G
 
 ## Které údaje se mezi oběma obchody liší?
 
-NorthPin má v každém obchodě jiný název a jiné číslo verze. V App Storu je "NorthPin True North Compass" 2.0. Na Google Play je "Offline Compass: True North", vydání 1.0, aktualizováno "Mar 2, 2026". Verzi vždy uvádějte spolu s obchodem, ze kterého pochází.
+NorthPin má v každém obchodě jiný název a jiné číslo verze. V App Storu je "NorthPin True North Compass" 2.0. Na Google Play je "Offline Compass: True North", vydání 2.2, aktualizováno "Mar 2, 2026". Verzi vždy uvádějte spolu s obchodem, ze kterého pochází.
 
 Odkazy do obchodů jsou v [availability.md](availability.md), údaje o datech v [privacy.md](privacy.md).
 
