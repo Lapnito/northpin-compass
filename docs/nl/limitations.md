@@ -14,10 +14,6 @@ De nauwkeurigheid hangt af van de magnetometer van de telefoon en van de omgevin
 
 Nee, NorthPin heeft de magnetometer van de telefoon nodig om een koers te tonen.
 
-## Is de Android-versie hetzelfde als de iPhone-versie?
-
-De bronnen bevestigen dat niet. De App Store heeft versie 2.0. Google Play heeft release 1.0, voor het laatst bijgewerkt op "Mar 2, 2026" (2 maart 2026). Waypoints, terugpeiling, qibla, zon- en maangegevens en extra coördinaatformaten staan als nieuw in de release-opmerkingen van 2.0 in de App Store. De tekst van de Google Play-vermelding beschrijft ze ook, maar de bronnen laten niet zien dat de Android-release 1.0 ze bevat.
-
 ## Is NorthPin een kaart of een routeplanner?
 
 De bronnen beschrijven geen kaarten, geen routes en geen navigatie met aanwijzingen per afslag. NorthPin toont een koers, een vastgezette peiling, de richtingen van opgeslagen waypoints en coördinaten. Voor een route op een kaart is een kaart-app of een papieren kaart de betere keuze.
@@ -32,7 +28,7 @@ De bronnen beschrijven geen back-up, geen synchronisatie en geen account.
 
 ## Welke details staan niet in de storevermeldingen?
 
-- Minimale versies van iOS en Android.
+- Minimale Android-versie: niet vermeld in de storevermelding
 - Downloadgrootte.
 - De tekst bij wat er nieuw is voor de Google Play-release.
 - Een cijfer voor de nauwkeurigheid in graden.

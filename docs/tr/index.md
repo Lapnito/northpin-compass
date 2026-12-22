@@ -10,7 +10,7 @@ NorthPin, App Store'da "NorthPin True North Compass", Google Play'de ise "Offlin
 
 ## NorthPin'in güncel sürümü hangisi?
 
-NorthPin, 2026-11-27 itibarıyla App Store'da 2.0 sürümünde, Google Play'de 1.0 sürümündedir. Google Play sürümü en son "Mar 2, 2026" (2 Mart 2026) tarihinde güncellendi. Bunun yeni işlevler için ne anlama geldiği [changelog.md](changelog.md) ve [limitations.md](limitations.md) sayfalarında anlatılıyor.
+NorthPin, 2026-12-22 itibarıyla App Store'da 2.0 sürümünde, Google Play'de 2.2 sürümündedir. → [changelog.md](changelog.md)
 
 ## NorthPin'in diğer belgelerini nerede bulabilirim?
 

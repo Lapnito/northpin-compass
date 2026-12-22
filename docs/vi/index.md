@@ -10,7 +10,7 @@ NorthPin có tên "NorthPin True North Compass" trên App Store và "Offline Com
 
 ## Phiên bản mới nhất của NorthPin là bản nào?
 
-Tính đến 2026-11-27, NorthPin ở phiên bản 2.0 trên App Store và bản phát hành 1.0 trên Google Play. Bản trên Google Play được cập nhật lần cuối vào "Mar 2, 2026" (ngày 2 tháng 3 năm 2026). Xem [changelog.md](changelog.md) và [limitations.md](limitations.md) để biết điều này ảnh hưởng thế nào đến các tính năng mới.
+Tính đến 2026-12-22, NorthPin ở phiên bản 2.0 trên App Store và bản phát hành 2.2 trên Google Play. → [changelog.md](changelog.md)
 
 ## Tài liệu khác về NorthPin nằm ở đâu?
 

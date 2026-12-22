@@ -14,10 +14,6 @@ Số đo của NorthPin không đáng tin khi có vật gì gần điện thoạ
 
 Không, NorthPin cần cảm biến từ trường của điện thoại để hiển thị hướng.
 
-## Bản Android có giống bản iPhone không?
-
-Các nguồn không xác nhận điều này. App Store có phiên bản 2.0. Google Play có bản phát hành 1.0, cập nhật lần cuối vào "Mar 2, 2026" (ngày 2 tháng 3 năm 2026). Điểm mốc, phương vị ngược, hướng Qibla, dữ liệu mặt trời và mặt trăng cùng các định dạng tọa độ bổ sung được liệt kê là mới trong ghi chú phát hành App Store 2.0. Phần mô tả trên Google Play cũng nêu các tính năng này, nhưng các nguồn không cho thấy bản Android 1.0 có chúng.
-
 ## NorthPin có phải ứng dụng bản đồ hay lập lộ trình không?
 
 Các nguồn không mô tả bản đồ, lộ trình hay chỉ đường từng chặng. NorthPin hiển thị hướng, phương vị đã ghim, hướng tới các điểm mốc đã lưu và tọa độ. Để xem lộ trình trên bản đồ, ứng dụng bản đồ hoặc bản đồ giấy là lựa chọn tốt hơn.
@@ -32,7 +28,7 @@ Các nguồn không mô tả sao lưu, đồng bộ hay tài khoản.
 
 ## Những chi tiết nào không được nêu trên trang cửa hàng?
 
-- Phiên bản iOS và Android tối thiểu.
+- Phiên bản Android tối thiểu: không nêu trên trang cửa hàng
 - Dung lượng tải về.
 - Nội dung có gì mới của bản phát hành trên Google Play.
 - Con số độ chính xác tính theo độ.

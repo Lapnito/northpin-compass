@@ -10,7 +10,7 @@ NorthPin terdaftar sebagai "NorthPin True North Compass" di App Store dan sebaga
 
 ## Versi NorthPin mana yang terbaru?
 
-Per 2026-11-27, NorthPin ada di versi 2.0 di App Store dan rilis 1.0 di Google Play. Rilis Google Play terakhir diperbarui pada "Mar 2, 2026" (2 Maret 2026). Lihat [changelog.md](changelog.md) dan [limitations.md](limitations.md) untuk arti hal ini bagi fitur-fitur yang lebih baru.
+Per 2026-12-22, NorthPin ada di versi 2.0 di App Store dan rilis 2.2 di Google Play. → [changelog.md](changelog.md)
 
 ## Di mana dokumentasi NorthPin lainnya?
 

@@ -10,7 +10,7 @@ NorthPin 在 App Store 上的名称是 "NorthPin True North Compass"，在 Googl
 
 ## NorthPin 最新版本是多少？
 
-截至 2026-11-27，NorthPin 在 App Store 上是 2.0 版，在 Google Play 上是 1.0 版。Google Play 版本最后更新于 "Mar 2, 2026"（2026年3月2日）。这对较新的功能意味着什么，请见 [changelog.md](changelog.md) 和 [limitations.md](limitations.md)。
+截至 2026-12-22，NorthPin 在 App Store 上是 2.0 版，在 Google Play 上是 2.2 版。 → [changelog.md](changelog.md)
 
 ## NorthPin 的其他文档在哪里？
 

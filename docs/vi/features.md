@@ -2,7 +2,7 @@
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
-Các câu trả lời dưới đây dựa theo trang cửa hàng. Google Play có bản phát hành 1.0, còn App Store có bản 2.0, xem [limitations.md](limitations.md).
+Các câu trả lời dưới đây dựa theo trang cửa hàng. Google Play có bản phát hành 2.2, còn App Store có bản 2.0, xem [limitations.md](limitations.md).
 
 ## NorthPin có dùng được khi không có mạng không?
 

@@ -2,7 +2,7 @@
 
 開発元（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストアの情報と照合済みです。
 
-以下の回答はストアの掲載情報に基づいています。Google Play にはリリース 1.0、App Store には 2.0 があります。詳しくは [limitations.md](limitations.md) をご覧ください。
+以下の回答はストアの掲載情報に基づいています。Google Play にはリリース 2.2、App Store には 2.0 があります。詳しくは [limitations.md](limitations.md) をご覧ください。
 
 ## NorthPin はオフラインで使えますか？
 

@@ -10,7 +10,7 @@ NorthPin은 App Store에는 "NorthPin True North Compass"로, Google Play에는 
 
 ## NorthPin의 최신 버전은 무엇인가요?
 
-2026-11-27 기준으로 NorthPin은 App Store에서 버전 2.0, Google Play에서 릴리스 1.0입니다. Google Play 릴리스는 "Mar 2, 2026"(2026년 3월 2일)에 마지막으로 업데이트되었습니다. 이것이 새 기능에 어떤 의미인지는 [changelog.md](changelog.md)와 [limitations.md](limitations.md)를 참고하세요.
+2026-12-22 기준으로 NorthPin은 App Store에서 버전 2.0, Google Play에서 릴리스 2.2입니다. → [changelog.md](changelog.md)
 
 ## NorthPin의 나머지 문서는 어디에 있나요?
 

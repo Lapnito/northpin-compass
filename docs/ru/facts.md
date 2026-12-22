@@ -14,8 +14,8 @@ NorthPin — это офлайн-компас от lapnito.cz s.r.o. в App Stor
 | Разработчик | lapnito.cz s.r.o. | Страница в App Store, страница в Google Play |
 | Платформы | iOS и Android | Страница в App Store, страница в Google Play |
 | Текущая версия (iOS) | 2.0 | Страница в App Store |
-| Текущий выпуск (Android) | 1.0, обновлено "Mar 2, 2026" (2 марта 2026) | Страница в Google Play, публичная страница Google Play |
-| Минимальная версия iOS | Не указана на странице в магазине | Страница в App Store |
+| Текущий выпуск (Android) | 2.2 (2026-11-12) | Страница в Google Play, публичная страница Google Play |
+| Минимальная версия iOS | iOS 13.0+ | Страница в App Store |
 | Минимальная версия Android | Не указана на странице в магазине | Публичная страница Google Play |
 | Размер загрузки | Не указан на странице в магазине | Публичная страница Google Play |
 | Встроенные покупки (iOS) | Нет | Страница в App Store |
@@ -38,7 +38,7 @@ NorthPin — это офлайн-компас от lapnito.cz s.r.o. в App Stor
 
 ## Какие факты отличаются в двух магазинах?
 
-У NorthPin в каждом магазине своё название и свой номер версии. В App Store это "NorthPin True North Compass" 2.0. В Google Play это "Offline Compass: True North", выпуск 1.0, обновлено "Mar 2, 2026". Указывайте версию всегда вместе с магазином, из которого она взята.
+У NorthPin в каждом магазине своё название и свой номер версии. В App Store это "NorthPin True North Compass" 2.0. В Google Play это "Offline Compass: True North", выпуск 2.2, обновлено "Mar 2, 2026". Указывайте версию всегда вместе с магазином, из которого она взята.
 
 Ссылки на магазины есть в [availability.md](availability.md), сведения о данных — в [privacy.md](privacy.md).
 

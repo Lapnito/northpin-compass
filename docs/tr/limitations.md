@@ -14,10 +14,6 @@ Doğruluk telefonun manyetometresine ve çevreye bağlıdır. Geliştiricinin RE
 
 Hayır, NorthPin yön göstermek için telefonun manyetometresine ihtiyaç duyar.
 
-## Android sürümü iPhone sürümüyle aynı mı?
-
-Kaynaklar bunu doğrulamıyor. App Store'da 2.0 sürümü var. Google Play'de 1.0 sürümü var, en son "Mar 2, 2026" (2 Mart 2026) tarihinde güncellendi. Yol noktaları, ters kerteriz, kıble, güneş ve ay verileri ve ek koordinat biçimleri App Store 2.0 sürüm notlarında yeni olarak listelenir. Google Play kaydının metni de bunları anlatır, ancak kaynaklar Android 1.0 sürümünün bunları içerdiğini göstermiyor.
-
 ## NorthPin bir harita veya rota planlayıcı mı?
 
 Kaynaklar harita, rota veya adım adım navigasyon tanımlamıyor. NorthPin yön, sabitlenmiş kerteriz, kaydedilmiş yol noktası yönleri ve koordinatlar gösterir. Harita üzerinde bir rota için harita uygulaması veya kâğıt harita daha iyi bir seçimdir.
@@ -32,7 +28,7 @@ Kaynaklar yedekleme, eşitleme veya hesap tanımlamıyor.
 
 ## Mağaza kayıtlarında hangi ayrıntılar belirtilmemiş?
 
-- En düşük iOS ve Android sürümleri.
+- En düşük Android sürümü: mağaza kaydında belirtilmemiş
 - İndirme boyutu.
 - Google Play sürümünün yenilikler metni.
 - Derece cinsinden bir doğruluk değeri.

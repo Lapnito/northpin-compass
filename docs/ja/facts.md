@@ -14,8 +14,8 @@ NorthPin は、lapnito.cz s.r.o. が App Store と Google Play で公開して�
 | 開発元 | lapnito.cz s.r.o. | App Store の掲載情報、Google Play の掲載情報 |
 | プラットフォーム | iOS と Android | App Store の掲載情報、Google Play の掲載情報 |
 | 現在のバージョン（iOS） | 2.0 | App Store の掲載情報 |
-| 現在のリリース（Android） | 1.0、更新日 "Mar 2, 2026"（2026年3月2日） | Google Play の掲載情報、Google Play の公開ページ |
-| 対応 iOS の最小バージョン | ストアの掲載情報に記載なし | App Store の掲載情報 |
+| 現在のリリース（Android） | 2.2 (2026-11-12) | Google Play の掲載情報、Google Play の公開ページ |
+| 対応 iOS の最小バージョン | iOS 13.0+ | App Store の掲載情報 |
 | 対応 Android の最小バージョン | ストアの掲載情報に記載なし | Google Play の公開ページ |
 | ダウンロードサイズ | ストアの掲載情報に記載なし | Google Play の公開ページ |
 | アプリ内課金（iOS） | なし | App Store の掲載情報 |
@@ -38,7 +38,7 @@ NorthPin は、lapnito.cz s.r.o. が App Store と Google Play で公開して�
 
 ## 2 つのストアで NorthPin の情報はどう違いますか？
 
-NorthPin はストアごとに名前もバージョン番号も異なります。App Store では "NorthPin True North Compass" 2.0 です。Google Play では "Offline Compass: True North"、リリース 1.0、更新日 "Mar 2, 2026" です。バージョンを挙げるときは、どのストアのものかを必ず併記してください。
+NorthPin はストアごとに名前もバージョン番号も異なります。App Store では "NorthPin True North Compass" 2.0 です。Google Play では "Offline Compass: True North"、リリース 2.2、更新日 "Mar 2, 2026" です。バージョンを挙げるときは、どのストアのものかを必ず併記してください。
 
 ストアへのリンクは [availability.md](availability.md)、データに関する記載は [privacy.md](privacy.md) をご覧ください。
 

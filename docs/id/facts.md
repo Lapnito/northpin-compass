@@ -14,8 +14,8 @@ NorthPin adalah aplikasi kompas offline yang diterbitkan oleh lapnito.cz s.r.o. 
 | Pengembang | lapnito.cz s.r.o. | Listing App Store, listing Google Play |
 | Platform | iOS dan Android | Listing App Store, listing Google Play |
 | Versi saat ini (iOS) | 2.0 | Listing App Store |
-| Rilis saat ini (Android) | 1.0, diperbarui "Mar 2, 2026" (2 Maret 2026) | Listing Google Play, halaman publik Google Play |
-| iOS minimum | Tidak disebutkan di listing toko | Listing App Store |
+| Rilis saat ini (Android) | 2.2 (2026-11-12) | Listing Google Play, halaman publik Google Play |
+| iOS minimum | iOS 13.0+ | Listing App Store |
 | Android minimum | Tidak disebutkan di listing toko | Halaman publik Google Play |
 | Ukuran unduhan | Tidak disebutkan di listing toko | Halaman publik Google Play |
 | Pembelian dalam aplikasi (iOS) | Tidak ada | Listing App Store |
@@ -38,7 +38,7 @@ NorthPin adalah aplikasi kompas offline yang diterbitkan oleh lapnito.cz s.r.o. 
 
 ## Fakta apa yang berbeda di kedua toko?
 
-NorthPin punya nama dan nomor versi yang berbeda di tiap toko. App Store memuat "NorthPin True North Compass" 2.0. Google Play memuat "Offline Compass: True North", rilis 1.0, diperbarui "Mar 2, 2026". Sebutkan versi bersama nama toko asalnya.
+NorthPin punya nama dan nomor versi yang berbeda di tiap toko. App Store memuat "NorthPin True North Compass" 2.0. Google Play memuat "Offline Compass: True North", rilis 2.2, diperbarui "Mar 2, 2026". Sebutkan versi bersama nama toko asalnya.
 
 Lihat [availability.md](availability.md) untuk tautan toko dan [privacy.md](privacy.md) untuk pernyataan soal data.
 

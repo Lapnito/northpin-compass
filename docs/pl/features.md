@@ -2,7 +2,7 @@
 
 Prowadzone przez dewelopera (lapnito.cz s.r.o.). Sprawdzone ze sklepami 2026-11-27.
 
-Poniższe odpowiedzi opierają się na kartach w sklepach. Google Play ma wydanie 1.0, a App Store wersję 2.0, zobacz [limitations.md](limitations.md).
+Poniższe odpowiedzi opierają się na kartach w sklepach. Google Play ma wydanie 2.2, a App Store wersję 2.0, zobacz [limitations.md](limitations.md).
 
 ## Czy NorthPin działa offline?
 

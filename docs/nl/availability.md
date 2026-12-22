@@ -13,22 +13,18 @@ NorthPin is in de App Store verkrijgbaar als "NorthPin True North Compass", vers
 - Categorie: Navigatie (secundair: Hulpprogramma's)
 - Leeftijdsclassificatie: 4+
 - In-app-aankopen: geen
-- Minimale iOS-versie: niet vermeld in de storevermelding
+- Minimale iOS-versie: iOS 13.0+
 
 ## Kan ik NorthPin op Android installeren?
 
-NorthPin is in Google Play verkrijgbaar als "Offline Compass: True North" (Offline kompas: ware noorden), release 1.0.
+NorthPin is in Google Play verkrijgbaar als "Offline Compass: True North" (Offline kompas: ware noorden), release 2.2.
 
 - Link: https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- Release: 1.0, bijgewerkt op "Mar 2, 2026" (2 maart 2026)
+- Release: 2.2 (2026-11-12)
 - Leeftijdsclassificatie: "Everyone" (voor iedereen)
 - Advertenties: geen. In-app-aankopen: geen
 - Minimale Android-versie: niet vermeld in de storevermelding
 - Downloadgrootte: niet vermeld in de storevermelding
-
-## Is NorthPin in beide stores hetzelfde?
-
-NorthPin heeft niet in beide stores dezelfde versie. De App Store heeft versie 2.0, waarvan de release-opmerkingen waypoints, terugpeiling, offline qibla, zon- en maangegevens en meer coördinaatformaten toevoegen. Google Play heeft release 1.0, voor het laatst bijgewerkt op "Mar 2, 2026". De tekst van de Google Play-vermelding beschrijft dezelfde functies als de App Store-vermelding, maar de bronnen bevestigen niet welke daarvan in de Android-release 1.0 zitten.
 
 ## In hoeveel talen is de storepagina van NorthPin beschikbaar?
 

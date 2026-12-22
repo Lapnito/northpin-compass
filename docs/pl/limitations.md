@@ -14,10 +14,6 @@ Dokładność zależy od magnetometru telefonu i od otoczenia. Według README de
 
 Nie, NorthPin potrzebuje magnetometru telefonu, żeby pokazać kierunek.
 
-## Czy wersja na Androida jest taka sama jak na iPhone'a?
-
-Źródła tego nie potwierdzają. W App Store jest wersja 2.0. W Google Play jest wydanie 1.0, ostatnio zaktualizowane "Mar 2, 2026" (2 marca 2026). Punkty trasy, azymut wsteczny, kierunek kibli, dane o Słońcu i Księżycu oraz dodatkowe formaty współrzędnych są wymienione jako nowości w informacjach o wydaniu 2.0 w App Store. Opis w Google Play też je wymienia, ale źródła nie pokazują, że wydanie 1.0 na Androida je zawiera.
-
 ## Czy NorthPin to mapa albo planer tras?
 
 Źródła nie opisują map, tras ani nawigacji zakręt po zakręcie. NorthPin pokazuje kierunek, przypięty azymut, kierunki zapisanych punktów trasy i współrzędne. Do trasy na mapie lepsza będzie aplikacja z mapami albo mapa papierowa.
@@ -32,7 +28,7 @@ Nie, NorthPin potrzebuje pozycji, żeby obliczyć deklinację. Bierze ją z jedn
 
 ## Jakich szczegółów nie podają karty w sklepach?
 
-- Minimalnych wersji iOS i Androida.
+- Minimalna wersja Androida: nie podano w karcie w sklepie
 - Rozmiaru pobierania.
 - Tekstu „Co nowego” dla wydania w Google Play.
 - Dokładności wyrażonej w stopniach.

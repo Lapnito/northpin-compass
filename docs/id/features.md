@@ -2,7 +2,7 @@
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan data toko aplikasi pada 2026-11-27.
 
-Jawaban di bawah ini mengikuti listing toko. Google Play memuat rilis 1.0 dan App Store memuat 2.0, lihat [limitations.md](limitations.md).
+Jawaban di bawah ini mengikuti listing toko. Google Play memuat rilis 2.2 dan App Store memuat 2.0, lihat [limitations.md](limitations.md).
 
 ## Apakah NorthPin bisa dipakai tanpa internet?
 

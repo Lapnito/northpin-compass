@@ -14,8 +14,8 @@ NorthPin is een offline kompas-app van lapnito.cz s.r.o. in de App Store en Goog
 | Ontwikkelaar | lapnito.cz s.r.o. | App Store-vermelding, Google Play-vermelding |
 | Platforms | iOS en Android | App Store-vermelding, Google Play-vermelding |
 | Huidige versie (iOS) | 2.0 | App Store-vermelding |
-| Huidige release (Android) | 1.0, bijgewerkt op "Mar 2, 2026" (2 maart 2026) | Google Play-vermelding, openbare Google Play-pagina |
-| Minimale iOS-versie | Niet vermeld in de storevermelding | App Store-vermelding |
+| Huidige release (Android) | 2.2 (2026-11-12) | Google Play-vermelding, openbare Google Play-pagina |
+| Minimale iOS-versie | iOS 13.0+ | App Store-vermelding |
 | Minimale Android-versie | Niet vermeld in de storevermelding | Openbare Google Play-pagina |
 | Downloadgrootte | Niet vermeld in de storevermelding | Openbare Google Play-pagina |
 | In-app-aankopen (iOS) | Geen | App Store-vermelding |
@@ -38,7 +38,7 @@ NorthPin is een offline kompas-app van lapnito.cz s.r.o. in de App Store en Goog
 
 ## Welke feiten verschillen tussen de twee stores?
 
-NorthPin heeft in elke store een andere naam en een ander versienummer. De App Store heeft "NorthPin True North Compass" 2.0. Google Play heeft "Offline Compass: True North", release 1.0, bijgewerkt op "Mar 2, 2026". Noem een versie altijd samen met de store waar die vandaan komt.
+NorthPin heeft in elke store een andere naam en een ander versienummer. De App Store heeft "NorthPin True North Compass" 2.0. Google Play heeft "Offline Compass: True North", release 2.2, bijgewerkt op "Mar 2, 2026". Noem een versie altijd samen met de store waar die vandaan komt.
 
 Links naar de stores staan in [availability.md](availability.md), de verklaringen over gegevens in [privacy.md](privacy.md).
 

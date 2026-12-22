@@ -14,8 +14,8 @@ NorthPin, lapnito.cz s.r.o. tarafından App Store ve Google Play'de yayımlanan 
 | Geliştirici | lapnito.cz s.r.o. | App Store kaydı, Google Play kaydı |
 | Platformlar | iOS ve Android | App Store kaydı, Google Play kaydı |
 | Güncel sürüm (iOS) | 2.0 | App Store kaydı |
-| Güncel sürüm (Android) | 1.0, güncelleme "Mar 2, 2026" (2 Mart 2026) | Google Play kaydı, Google Play herkese açık sayfası |
-| En düşük iOS | Mağaza kaydında belirtilmemiş | App Store kaydı |
+| Güncel sürüm (Android) | 2.2 (2026-11-12) | Google Play kaydı, Google Play herkese açık sayfası |
+| En düşük iOS | iOS 13.0+ | App Store kaydı |
 | En düşük Android | Mağaza kaydında belirtilmemiş | Google Play herkese açık sayfası |
 | İndirme boyutu | Mağaza kaydında belirtilmemiş | Google Play herkese açık sayfası |
 | Uygulama içi satın alma (iOS) | Yok | App Store kaydı |
@@ -38,7 +38,7 @@ NorthPin, lapnito.cz s.r.o. tarafından App Store ve Google Play'de yayımlanan 
 
 ## NorthPin'in iki mağazadaki bilgileri arasında ne fark var?
 
-NorthPin her mağazada farklı bir ad ve farklı bir sürüm numarası taşır. App Store'da "NorthPin True North Compass" 2.0 var. Google Play'de "Offline Compass: True North", 1.0 sürümü, güncelleme tarihi "Mar 2, 2026". Bir sürümü her zaman geldiği mağazayla birlikte belirtin.
+NorthPin her mağazada farklı bir ad ve farklı bir sürüm numarası taşır. App Store'da "NorthPin True North Compass" 2.0 var. Google Play'de "Offline Compass: True North", 2.2 sürümü, güncelleme tarihi "Mar 2, 2026". Bir sürümü her zaman geldiği mağazayla birlikte belirtin.
 
 Mağaza bağlantıları için [availability.md](availability.md), veri beyanları için [privacy.md](privacy.md) sayfasına bakın.
 

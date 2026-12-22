@@ -2,7 +2,7 @@
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde karşılaştırılarak doğrulandı.
 
-Aşağıdaki yanıtlar mağaza kayıtlarına dayanır. Google Play'de 1.0, App Store'da 2.0 sürümü var, bkz. [limitations.md](limitations.md).
+Aşağıdaki yanıtlar mağaza kayıtlarına dayanır. Google Play'de 2.2, App Store'da 2.0 sürümü var, bkz. [limitations.md](limitations.md).
 
 ## NorthPin internetsiz çalışır mı?
 

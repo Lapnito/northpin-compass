@@ -11,15 +11,18 @@ NorthPin 2.0 是 App Store 上的当前版本。
 ### 2.0
 
 - App Store 记录中的日期：2026-07-09
-- 新功能（以商店导出文本所含内容为限）：
+- 新功能:
 
-> NorthPin 2.0 - a big update:
+> NorthPin 2.0 — 重大更新：
 >
-> - Waypoints: save named directions and use back-bearing to retrace your steps
-> - Offline Qibla, plus sun & moon azimuth, elevation and moon phase
-> - Coordinates in DD, DMS,
-
-导出的商店文本在此处被截断。（中文意思："NorthPin 2.0，重大更新：航点，保存带名称的方向，并用反方位原路返回；离线朝拜方向（Qibla），以及太阳和月亮的方位角、高度角和月相；坐标格式 DD、DMS、"）
+> - 航点：保存命名方向，并用反方位角沿原路返回
+> - 离线朝拜方向（Qibla），以及日月方位角、高度和月相
+> - 支持 DD、DMS、UTM 和 MGRS 坐标；航向以度、北约密位或百分度显示
+> - 红色夜间模式，保护夜视能力
+> - 更平滑、更稳定的航向，含 3 种稳定模式和实时抖动评分
+> - 主屏幕小组件显示最近航向
+>
+> 依然 100% 离线。无广告、无追踪、无需账户。
 
 2.0 的推广文本还提到了 MGRS 和 UTM 坐标、密位（mils）以及红色夜间模式。
 
@@ -30,18 +33,14 @@ NorthPin 2.0 是 App Store 上的当前版本。
 
 ## Google Play 上的 NorthPin 是哪个版本？
 
-NorthPin 1.0 是 Google Play 上的正式版本。
+NorthPin 2.2 是 Google Play 上的正式版本。
 
-- 版本：1.0
-- Google Play 更新日期："Mar 2, 2026"（2026年3月2日）
+- 版本：2.2
+- Google Play 更新日期：2026-11-12
 - 新功能说明：商店页面导出中未注明。
-
-## Android 版包含 2.0 的功能吗？
-
-现有来源无法确认。Google Play 商店页面的文字描述了航点、反方位、朝拜方向、太阳和月亮数据、MGRS 以及小组件。但 Google Play 版本本身名为 1.0，最后更新于 "Mar 2, 2026"，早于 2026-07-09 的 App Store 2.0 记录。请将 App Store 2.0 的更新说明仅视为对 iPhone 版的说明。
 
 ## NorthPin 有更早的版本历史吗？
 
-现有来源包含两个 App Store 版本（1.0 和 2.0）和一个 Google Play 版本（1.0）。此处不列出其他内容。
+现有来源包含两个 App Store 版本（1.0 和 2.0）和一个 Google Play 版本（2.2）。此处不列出其他内容。
 
 商店链接见 [availability.md](availability.md)。

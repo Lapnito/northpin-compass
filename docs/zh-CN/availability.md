@@ -13,22 +13,18 @@ NorthPin 已在 App Store 上架，名称为 "NorthPin True North Compass"，版
 - 类别：导航（次要类别：工具）
 - 年龄分级：4+
 - 应用内购买：无
-- 最低 iOS 版本：商店页面未注明
+- 最低 iOS 版本：iOS 13.0+
 
 ## Android 手机能安装 NorthPin 吗？
 
-NorthPin 已在 Google Play 上架，名称为 "Offline Compass: True North"（离线指南针：真北），版本 1.0。
+NorthPin 已在 Google Play 上架，名称为 "Offline Compass: True North"（离线指南针：真北），版本 2.2。
 
 - 链接：https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- 版本：1.0，更新于 "Mar 2, 2026"（2026年3月2日）
+- 版本：2.2 (2026-11-12)
 - 内容分级："Everyone"（适合所有人）
 - 广告：无。应用内购买：无
 - 最低 Android 版本：商店页面未注明
 - 下载大小：商店页面未注明
-
-## 两个商店里的 NorthPin 一样吗？
-
-两个商店里的 NorthPin 版本不同。App Store 上是 2.0 版，其更新说明新增了航点、反方位、离线朝拜方向（Qibla）、太阳和月亮数据以及更多坐标格式。Google Play 上是 1.0 版，最后更新于 "Mar 2, 2026"。Google Play 商店页面的文字描述了与 App Store 页面相同的功能，但现有来源无法确认其中哪些已包含在 Android 1.0 版中。
 
 ## NorthPin 的商店页面支持多少种语言？
 

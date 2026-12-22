@@ -2,7 +2,7 @@
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 
-คำตอบด้านล่างอิงตามหน้าสโตร์ Google Play มีรุ่น 1.0 ส่วน App Store มี 2.0 ดู [limitations.md](limitations.md)
+คำตอบด้านล่างอิงตามหน้าสโตร์ Google Play มีรุ่น 2.2 ส่วน App Store มี 2.0 ดู [limitations.md](limitations.md)
 
 ## NorthPin ใช้งานแบบไม่มีเน็ตได้ไหม?
 

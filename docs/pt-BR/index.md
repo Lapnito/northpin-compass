@@ -10,7 +10,7 @@ O NorthPin aparece como "NorthPin True North Compass" na App Store e como "Offli
 
 ## Qual é a versão atual do NorthPin?
 
-O NorthPin está na versão 2.0 na App Store e na versão 1.0 no Google Play em 2026-11-27. A versão do Google Play foi atualizada pela última vez em "Mar 2, 2026" (2 de março de 2026). Veja [changelog.md](changelog.md) e [limitations.md](limitations.md) para entender o que isso significa para as funções mais novas.
+O NorthPin está na versão 2.0 na App Store e na versão 2.2 no Google Play em 2026-12-22. → [changelog.md](changelog.md)
 
 ## Onde encontro o restante da documentação do NorthPin?
 

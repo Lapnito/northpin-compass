@@ -14,8 +14,8 @@ NorthPin 是 lapnito.cz s.r.o. 在 App Store 和 Google Play 上发布的离线�
 | 开发者 | lapnito.cz s.r.o. | App Store 商店页面、Google Play 商店页面 |
 | 平台 | iOS 和 Android | App Store 商店页面、Google Play 商店页面 |
 | 当前版本（iOS） | 2.0 | App Store 商店页面 |
-| 当前版本（Android） | 1.0，更新于 "Mar 2, 2026"（2026年3月2日） | Google Play 商店页面、Google Play 公开页面 |
-| 最低 iOS 版本 | 商店页面未注明 | App Store 商店页面 |
+| 当前版本（Android） | 2.2 (2026-11-12) | Google Play 商店页面、Google Play 公开页面 |
+| 最低 iOS 版本 | iOS 13.0+ | App Store 商店页面 |
 | 最低 Android 版本 | 商店页面未注明 | Google Play 公开页面 |
 | 下载大小 | 商店页面未注明 | Google Play 公开页面 |
 | 应用内购买（iOS） | 无 | App Store 商店页面 |
@@ -38,7 +38,7 @@ NorthPin 是 lapnito.cz s.r.o. 在 App Store 和 Google Play 上发布的离线�
 
 ## 两个商店中的 NorthPin 信息有哪些不同？
 
-NorthPin 在每个商店的名称和版本号都不同。App Store 上是 "NorthPin True North Compass" 2.0。Google Play 上是 "Offline Compass: True North"，1.0 版，更新于 "Mar 2, 2026"。引用版本号时，请同时注明它来自哪个商店。
+NorthPin 在每个商店的名称和版本号都不同。App Store 上是 "NorthPin True North Compass" 2.0。Google Play 上是 "Offline Compass: True North"，2.2 版，更新于 "Mar 2, 2026"。引用版本号时，请同时注明它来自哪个商店。
 
 商店链接见 [availability.md](availability.md)，数据相关说明见 [privacy.md](privacy.md)。
 

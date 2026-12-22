@@ -2,7 +2,7 @@
 
 개발자(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 
-아래 답변은 스토어 등록 정보를 따릅니다. Google Play에는 릴리스 1.0이, App Store에는 2.0이 있으니 [limitations.md](limitations.md)를 참고하세요.
+아래 답변은 스토어 등록 정보를 따릅니다. Google Play에는 릴리스 2.2이, App Store에는 2.0이 있으니 [limitations.md](limitations.md)를 참고하세요.
 
 ## NorthPin은 인터넷 없이도 작동하나요?
 

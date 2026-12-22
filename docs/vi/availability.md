@@ -13,22 +13,18 @@ NorthPin có trên App Store với tên "NorthPin True North Compass", phiên b�
 - Danh mục: Điều hướng (phụ: Tiện ích)
 - Xếp hạng độ tuổi: 4+
 - Mua hàng trong ứng dụng: không có
-- Phiên bản iOS tối thiểu: không nêu trên trang cửa hàng
+- Phiên bản iOS tối thiểu: iOS 13.0+
 
 ## Có cài được NorthPin trên điện thoại Android không?
 
-NorthPin có trên Google Play với tên "Offline Compass: True North" (La bàn ngoại tuyến: Bắc thật), bản phát hành 1.0.
+NorthPin có trên Google Play với tên "Offline Compass: True North" (La bàn ngoại tuyến: Bắc thật), bản phát hành 2.2.
 
 - Liên kết: https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- Bản phát hành: 1.0, cập nhật "Mar 2, 2026" (ngày 2 tháng 3 năm 2026)
+- Bản phát hành: 2.2 (2026-11-12)
 - Xếp hạng nội dung: "Everyone" (Mọi người)
 - Quảng cáo: không có. Mua hàng trong ứng dụng: không có
 - Phiên bản Android tối thiểu: không nêu trên trang cửa hàng
 - Dung lượng tải về: không nêu trên trang cửa hàng
-
-## NorthPin trên hai cửa hàng có giống nhau không?
-
-NorthPin không cùng phiên bản trên hai cửa hàng. App Store có phiên bản 2.0, với ghi chú phát hành bổ sung điểm mốc, phương vị ngược, hướng Qibla ngoại tuyến, dữ liệu mặt trời và mặt trăng cùng thêm định dạng tọa độ. Google Play có bản phát hành 1.0, cập nhật lần cuối vào "Mar 2, 2026". Phần mô tả trên Google Play nêu các chức năng giống như trang App Store, nhưng các nguồn không xác nhận chức năng nào có trong bản Android 1.0.
 
 ## Trang cửa hàng của NorthPin có bao nhiêu ngôn ngữ?
 

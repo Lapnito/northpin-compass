@@ -13,22 +13,18 @@ NorthPin, App Store'da "NorthPin True North Compass" adıyla, 2.0 sürümüyle b
 - Kategori: Navigasyon (ikincil: Araçlar)
 - Yaş derecelendirmesi: 4+
 - Uygulama içi satın alma: yok
-- En düşük iOS sürümü: mağaza kaydında belirtilmemiş
+- En düşük iOS sürümü: iOS 13.0+
 
 ## NorthPin'i Android telefona yükleyebilir miyim?
 
-NorthPin, Google Play'de "Offline Compass: True North" (Çevrimdışı Pusula: Gerçek Kuzey) adıyla, 1.0 sürümüyle bulunur.
+NorthPin, Google Play'de "Offline Compass: True North" (Çevrimdışı Pusula: Gerçek Kuzey) adıyla, 2.2 sürümüyle bulunur.
 
 - Bağlantı: https://play.google.com/store/apps/details?id=com.tomas.northpin_compass
-- Sürüm: 1.0, güncelleme tarihi "Mar 2, 2026" (2 Mart 2026)
+- Sürüm: 2.2 (2026-11-12)
 - İçerik derecelendirmesi: "Everyone" (herkes için)
 - Reklam: yok. Uygulama içi satın alma: yok
 - En düşük Android sürümü: mağaza kaydında belirtilmemiş
 - İndirme boyutu: mağaza kaydında belirtilmemiş
-
-## NorthPin iki mağazada da aynı mı?
-
-NorthPin iki mağazada aynı sürümde değildir. App Store'da 2.0 sürümü var; bu sürümün notları yol noktaları, ters kerteriz, çevrimdışı kıble, güneş ve ay verileri ve daha fazla koordinat biçimi ekler. Google Play'de 1.0 sürümü var, en son "Mar 2, 2026" tarihinde güncellendi. Google Play kaydının metni App Store kaydıyla aynı işlevleri anlatıyor, ancak kaynaklar bunlardan hangilerinin Android 1.0 sürümünde bulunduğunu doğrulamıyor.
 
 ## NorthPin'in mağaza sayfası kaç dilde var?
 

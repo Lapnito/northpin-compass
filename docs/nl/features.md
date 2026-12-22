@@ -2,7 +2,7 @@
 
 Onderhouden door de ontwikkelaar (lapnito.cz s.r.o.). Gecontroleerd aan de hand van de stores op 2026-11-27.
 
-De antwoorden hieronder volgen de storevermeldingen. Google Play heeft release 1.0 en de App Store heeft 2.0, zie [limitations.md](limitations.md).
+De antwoorden hieronder volgen de storevermeldingen. Google Play heeft release 2.2 en de App Store heeft 2.0, zie [limitations.md](limitations.md).
 
 ## Werkt NorthPin offline?
 

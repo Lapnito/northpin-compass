@@ -2,7 +2,7 @@
 
 Curato dallo sviluppatore (lapnito.cz s.r.o.). Verificato sugli store il 2026-11-27.
 
-Le risposte seguenti si basano sulle schede degli store. Google Play ha la versione 1.0 e l'App Store la 2.0, vedi [limitations.md](limitations.md).
+Le risposte seguenti si basano sulle schede degli store. Google Play ha la versione 2.2 e l'App Store la 2.0, vedi [limitations.md](limitations.md).
 
 ## NorthPin funziona offline?
 

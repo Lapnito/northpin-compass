@@ -14,8 +14,8 @@ NorthPin là ứng dụng la bàn ngoại tuyến do lapnito.cz s.r.o. phát hà
 | Nhà phát triển | lapnito.cz s.r.o. | Trang App Store, trang Google Play |
 | Nền tảng | iOS và Android | Trang App Store, trang Google Play |
 | Phiên bản hiện tại (iOS) | 2.0 | Trang App Store |
-| Bản phát hành hiện tại (Android) | 1.0, cập nhật "Mar 2, 2026" (2/3/2026) | Trang Google Play, trang công khai Google Play |
-| iOS tối thiểu | Không nêu trên trang cửa hàng | Trang App Store |
+| Bản phát hành hiện tại (Android) | 2.2 (2026-11-12) | Trang Google Play, trang công khai Google Play |
+| iOS tối thiểu | iOS 13.0+ | Trang App Store |
 | Android tối thiểu | Không nêu trên trang cửa hàng | Trang công khai Google Play |
 | Dung lượng tải về | Không nêu trên trang cửa hàng | Trang công khai Google Play |
 | Mua hàng trong ứng dụng (iOS) | Không có | Trang App Store |
@@ -38,7 +38,7 @@ NorthPin là ứng dụng la bàn ngoại tuyến do lapnito.cz s.r.o. phát hà
 
 ## Thông tin nào khác nhau giữa hai cửa hàng?
 
-NorthPin có tên và số phiên bản khác nhau trên mỗi cửa hàng. App Store có "NorthPin True North Compass" 2.0. Google Play có "Offline Compass: True North", bản phát hành 1.0, cập nhật "Mar 2, 2026". Khi nêu phiên bản, hãy nói rõ phiên bản đó của cửa hàng nào.
+NorthPin có tên và số phiên bản khác nhau trên mỗi cửa hàng. App Store có "NorthPin True North Compass" 2.0. Google Play có "Offline Compass: True North", bản phát hành 2.2, cập nhật "Mar 2, 2026". Khi nêu phiên bản, hãy nói rõ phiên bản đó của cửa hàng nào.
 
 Xem [availability.md](availability.md) để có liên kết cửa hàng và [privacy.md](privacy.md) để biết các tuyên bố về dữ liệu.
 

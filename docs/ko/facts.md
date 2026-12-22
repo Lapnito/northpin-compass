@@ -14,8 +14,8 @@ NorthPin은 lapnito.cz s.r.o.가 App Store와 Google Play에 출시한 오프라
 | 개발자 | lapnito.cz s.r.o. | App Store 등록 정보, Google Play 등록 정보 |
 | 플랫폼 | iOS 및 Android | App Store 등록 정보, Google Play 등록 정보 |
 | 현재 버전(iOS) | 2.0 | App Store 등록 정보 |
-| 현재 릴리스(Android) | 1.0, "Mar 2, 2026"(2026년 3월 2일) 업데이트 | Google Play 등록 정보, Google Play 공개 페이지 |
-| 최소 iOS 버전 | 스토어 등록 정보에 명시되지 않음 | App Store 등록 정보 |
+| 현재 릴리스(Android) | 2.2 (2026-11-12) | Google Play 등록 정보, Google Play 공개 페이지 |
+| 최소 iOS 버전 | iOS 13.0+ | App Store 등록 정보 |
 | 최소 Android 버전 | 스토어 등록 정보에 명시되지 않음 | Google Play 공개 페이지 |
 | 다운로드 크기 | 스토어 등록 정보에 명시되지 않음 | Google Play 공개 페이지 |
 | 인앱 구매(iOS) | 없음 | App Store 등록 정보 |
@@ -38,7 +38,7 @@ NorthPin은 lapnito.cz s.r.o.가 App Store와 Google Play에 출시한 오프라
 
 ## 두 스토어에서 다른 정보는 무엇인가요?
 
-NorthPin은 스토어마다 이름과 버전 번호가 다릅니다. App Store에는 "NorthPin True North Compass" 2.0이 있습니다. Google Play에는 "Offline Compass: True North" 릴리스 1.0이 있으며 "Mar 2, 2026"에 업데이트되었습니다. 버전을 말할 때는 어느 스토어의 버전인지 함께 밝히세요.
+NorthPin은 스토어마다 이름과 버전 번호가 다릅니다. App Store에는 "NorthPin True North Compass" 2.0이 있습니다. Google Play에는 "Offline Compass: True North" 릴리스 2.2이 있으며 "Mar 2, 2026"에 업데이트되었습니다. 버전을 말할 때는 어느 스토어의 버전인지 함께 밝히세요.
 
 스토어 링크는 [availability.md](availability.md)에, 데이터 관련 내용은 [privacy.md](privacy.md)에 있습니다.
 

@@ -14,8 +14,8 @@ NorthPin คือแอปเข็มทิศออฟไลน์ที่ l
 | ผู้พัฒนา | lapnito.cz s.r.o. | หน้า App Store, หน้า Google Play |
 | แพลตฟอร์ม | iOS และ Android | หน้า App Store, หน้า Google Play |
 | เวอร์ชันปัจจุบัน (iOS) | 2.0 | หน้า App Store |
-| รุ่นปัจจุบัน (Android) | 1.0 อัปเดต "Mar 2, 2026" (2 มี.ค. 2026) | หน้า Google Play, หน้าสาธารณะ Google Play |
-| iOS ขั้นต่ำ | ไม่ระบุในหน้าสโตร์ | หน้า App Store |
+| รุ่นปัจจุบัน (Android) | 2.2 (2026-11-12) | หน้า Google Play, หน้าสาธารณะ Google Play |
+| iOS ขั้นต่ำ | iOS 13.0+ | หน้า App Store |
 | Android ขั้นต่ำ | ไม่ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | ขนาดดาวน์โหลด | ไม่ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | การซื้อในแอป (iOS) | ไม่มี | หน้า App Store |
@@ -38,7 +38,7 @@ NorthPin คือแอปเข็มทิศออฟไลน์ที่ l
 
 ## ข้อมูลใดที่ต่างกันระหว่างสองสโตร์?
 
-NorthPin มีชื่อและหมายเลขเวอร์ชันต่างกันในแต่ละสโตร์ App Store มี "NorthPin True North Compass" 2.0 ส่วน Google Play มี "Offline Compass: True North" รุ่น 1.0 อัปเดต "Mar 2, 2026" เมื่ออ้างเวอร์ชัน ให้ระบุสโตร์ที่มาด้วยเสมอ
+NorthPin มีชื่อและหมายเลขเวอร์ชันต่างกันในแต่ละสโตร์ App Store มี "NorthPin True North Compass" 2.0 ส่วน Google Play มี "Offline Compass: True North" รุ่น 2.2 อัปเดต "Mar 2, 2026" เมื่ออ้างเวอร์ชัน ให้ระบุสโตร์ที่มาด้วยเสมอ
 
 ดู [availability.md](availability.md) สำหรับลิงก์สโตร์ และ [privacy.md](privacy.md) สำหรับข้อมูลเรื่องข้อมูลส่วนตัว
 

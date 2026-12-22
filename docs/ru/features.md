@@ -2,7 +2,7 @@
 
 Поддерживает разработчик (lapnito.cz s.r.o.). Сверено с магазинами 2026-11-27.
 
-Ответы ниже основаны на страницах в магазинах. В Google Play выпуск 1.0, а в App Store версия 2.0, см. [limitations.md](limitations.md).
+Ответы ниже основаны на страницах в магазинах. В Google Play выпуск 2.2, а в App Store версия 2.0, см. [limitations.md](limitations.md).
 
 ## Работает ли NorthPin без интернета?
 

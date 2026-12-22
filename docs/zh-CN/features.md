@@ -2,7 +2,7 @@
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店核对。
 
-以下回答依据商店页面。Google Play 上是 1.0 版，App Store 上是 2.0 版，详见 [limitations.md](limitations.md)。
+以下回答依据商店页面。Google Play 上是 2.2 版，App Store 上是 2.0 版，详见 [limitations.md](limitations.md)。
 
 ## NorthPin 离线能用吗？
 

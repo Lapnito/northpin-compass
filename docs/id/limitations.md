@@ -14,10 +14,6 @@ Akurasi bergantung pada magnetometer ponsel dan lingkungan sekitar. README penge
 
 Tidak, NorthPin membutuhkan magnetometer ponsel untuk menampilkan arah.
 
-## Apakah versi Android sama dengan versi iPhone?
-
-Sumber tidak memastikannya. App Store memuat versi 2.0. Google Play memuat rilis 1.0, terakhir diperbarui pada "Mar 2, 2026" (2 Maret 2026). Waypoint, arah balik, kiblat, data matahari dan bulan, serta format koordinat tambahan tercantum sebagai fitur baru di catatan rilis App Store 2.0. Teks listing Google Play juga menjelaskannya, tetapi sumber tidak menunjukkan bahwa rilis Android 1.0 memuat fitur-fitur itu.
-
 ## Apakah NorthPin aplikasi peta atau perencana rute?
 
 Sumber tidak menjelaskan adanya peta, rute, maupun navigasi belokan demi belokan. NorthPin menampilkan arah, arah yang dikunci, arah waypoint yang disimpan, dan koordinat. Untuk rute di peta, aplikasi peta atau peta kertas adalah pilihan yang lebih baik.
@@ -32,7 +28,7 @@ Sumber tidak menjelaskan adanya pencadangan, sinkronisasi, maupun akun.
 
 ## Detail apa saja yang tidak disebutkan di listing toko?
 
-- Versi iOS dan Android minimum.
+- Versi Android minimum: tidak disebutkan di listing toko
 - Ukuran unduhan.
 - Teks yang baru untuk rilis Google Play.
 - Angka akurasi dalam derajat.

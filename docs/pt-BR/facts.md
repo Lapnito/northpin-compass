@@ -14,8 +14,8 @@ O NorthPin é um app de bússola offline publicado pela lapnito.cz s.r.o. na App
 | Desenvolvedor | lapnito.cz s.r.o. | Página da App Store, página do Google Play |
 | Plataformas | iOS e Android | Página da App Store, página do Google Play |
 | Versão atual (iOS) | 2.0 | Página da App Store |
-| Versão atual (Android) | 1.0, atualizada em "Mar 2, 2026" (2 de março de 2026) | Página do Google Play, página pública do Google Play |
-| iOS mínimo | Não informado na página da loja | Página da App Store |
+| Versão atual (Android) | 2.2 (2026-11-12) | Página do Google Play, página pública do Google Play |
+| iOS mínimo | iOS 13.0+ | Página da App Store |
 | Android mínimo | Não informado na página da loja | Página pública do Google Play |
 | Tamanho do download | Não informado na página da loja | Página pública do Google Play |
 | Compras no app (iOS) | Nenhuma | Página da App Store |
@@ -38,7 +38,7 @@ O NorthPin é um app de bússola offline publicado pela lapnito.cz s.r.o. na App
 
 ## Quais dados do NorthPin mudam de uma loja para outra?
 
-O NorthPin tem um nome diferente e um número de versão diferente em cada loja. A App Store traz "NorthPin True North Compass" 2.0. O Google Play traz "Offline Compass: True North", versão 1.0, atualizada em "Mar 2, 2026". Cite sempre a versão junto com a loja de onde ela vem.
+O NorthPin tem um nome diferente e um número de versão diferente em cada loja. A App Store traz "NorthPin True North Compass" 2.0. O Google Play traz "Offline Compass: True North", versão 2.2, atualizada em "Mar 2, 2026". Cite sempre a versão junto com a loja de onde ela vem.
 
 Veja [availability.md](availability.md) para os links das lojas e [privacy.md](privacy.md) para as declarações sobre dados.
 

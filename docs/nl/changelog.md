@@ -11,15 +11,18 @@ NorthPin versie 2.0 is de huidige versie in de App Store.
 ### 2.0
 
 - Datum in het App Store-record: 2026-07-09
-- Wat is er nieuw, voor zover de store-export de tekst bevat:
+- Wat is er nieuw:
 
-> NorthPin 2.0 - a big update:
+> NorthPin 2.0 — een grote update:
 >
-> - Waypoints: save named directions and use back-bearing to retrace your steps
-> - Offline Qibla, plus sun & moon azimuth, elevation and moon phase
-> - Coordinates in DD, DMS,
-
-De geëxporteerde storetekst breekt op dat punt af. (In het Nederlands: "NorthPin 2.0, een grote update: waypoints, om benoemde richtingen op te slaan en met de terugpeiling je route terug te volgen; offline qibla, plus azimut en hoogte van zon en maan en de maanfase; coördinaten in DD, DMS,")
+> - Waypoints: bewaar benoemde richtingen en gebruik terugpeiling om je route terug te lopen
+> - Offline Qibla, plus azimut en hoogte van zon en maan en maanfase
+> - Coördinaten in DD, DMS, UTM en MGRS; koers in graden, NATO-mils of gon
+> - Rode nachtmodus om je nachtzicht te behouden
+> - Vloeiendere, stabielere koers met 3 stabiliteitsmodi en live jitterscore
+> - Widget op je beginscherm met je laatste koers
+>
+> Nog steeds 100% offline. Geen advertenties, geen tracking, geen account.
 
 De promotietekst voor 2.0 noemt ook MGRS- en UTM-coördinaten, mils en een rode nachtmodus.
 
@@ -30,18 +33,14 @@ De promotietekst voor 2.0 noemt ook MGRS- en UTM-coördinaten, mils en een rode 
 
 ## Welke versie van NorthPin staat in Google Play?
 
-NorthPin release 1.0 is de productierelease in Google Play.
+NorthPin release 2.2 is de productierelease in Google Play.
 
-- Release: 1.0
-- Bijgewerkt in Google Play: "Mar 2, 2026" (2 maart 2026)
+- Release: 2.2
+- Bijgewerkt in Google Play: 2026-11-12
 - Tekst bij wat er nieuw is: niet vermeld in de export van de storevermelding.
-
-## Bevat de Android-release de functies van 2.0?
-
-De bronnen bevestigen dat niet. De tekst van de Google Play-vermelding beschrijft waypoints, terugpeiling, qibla, zon- en maangegevens, MGRS en een widget. De Google Play-release zelf heet 1.0 en is voor het laatst bijgewerkt op "Mar 2, 2026", dus vóór het App Store-record van 2.0 van 2026-07-09. Zie de release-opmerkingen van 2.0 uit de App Store daarom alleen als uitspraak over de iPhone-versie.
 
 ## Bestaat er een oudere geschiedenis van NorthPin-releases?
 
-De bronnen bevatten twee App Store-versies (1.0 en 2.0) en één Google Play-release (1.0). Meer staat hier niet.
+De bronnen bevatten twee App Store-versies (1.0 en 2.0) en één Google Play-release (2.2). Meer staat hier niet.
 
 Links naar de stores staan in [availability.md](availability.md).
